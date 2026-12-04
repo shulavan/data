@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.tmp
+
+# iCal生成：失敗したときの診断・AIの生の応答（GitHub Actions の Artifacts に残します）
+events/source_status_failed.json
+ical/cache/stadium_gemini_raw.json
+ical/cache/ai_sources_raw.json
