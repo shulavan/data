@@ -856,24 +856,6 @@
    }
   ]
  },
- "11b7f0fecfd398ab3d72abc31596f64ff3d660ab70afbd0ec30137e918252345": {
-  "events": []
- },
- "8707871c48bfb6ac404047101faca149fe4007c312b91b5a7150bd410ea0d973": {
-  "events": []
- },
- "fbfbbb837232cb15c1bdd2cc951464bbaf605a55fd05a807ffec4808c41bc8c5": {
-  "events": []
- },
- "8a349d560cacf48f4f5eae79eb142e7e0526f4c64e3270b4bb6afd9e0410d53a": {
-  "events": []
- },
- "c257e3fa5b8633e2637bb6a98016b4805721573037ce9cac16a5bc59e9ce78f2": {
-  "events": []
- },
- "fc972b894d01ce48ee752e0d6a01f02fc201e5d351a06542af7598770307d487": {
-  "events": []
- },
  "8127127cc78e508327bf4b53728c0af4321f9d1d76b0e48456510157acfbf1ab": {
   "events": [
    {
@@ -4563,192 +4545,6 @@
    }
   ]
  },
- "642069016522dc7b7406354a8d2516f3bcc4599bfd0403b3a6058d7b8de58cbb": {
-  "events": [
-   {
-    "date": "2027-01-23",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.95,
-    "evidence": "日程:1月23日・30日... (全6回 土曜日開催) 開始時間:10時~(1時間)"
-   },
-   {
-    "date": "2027-01-30",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.95,
-    "evidence": "日程:1月23日・30日... (全6回 土曜日開催) 開始時間:10時~(1時間)"
-   },
-   {
-    "date": "2027-02-13",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.95,
-    "evidence": "日程:...2月13日・27日... (全6回 土曜日開催) 開始時間:10時~"
-   },
-   {
-    "date": "2027-02-27",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.95,
-    "evidence": "日程:...2月13日・27日... (全6回 土曜日開催) 開始時間:10時~"
-   },
-   {
-    "date": "2027-03-06",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.95,
-    "evidence": "日程:...3月6日・20日 (全6回 土曜日開催) 開始時間:10時~"
-   },
-   {
-    "date": "2027-03-20",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.95,
-    "evidence": "日程:...3月6日・20日 (全6回 土曜日開催) 開始時間:10時~"
-   },
-   {
-    "date": "2027-01-13",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わたころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.95,
-    "evidence": "日程: 1月13日・27日... (全6回 水曜日開催)"
-   },
-   {
-    "date": "2027-01-27",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わたころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.95,
-    "evidence": "日程: 1月13日・27日... (全6回 水曜日開催)"
-   },
-   {
-    "date": "2027-02-17",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わたころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.95,
-    "evidence": "日程: ... 2月17日・24日... (全6回 水曜日開催)"
-   },
-   {
-    "date": "2027-02-24",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わたころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.95,
-    "evidence": "日程: ... 2月17日・24日... (全6回 水曜日開催)"
-   },
-   {
-    "date": "2027-03-17",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わたころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.95,
-    "evidence": "日程: ... 3月17日・24日 (全6回 水曜日開催)"
-   },
-   {
-    "date": "2027-03-24",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わたころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.95,
-    "evidence": "日程: ... 3月17日・24日 (全6回 水曜日開催)"
-   },
-   {
-    "date": "2026-12-16",
-    "end_date": "",
-    "title": "エドリク短距離記録会",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "小中学生は保護者の同伴がなければ参加できません",
-    "weekday": "水",
-    "confidence": 0.95,
-    "evidence": "開催日 ・12月16日(水)"
-   }
-  ]
- },
  "9d559f129335c347087b64aadf08f424875c1b9a2cf6a0e54e7cb62b4e97aa65": {
   "events": [
    {
@@ -4838,101 +4634,6 @@
    }
   ]
  },
- "179249e768ff669cfacf19aa9d6fbfe49c8bf0c06abdaa88b431e5aea1a78b35": {
-  "events": []
- },
- "224e88939000193fe24ed167ab8414cdbc7140e0607778a9794b81737998ad3b": {
-  "events": [
-   {
-    "date": "2024-06-16",
-    "end_date": "",
-    "title": "アジサイまつり",
-    "start_time": "10:00",
-    "end_time": "16:00",
-    "venue": "篠崎公園アジサイ園周辺",
-    "address": "",
-    "kind": "event",
-    "notes": "少雨決行、荒天中止",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "アジサイまつり【令和6年6月16日(日)開催】"
-   }
-  ]
- },
- "84b4d70f7171d99fa10ce2432477c693f3c6e51e4a5abc85f679a0d80288c982": {
-  "events": [
-   {
-    "date": "2026-04-11",
-    "end_date": "",
-    "title": "東京23FC vs 東邦チタニウム（第60回関東サッカーリーグ1部）",
-    "start_time": "13:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "4月11日(土) 1:00 PM 東邦チタニウム スピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-05-16",
-    "end_date": "",
-    "title": "東京23FC vs 東京ユナイテッドFC（第60回関東サッカーリーグ1部）",
-    "start_time": "13:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "5月16日(土) 1:00 PM 東京ユナイテッドFC スピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-07-26",
-    "end_date": "",
-    "title": "東京23FC vs SHIBUYA CITY FC（第60回関東サッカーリーグ1部）",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "7月26日(日) 5:00 PM SHIBUYA CITY FC スピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-09-05",
-    "end_date": "",
-    "title": "東京23FC vs 流通経済大学ドラゴンズ龍ヶ崎（第60回関東サッカーリーグ1部）",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "9月5日(土) 5:00 PM 流通経済大学ドラゴンズ龍ヶ崎 スピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-09-13",
-    "end_date": "",
-    "title": "東京23FC vs 南葛SC（第60回関東サッカーリーグ1部）",
-    "start_time": "17:30",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "9月13日(日) 5:30 PM 南葛SC スピアーズえどりくフィールド"
-   }
-  ]
- },
  "fe0ebec22d85802103d4cc6f37b3c29c931b30528a2d3d9b236ec4dab2ec1813": {
   "events": [
    {
@@ -5018,6 +4719,112 @@
     "weekday": "日",
     "confidence": 1.0,
     "evidence": "9月13日(日) 17:30KO vs南葛SC"
+   }
+  ]
+ },
+ "e9d925887482bc053d50047f305077b07e950cf4f88d8f6e27f1fcdf04e00cb6": {
+  "events": [
+   {
+    "date": "2025-08-01",
+    "end_date": "",
+    "title": "江戸川区花火大会での篠崎公園内の使用（場所の確保開始）",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "篠崎公園",
+    "address": "",
+    "kind": "event",
+    "notes": "園内で花火を鑑賞する際の場所の確保開始",
+    "weekday": "金",
+    "confidence": 0.9,
+    "evidence": "8月1日(金)の17:00から"
+   },
+   {
+    "date": "2025-08-02",
+    "end_date": "",
+    "title": "江戸川区花火大会",
+    "start_time": "",
+    "end_time": "",
+    "venue": "篠崎公園（江戸川の河川敷）",
+    "address": "",
+    "kind": "event",
+    "notes": "江戸川区花火大会開催日",
+    "weekday": "土",
+    "confidence": 0.9,
+    "evidence": "令和7年8月2日(土)に江戸川区花火大会が開催されます"
+   }
+  ]
+ },
+ "b4eb4560e11085a84c8837d2db8f9e67221d4837ff2795f04ca57518f2bc80ad": {
+  "events": [
+   {
+    "date": "2026-04-11",
+    "end_date": "",
+    "title": "東京23FC vs 東邦チタニウム（第60回関東サッカーリーグ1部）",
+    "start_time": "13:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "4月11日(土)\n1:00 PM\n東京23FC\n0\n0\n東邦チタニウム\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-05-16",
+    "end_date": "",
+    "title": "東京23FC vs 東京ユナイテッドFC（第60回関東サッカーリーグ1部）",
+    "start_time": "13:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "5月16日(土)\n1:00 PM\n東京23FC\n1\n1\n東京ユナイテッドFC\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-07-26",
+    "end_date": "",
+    "title": "東京23FC vs SHIBUYA CITY FC（第60回関東サッカーリーグ1部）",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "7月26日(日)\n5:00 PM\n東京23FC\n1\n4\nSHIBUYA CITY FC\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-09-05",
+    "end_date": "",
+    "title": "東京23FC vs 流通経済大学ドラゴンズ龍ヶ崎（第60回関東サッカーリーグ1部）",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "9月5日(土)\n5:00 PM\n東京23FC\n4\n1\n流通経済大学ドラゴンズ龍ヶ崎\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-09-13",
+    "end_date": "",
+    "title": "東京23FC vs 南葛SC（第60回関東サッカーリーグ1部）",
+    "start_time": "17:30",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "9月13日(日)\n5:30 PM\n東京23FC\n2\n0\n南葛SC\nスピアーズえどりくフィールド"
    }
   ]
  }
