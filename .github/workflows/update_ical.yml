@@ -90,7 +90,7 @@ jobs:
 
       - name: Audit generated ICS (informational)
         continue-on-error: true
-        run: python tools/audit_ics.py ../events/edogawa_events.ics
+        run: python audit_ics.py ../events/edogawa_events.ics
 
       - name: Summarize why publishing was stopped
         if: failure()
