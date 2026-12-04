@@ -205,7 +205,7 @@ def save_venues(venues: dict[str, dict[str, Any]], path: Path) -> dict[str, int]
                  "lat": round(float(lat), 6) if lat is not None else None,
                  "lng": round(float(lon), 6) if lon is not None else None,
                  "coord": (v.get("coordinate_quality") or "venues") if lat is not None else "none",
-                 "cats": [VENUE_SRC + ":venue"], "refs": [{"src": VENUE_SRC, "name": name}]}
+                 "cats": [VENUE_SRC + ":venue"], "refs": [{"src": VENUE_SRC, "c": "venue", "i": len(places), "name": name}]}
             places.append(p); by_id[pid] = p; by_vname[name] = p
             stat["added"] += 1
         if alias != p["name"] and alias not in p.setdefault("aliases", []):
