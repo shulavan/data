@@ -1,1 +1,138 @@
+# 江戸川区イベント iCal の自動更新（毎朝6時）
+#   置き場所：shulavan/data リポジトリの .github/workflows/update_ical.yml
+#   プログラム … ical/（edogawa_ical.py ほか）
+#   生成結果   … events/（edogawa_events.ics・edogawa_events.json・source_status.json）
+#                → https://shulavan.github.io/data/events/edogawa_events.ics
+#   場所マスタ … edogawa-places.json（江戸川双六と共通。新しい会場はここへ追加されます）
+#   キャッシュ … ical/cache/
+#   事前準備   … Settings → Secrets and variables → Actions に GEMINI_API_KEY を登録
+#                Settings → Actions → General → Workflow permissions を「Read and write permissions」に
+name: Update Edogawa Events iCal
 
+on:
+  schedule:
+    - cron: "0 21 * * *" # 06:00 JST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: edogawa-events-ical
+  cancel-in-progress: false
+
+jobs:
+  build-ical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: ical
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: ical/requirements.txt
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Unit / integration / system tests (date frozen)
+        run: python -m unittest discover -s tests -t . -v
+
+      - name: Generate iCal and map JSON
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -u edogawa_ical.py --months 12
+
+      - name: Verify generated files are from the same run
+        run: |
+          python - <<'PY'
+          import json, pathlib, re
+          from datetime import date, datetime
+          from edogawa_ical import APP_VERSION   # 版番号はコードの APP_VERSION だけが唯一の定義
+          out = pathlib.Path("../events")
+          status = json.loads((out / "source_status.json").read_text(encoding="utf-8"))
+          data = json.loads((out / "edogawa_events.json").read_text(encoding="utf-8"))
+          ics = (out / "edogawa_events.ics").read_text(encoding="utf-8")
+          expected = (APP_VERSION, status.get("execution_id"), status.get("generated_at"))
+          actual = (data.get("app_version"), data.get("execution_id"), data.get("generated_at"))
+          if expected != actual:
+              raise SystemExit(f"JSON/status generation mismatch: {actual!r} != {expected!r}")
+          if status.get("app_version") != APP_VERSION:
+              raise SystemExit("source_status.json version mismatch")
+          quality = status.get("quality_audit", {})
+          window = status.get("date_window", {})
+          if window.get("max_lookahead_days") != 60:
+              raise SystemExit("60-day publication window is missing or incorrect")
+          cutoff = date.fromisoformat(window["max_start_date"])
+          starts = re.findall(r"^DTSTART(?:;[^:]*)?:(\d{8})", ics, flags=re.MULTILINE)
+          outside_window = [value for value in starts if datetime.strptime(value, "%Y%m%d").date() > cutoff]
+          if outside_window:
+              raise SystemExit(f"Events beyond 60-day window found: {outside_window[:5]}")
+          if quality.get("duplicate_uid_count", 0) or quality.get("invalid_date_ranges", 0) or quality.get("outside_or_unverified_locations", 0) or quality.get("missing_coordinates", 0):
+              raise SystemExit(f"Quality audit failed: {quality!r}")
+          for marker in (f"PRODID:-//Edogawa Ward Events//JP v{APP_VERSION}//EN",
+                         f"X-EDOGAWA-EXECUTION-ID:{status['execution_id']}",
+                         f"X-EDOGAWA-GENERATED-AT:{status['generated_at']}"):
+              if marker not in ics:
+                  raise SystemExit("iCal/status generation mismatch: " + marker)
+          print(f"Verified v{APP_VERSION} generation:", status["execution_id"], status["generated_at"])
+          print("Events:", status.get("totals", {}).get("unique_events"))
+          print("60-day window:", window.get("today"), "through", window.get("max_start_date"),
+                "removed:", window.get("removed_beyond_window", 0))
+          PY
+
+      - name: Audit generated ICS (informational)
+        continue-on-error: true
+        run: python tools/audit_ics.py ../events/edogawa_events.ics
+
+      - name: Summarize why publishing was stopped
+        if: failure()
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          p = pathlib.Path("../events/source_status_failed.json")
+          if not p.exists():
+              print("source_status_failed.json なし: テストまたは取得前の段階で失敗しています。")
+          else:
+              h = json.loads(p.read_text(encoding="utf-8")).get("primary_source_health", {})
+              print("失敗条件:", *h.get("failed_conditions", []), sep="\n  - ")
+              for name, d in h.get("per_source", {}).items():
+                  print(f"  [{d['verdict']}] {name}: {d['reason']} top={d['top_rejections']}")
+          PY
+
+      - name: Upload source diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: edogawa-ical-diagnostics
+          path: |
+            events/source_status.json
+            events/source_status_failed.json
+            events/edogawa_events.ics
+            events/edogawa_events.json
+            edogawa-places.json
+            ical/cache/stadium_gemini_raw.json
+            ical/cache/ai_sources_raw.json
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Commit all generated outputs together
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ../events/edogawa_events.ics ../events/edogawa_events.json ../events/source_status.json ../edogawa-places.json cache/geocoding_cache.json
+          [ -f cache/gemini_cache.json ] && git add cache/gemini_cache.json || true   # Gemini解釈結果のキャッシュ（同じ画像を毎日送り直さない）
+          [ -f cache/gemini_ai_cache.json ] && git add cache/gemini_ai_cache.json || true   # AI資料・告知文の解釈結果キャッシュ
+          if git diff --cached --quiet; then
+            echo "No calendar data changes"
+          else
+            git commit -m "Update Edogawa events calendar"
+            git push
+          fi
