@@ -1,10 +1,14 @@
 # 江戸川双六・江戸川イベントiCal 共通の「場所マスタ」 edogawa-places.json を作ります
-#   使い方: python3 build_places.py <データのフォルダ> <出力フォルダ>
+#   使い方: python3 build_places.py <データのフォルダ> <出力フォルダ> [確認用レポートのフォルダ]
 #   ・各ファイルの場所（名前・住所・緯度経度）を1つの一覧にまとめ、同じ場所は1件にして固定のID（ep_xxxxxxxx）を付けます
 #   ・すでに出力フォルダに edogawa-places.json があれば、そのIDを引き継ぎます（IDは変わりません）
+#   ・元の個別ファイル（conveni.json など）が無い出どころは、edogawa-places.json の中の記録（refs）から作り直します。
+#     ある出どころのデータを新しくしたいときだけ、元の形のファイル（例: 新しい conveni.json）をデータのフォルダに置いて実行してください。
+#   例（data リポジトリで）: python3 tools/build_places.py . .
 import json, sys, re, math, hashlib, unicodedata, collections, os, datetime
 
 SRC_DIR, OUT_DIR = sys.argv[1], sys.argv[2]
+REPORT_DIR = sys.argv[3] if len(sys.argv) > 3 else None   # 3つ目にフォルダを指定したときだけ、確認用の places_report.json・places_review.csv を書きます
 def ld(name):
     with open(os.path.join(SRC_DIR, name), encoding='utf-8') as f: return json.load(f)
 
@@ -47,56 +51,73 @@ def num(v):
     except: return None
 
 # ---------- 読み込み（出どころ・分類つき） ----------
+#   各出どころは、元のファイルがデータのフォルダにあればそこから、無ければ今の edogawa-places.json の中（refs）から読みます。
+#   （元のファイルを消したあとも作り直せます。新しいデータに入れかえたいときだけ、元の形のファイルを置いてください）
 SOURCES = {
-  'game':     {'file':'sugoroku-data.json', 'label':'江戸川双六 ゲーム内データ', 'license':'', 'attribution':''},
+  'game':     {'file':'sugoroku-data.json', 'label':'江戸川双六 ゲーム内データ（facilities・destinations）', 'license':'', 'attribution':''},
   'opendata': {'file':'edogawa-opendata.json', 'label':'江戸川区オープンデータ（地図データ）', 'license':'CC BY 4.0', 'attribution':'江戸川区オープンデータ（CC BY 4.0）を加工して作成'},
   'hotels':   {'file':'edogawa-hotels.json', 'label':'楽天トラベル（楽天ウェブサービス）', 'license':'', 'attribution':'Supported by 楽天ウェブサービス'},
   'conveni':  {'file':'conveni.json', 'label':'コンビニ', 'license':'', 'attribution':''},
   'pachinko': {'file':'pachinko.json', 'label':'パチンコ店', 'license':'', 'attribution':''},
   'fishing':  {'file':'fishing.json', 'label':'釣り場', 'license':'', 'attribution':''},
-  'sento':    {'file':'publicBus.json', 'label':'銭湯', 'license':'', 'attribution':''},
-  'venues':   {'file':'（このファイルの中：iCal生成が追加・更新します）', 'label':'江戸川イベントiCal 会場辞書', 'license':'', 'attribution':''},
+  'sento':    {'file':'publicBus.json', 'label':'銭湯（publicBus.json）', 'license':'', 'attribution':''},
+  'venues':   {'file':'edogawa_venues.json', 'label':'江戸川イベントiCal 会場辞書（iCal生成が追加・更新します）', 'license':'', 'attribution':''},
 }
 recs = []
-def add(src, cat, name, addr, lat, lng, extra=None, quality=None, aliases=()):
+def add(src, cat, idx, name, addr, lat, lng, extra=None, quality=None, aliases=()):
     name = nfkc(name)
     if not name: return
-    recs.append({'src':src, 'cat':cat, 'name':name, 'address':nfkc(addr), 'lat':num(lat), 'lng':num(lng),
+    recs.append({'src':src, 'cat':cat, 'idx':idx, 'name':name, 'address':nfkc(addr), 'lat':num(lat), 'lng':num(lng),
                  'extra':extra or {}, 'q':quality, 'aliases':[nfkc(a) for a in aliases if a and nfkc(a) != name]})
+def has_file(name): return os.path.exists(os.path.join(SRC_DIR, name))
+OLD = None
+for mp in (os.path.join(OUT_DIR, 'edogawa-places.json'), os.path.join(SRC_DIR, 'edogawa-places.json')):
+    if os.path.exists(mp): OLD = json.load(open(mp, encoding='utf-8')); break
+META = {k: dict(((OLD or {}).get('sources', {}).get(k, {}) or {}).get('meta', {})) for k in SOURCES}
+def from_master(src):
+    for p in (OLD or {}).get('places', []):
+        for r in p.get('refs', []):
+            if r.get('src') != src: continue
+            x = r.get('x') or {}
+            ll = r.get('ll') or ([x['lat'], x['lng']] if src == 'venues' and 'lat' in x else [p.get('lat'), p.get('lng')])   # 古い形（会場の x.lat）にも対応
+            cat = r.get('c') or next((c.split(':', 1)[1] for c in p.get('cats', []) if c.startswith(src + ':')), src)
+            add(src, cat, r.get('i', 0), r['name'], r['a'] if 'a' in r else p.get('address'),
+                ll[0], ll[1], r.get('x') if src != 'venues' else None, quality=r.get('q') or x.get('q') or (p.get('coord') if src == 'venues' else None),
+                aliases=p.get('aliases', []) if src == 'venues' else ())
+def meta_of(d, skip): return {k: v for k, v in d.items() if k not in skip and not isinstance(v, (list, dict))} if isinstance(d, dict) else {}
+def strip(x, keys): return {k: v for k, v in x.items() if k not in keys}
 
-S = ld('sugoroku-data.json')
-for cat, lst in S['facilities'].items():
-    for x in lst: add('game', 'facilities.' + cat, x['name'], x.get('address'), x['lat'], x['lng'], {k:v for k,v in x.items() if k not in ('name','lat','lng','address')})
-for cat, lst in S['destinations'].items():
-    for x in lst: add('game', 'destinations.' + cat, x['name'], x.get('address'), x['lat'], x['lng'])
-O = ld('edogawa-opendata.json')
-for cat, lst in O['groups'].items():
-    for x in lst: add('opendata', cat, x['name'], x.get('address'), x['lat'], x['lng'], {k:v for k,v in x.items() if k not in ('name','lat','lng','address')})
-for x in ld('edogawa-hotels.json')['hotels']:
-    add('hotels', 'hotel', x['name'], x.get('address'), x['lat'], x['lng'], {k:v for k,v in x.items() if k not in ('name','lat','lng','address')})
-for x in ld('conveni.json'): add('conveni', 'conveni', x['店舗名'], x.get('住所'), x['緯度'], x['経度'])
-for x in ld('pachinko.json'): add('pachinko', 'pachinko', x['店舗名'], x.get('住所'), x['緯度'], x['経度'], {k:v for k,v in x.items() if k not in ('店舗名','住所','緯度','経度')})
-for x in ld('fishing.json'): add('fishing', 'fishing', x['場所名'], x.get('住所'), x['緯度'], x['経度'], {k:v for k,v in x.items() if k not in ('場所名','住所','緯度','経度')})
-for x in ld('publicBus.json'): add('sento', 'sento', x['銭湯名'], x.get('住所'), x['緯度'], x['経度'], {k:v for k,v in x.items() if k not in ('銭湯名','住所','緯度','経度')})
-if os.path.exists(os.path.join(SRC_DIR, 'edogawa_venues.json')):
+S = ld('sugoroku-data.json') if has_file('sugoroku-data.json') else {}
+if S.get('facilities') or S.get('destinations'):
+    i = 0
+    for cat, lst in S.get('facilities', {}).items():
+        for x in lst: add('game', 'facilities.' + cat, i, x['name'], x.get('address'), x['lat'], x['lng'], strip(x, ('name','lat','lng','address'))); i += 1
+    for cat, lst in S.get('destinations', {}).items():
+        for x in lst: add('game', 'destinations.' + cat, i, x['name'], x.get('address'), x['lat'], x['lng'], strip(x, ('name','lat','lng','address'))); i += 1
+else: from_master('game')
+if has_file('edogawa-opendata.json'):
+    O = ld('edogawa-opendata.json'); META['opendata'] = meta_of(O, ()); i = 0
+    for cat, lst in O['groups'].items():
+        for x in lst: add('opendata', cat, i, x['name'], x.get('address'), x['lat'], x['lng'], strip(x, ('name','lat','lng','address'))); i += 1
+else: from_master('opendata')
+if has_file('edogawa-hotels.json'):
+    H = ld('edogawa-hotels.json'); META['hotels'] = meta_of(H, ('count',))
+    for i, x in enumerate(H['hotels']): add('hotels', 'hotel', i, x['name'], x.get('address'), x['lat'], x['lng'], strip(x, ('name','lat','lng','address')))
+else: from_master('hotels')
+JP = {'conveni':('conveni.json', '店舗名'), 'pachinko':('pachinko.json', '店舗名'), 'fishing':('fishing.json', '場所名'), 'sento':('publicBus.json', '銭湯名')}
+for src, (fn, nk) in JP.items():
+    if has_file(fn):
+        for i, x in enumerate(ld(fn)): add(src, src, i, x[nk], x.get('住所'), x['緯度'], x['経度'], strip(x, (nk, '住所', '緯度', '経度')))
+    else: from_master(src)
+if has_file('edogawa_venues.json'):
     # 移行前：iCal の会場辞書（edogawa_venues.json）から
     V = ld('edogawa_venues.json')
     by_name = collections.defaultdict(list)
     for alias, v in V.items(): by_name[(v['name'], v.get('address',''), v.get('latitude'), v.get('longitude'))].append(alias)
-    for (name, addr, lat, lng), aliases in by_name.items():
+    for i, ((name, addr, lat, lng), aliases) in enumerate(by_name.items()):
         v = V[aliases[0]]
-        add('venues', 'venue', name, addr, lat, lng, quality=v.get('coordinate_quality'), aliases=aliases)
-else:
-    # 移行後：会場辞書はマスタの中にあります（iCal生成が追加した会場＝ refs に venues があるもの）
-    mp = os.path.join(OUT_DIR, 'edogawa-places.json')
-    if not os.path.exists(mp): mp = os.path.join(SRC_DIR, 'edogawa-places.json')
-    for p in (json.load(open(mp, encoding='utf-8'))['places'] if os.path.exists(mp) else []):
-        vr = [r for r in p.get('refs', []) if r['src'] == 'venues']
-        if not vr: continue
-        own = len(p.get('refs', [])) == len(vr)   # 会場辞書だけの場所なら、マスタの位置をそのまま使う
-        x = vr[0].get('x', {})
-        add('venues', 'venue', vr[0]['name'], p.get('address'), p.get('lat') if own else x.get('lat'), p.get('lng') if own else x.get('lng'),
-            quality=p.get('coord') if own else x.get('q'), aliases=p.get('aliases', []))
+        add('venues', 'venue', i, name, addr, lat, lng, quality=v.get('coordinate_quality'), aliases=aliases)
+else: from_master('venues')
 
 # ---------- 同じ場所をまとめる ----------
 for r in recs: r['nn'] = norm_name(r['name']); r['bn'] = base_name(r['name']); r['ak'] = norm_addr(r['address'])
@@ -173,9 +194,8 @@ groups = collections.defaultdict(list)
 for i in range(len(recs)): groups[find(i)].append(i)
 old = {}
 op = os.path.join(OUT_DIR, 'edogawa-places.json')
-if os.path.exists(op):
-    for p in json.load(open(op, encoding='utf-8'))['places']:
-        for s in p.get('refs', []): old[(s['src'], s['name'])] = p['id']
+for p in (OLD or {}).get('places', []):
+    for s in p.get('refs', []): old.setdefault((s['src'], s['name']), p['id'])
 places = []; used_ids = set()
 for g, ids in groups.items():
     rs = [recs[i] for i in ids]
@@ -205,11 +225,13 @@ for g, ids in groups.items():
     p['coord'] = ('none' if main['lat'] is None else main['q'] or main['src'])
     p['cats'] = sorted({r['src'] + ':' + r['cat'] for r in rs})
     refs = []
-    for r in rs:
-        ref = {'src':r['src'], 'name':r['name']}
-        if r['extra']: ref.update({'x':r['extra']})
-        elif r['src'] == 'venues' and r['lat'] is not None and len(rs) > 1:
-            ref['x'] = {'lat':round(r['lat'], 6), 'lng':round(r['lng'], 6), 'q':r['q']}   # 会場辞書がもともと持っていた位置（作り直しのときに使います）
+    for r in sorted(rs, key=lambda r: (PRI.index(r['src']), r['idx'])):
+        ref = {'src':r['src'], 'c':r['cat'], 'i':r['idx'], 'name':r['name']}
+        if r['extra']: ref['x'] = r['extra']
+        if r['address'] != p['address'] and r['address']: ref['a'] = r['address']          # 元データでの住所（マスタの住所とちがうとき）
+        if r['lat'] is not None and (p['lat'] is None or dist(r, {'lat':p['lat'], 'lng':p['lng']}) > 1):
+            ref['ll'] = [round(r['lat'], 6), round(r['lng'], 6)]                            # 元データでの位置（マスタの位置とちがうとき）
+        if r['src'] == 'venues' and r['q']: ref['q'] = r['q']
         refs.append(ref)
     p['refs'] = refs
     places.append(p)
@@ -218,8 +240,8 @@ places.sort(key=lambda p: (p['cats'][0], p['name']))
 out = {
   'version':'1.0',
   'updated':datetime.date.today().isoformat(),
-  'note':'江戸川双六・江戸川イベントiCal 共通の場所マスタ。id は固定（ep_xxxxxxxx）。cats は「出どころ:分類」、refs は元データでの名前と追加の項目です。',
-  'sources':{k:{kk:vv for kk, vv in v.items() if kk != 'file'} | {'file':v['file']} for k, v in SOURCES.items()},
+  'note':'江戸川双六・江戸川イベントiCal 共通の場所マスタ。id は固定（ep_xxxxxxxx）。lat/lng はまとめた位置。cats は「出どころ:分類」。refs は元データでの記録（src 出どころ・c 分類・i 元の並び順・name 名前・x 追加の項目・a 元の住所・ll 元の位置）。',
+  'sources':{k:{kk:vv for kk, vv in v.items() if kk != 'file'} | ({'meta':META[k]} if META.get(k) else {}) for k, v in SOURCES.items()},
   'places':places,
 }
 os.makedirs(OUT_DIR, exist_ok=True)
@@ -240,13 +262,15 @@ for ids in groups.values():
     rs = [recs[i] for i in ids]
     if any(r['src'] == 'venues' and r['lat'] is None for r in rs) and any(r['lat'] is not None for r in rs): vg += 1
 rep['venues_got_coords'] = vg
-with open(os.path.join(OUT_DIR, 'places_report.json'), 'w', encoding='utf-8') as f:
+if REPORT_DIR:
+  with open(os.path.join(REPORT_DIR, 'places_report.json'), 'w', encoding='utf-8') as f:
     json.dump(rep, f, ensure_ascii=False, indent=1, default=dict)
 REVIEW = [x for x in REVIEW if find(x[1]) != find(x[2]) or x[0].startswith('同じ出どころ')]
 lines = ['種類\t名前A（出どころ）\t名前B（出どころ）\t距離m\t住所A\t住所B']
 for kind, i, j, d in REVIEW:
     a, b = recs[i], recs[j]
     lines.append(f"{kind}\t{a['name']}（{a['src']}）\t{b['name']}（{b['src']}）\t{'' if d is None else d}\t{a['address']}\t{b['address']}")
-with open(os.path.join(OUT_DIR, 'places_review.csv'), 'w', encoding='utf-8-sig') as f: f.write('\n'.join(','.join('"' + c.replace('"', '""') + '"' for c in l.split('\t')) for l in lines) + '\n')   # Excelで開けるCSV
+if REPORT_DIR:
+  with open(os.path.join(REPORT_DIR, 'places_review.csv'), 'w', encoding='utf-8-sig') as f: f.write('\n'.join(','.join('"' + c.replace('"', '""') + '"' for c in l.split('\t')) for l in lines) + '\n')   # Excelで開けるCSV
 print(json.dumps(rep, ensure_ascii=False, default=dict))
 print('review', len(REVIEW), collections.Counter(k for k, *_ in REVIEW))
