@@ -1107,9 +1107,6 @@
    }
   ]
  },
- "e9d925887482bc053d50047f305077b07e950cf4f88d8f6e27f1fcdf04e00cb6": {
-  "events": []
- },
  "fc70a3101ec43c58e95935467a8de39f0f64a185418a4859ea05d3c37c7e5caa": {
   "events": [
    {
@@ -4841,7 +4838,28 @@
    }
   ]
  },
- "d047d28ac4c178a2f75971b4e02496615c7f23590b8202dbd0e94934e6dfa580": {
+ "179249e768ff669cfacf19aa9d6fbfe49c8bf0c06abdaa88b431e5aea1a78b35": {
+  "events": []
+ },
+ "224e88939000193fe24ed167ab8414cdbc7140e0607778a9794b81737998ad3b": {
+  "events": [
+   {
+    "date": "2024-06-16",
+    "end_date": "",
+    "title": "アジサイまつり",
+    "start_time": "10:00",
+    "end_time": "16:00",
+    "venue": "篠崎公園アジサイ園周辺",
+    "address": "",
+    "kind": "event",
+    "notes": "少雨決行、荒天中止",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "アジサイまつり【令和6年6月16日(日)開催】"
+   }
+  ]
+ },
+ "84b4d70f7171d99fa10ce2432477c693f3c6e51e4a5abc85f679a0d80288c982": {
   "events": [
    {
     "date": "2026-04-11",
@@ -4855,7 +4873,7 @@
     "notes": "",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "4月11日(土) 1:00 PM 東京23FC 0 0 東邦チタニウム スピアーズえどりくフィールド"
+    "evidence": "4月11日(土) 1:00 PM 東邦チタニウム スピアーズえどりくフィールド"
    },
    {
     "date": "2026-05-16",
@@ -4869,7 +4887,7 @@
     "notes": "",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "5月16日(土) 1:00 PM 東京23FC 1 1 東京ユナイテッドFC スピアーズえどりくフィールド"
+    "evidence": "5月16日(土) 1:00 PM 東京ユナイテッドFC スピアーズえどりくフィールド"
    },
    {
     "date": "2026-07-26",
@@ -4883,7 +4901,7 @@
     "notes": "",
     "weekday": "日",
     "confidence": 1.0,
-    "evidence": "7月26日(日) 5:00 PM 東京23FC 1 4 SHIBUYA CITY FC スピアーズえどりくフィールド"
+    "evidence": "7月26日(日) 5:00 PM SHIBUYA CITY FC スピアーズえどりくフィールド"
    },
    {
     "date": "2026-09-05",
@@ -4897,7 +4915,7 @@
     "notes": "",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "9月5日(土) 5:00 PM 東京23FC 4 1 流通経済大学ドラゴンズ龍ヶ崎 スピアーズえどりくフィールド"
+    "evidence": "9月5日(土) 5:00 PM 流通経済大学ドラゴンズ龍ヶ崎 スピアーズえどりくフィールド"
    },
    {
     "date": "2026-09-13",
@@ -4911,7 +4929,95 @@
     "notes": "",
     "weekday": "日",
     "confidence": 1.0,
-    "evidence": "9月13日(日) 5:30 PM 東京23FC 2 0 南葛SC スピアーズえどりくフィールド"
+    "evidence": "9月13日(日) 5:30 PM 南葛SC スピアーズえどりくフィールド"
+   }
+  ]
+ },
+ "fe0ebec22d85802103d4cc6f37b3c29c931b30528a2d3d9b236ec4dab2ec1813": {
+  "events": [
+   {
+    "date": "2026-04-11",
+    "end_date": "",
+    "title": "東京23FC vs東邦チタニウム (関東サッカーリーグ1部)",
+    "start_time": "13:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "4月11日(土) 13:00KO vs東邦チタニウム"
+   },
+   {
+    "date": "2026-05-16",
+    "end_date": "",
+    "title": "東京23FC vs東京ユナイテッドFC (関東サッカーリーグ1部)",
+    "start_time": "13:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "5月16日(土) 13:00KO vs東京ユナイテッドFC"
+   },
+   {
+    "date": "2026-07-26",
+    "end_date": "",
+    "title": "東京23FC vsSHIBUYA CITY FC (関東サッカーリーグ1部)",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "7月26日(日) 17:00KOvsSHIBUYA CITY FC"
+   },
+   {
+    "date": "2026-08-22",
+    "end_date": "",
+    "title": "東京23FC vsエリース豊島FC (関東サッカーリーグ1部)",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "8月22日(土) 17:00KO vsエリース豊島FC"
+   },
+   {
+    "date": "2026-09-05",
+    "end_date": "",
+    "title": "東京23FC vs流通経済大学ドラゴンズ龍ヶ崎 (関東サッカーリーグ1部)",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "9月5日(土) 17:00KO vs流通経済大学ドラゴンズ龍ヶ崎"
+   },
+   {
+    "date": "2026-09-13",
+    "end_date": "",
+    "title": "東京23FC vs南葛SC (関東サッカーリーグ1部)",
+    "start_time": "17:30",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "9月13日(日) 17:30KO vs南葛SC"
    }
   ]
  }

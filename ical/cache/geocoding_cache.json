@@ -646,5 +646,23 @@
     "lon": 139.866028,
     "municipality": "江戸川区",
     "provider": "GSI"
+  },
+  "東京都江戸川区臨海町6丁目2番3号": {
+    "lat": 35.640774,
+    "lon": 139.855331,
+    "municipality": "江戸川区",
+    "provider": "GSI"
+  },
+  "東京都江戸川区北葛西3-2-1": {
+    "lat": 35.671516,
+    "lon": 139.858459,
+    "municipality": "江戸川区",
+    "provider": "GSI"
+  },
+  "東京都江戸川区瑞江2-5-7": {
+    "lat": 35.694172,
+    "lon": 139.897446,
+    "municipality": "江戸川区",
+    "provider": "GSI"
   }
 }
