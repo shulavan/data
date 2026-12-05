@@ -2290,26 +2290,6 @@
  "8fc004c04b8dc9be20f18b207ae38eeb41e8e84274f18ca0bf0695bf9818e010": {
   "events": []
  },
- "2dd06e5e7a1272d848a193d84ed473bacaf06a45c2e3e0e29465cbbd621eab67": {
-  "events": []
- },
- "74ce5250753f058f8edf4d7f67384126a119f4bfdfcce3f8a341118d3fc174c7": {
-  "events": [
-   {
-    "date": "2026-12-20",
-    "title": "赤ちゃんのハイハイレース",
-    "start_time": "",
-    "end_time": "",
-    "venue": "はぐ♡すまひろば",
-    "address": "江戸川区・小岩",
-    "kind": "event",
-    "notes": "",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "12月20日(日)、赤ちゃんのハイハイレースを"
-   }
-  ]
- },
  "e7597eba9995691ee8ee397f565acc08d78ecfb3e3f5f791769bf17c290b4858": {
   "events": []
  },
@@ -4754,7 +4734,25 @@
    }
   ]
  },
- "b4eb4560e11085a84c8837d2db8f9e67221d4837ff2795f04ca57518f2bc80ad": {
+ "8a349d560cacf48f4f5eae79eb142e7e0526f4c64e3270b4bb6afd9e0410d53a": {
+  "events": []
+ },
+ "11b7f0fecfd398ab3d72abc31596f64ff3d660ab70afbd0ec30137e918252345": {
+  "events": []
+ },
+ "fbfbbb837232cb15c1bdd2cc951464bbaf605a55fd05a807ffec4808c41bc8c5": {
+  "events": []
+ },
+ "c257e3fa5b8633e2637bb6a98016b4805721573037ce9cac16a5bc59e9ce78f2": {
+  "events": []
+ },
+ "d8a4b10a2b5d26cf2f56fa3e370db5691008d2921fa851f658460db0532fc562": {
+  "events": []
+ },
+ "fc972b894d01ce48ee752e0d6a01f02fc201e5d351a06542af7598770307d487": {
+  "events": []
+ },
+ "d047d28ac4c178a2f75971b4e02496615c7f23590b8202dbd0e94934e6dfa580": {
   "events": [
    {
     "date": "2026-04-11",
