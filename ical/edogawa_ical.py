@@ -57,7 +57,7 @@ UTC = timezone.utc
 # テスト・再現実行用に EDOGAWA_TODAY=YYYY-MM-DD で「今日」を固定できる（未設定なら実日付）。
 TODAY = (date.fromisoformat(os.environ["EDOGAWA_TODAY"]) if os.environ.get("EDOGAWA_TODAY")
          else datetime.now(JST).date())
-APP_VERSION = "3.2.36"
+APP_VERSION = "3.2.37"
 
 OUTPUT_ICS = EVENTS_DIR / "edogawa_events.ics"
 OUTPUT_JSON = EVENTS_DIR / "edogawa_events.json"
@@ -4184,7 +4184,7 @@ def parse_cinepal() -> tuple[list[Event], dict[str, Any]]:
         desc += "\n上映時刻・期間は変更になる場合があります。タワーホール船堀の休館日（年末年始など）は上映がありません。"
         if official:
             desc += f"\n作品公式サイト: {official}"
-        ev = make_event(f"【映画】{title}", (start, end), CINEPAL_VENUE, "", CINEPAL_URL, name, category="映画",
+        ev = make_event(title, (start, end), CINEPAL_VENUE, "", CINEPAL_URL, name, category="映画",
                         default_venue="タワーホール船堀", image_url=image, priority=5, description=desc)
         if ev:
             events.append(ev); status["accepted"] += 1
@@ -4234,7 +4234,7 @@ def parse_cinepal() -> tuple[list[Event], dict[str, Any]]:
         if runtime:
             desc += f"（上映時間 {runtime.group(1)}分）"
         desc += "\n上映時刻・期間は変更になる場合があります。タワーホール船堀の休館日（年末年始など）は上映がありません。"
-        ev = make_event(f"【映画】{title}", (start, end), CINEPAL_VENUE, "", CINEPAL_URL, name, category="映画",
+        ev = make_event(title, (start, end), CINEPAL_VENUE, "", CINEPAL_URL, name, category="映画",
                         default_venue="タワーホール船堀", image_url=image, priority=5, description=desc)
         if ev:
             events.append(ev); status["accepted"] += 1
@@ -4725,6 +4725,7 @@ def scrape_all(months: int = 12, include_supplements: bool = True) -> tuple[list
 
     merged_before_window = merge_events(split_multiday_timed(all_events))
     merged, lookahead_removed = filter_events_by_lookahead(merged_before_window)
+    reports["titles_with_leading_label_moved"] = finalize_titles(merged)
     image_backfill = backfill_images(merged)
     coordinate_validation = validate_event_coordinates(merged)
     reports["place_links"] = link_event_places(merged)
@@ -4849,6 +4850,41 @@ def uid_collision_groups(events: Iterable[Event]) -> dict[str, list[Event]]:
     for ev in events:
         groups.setdefault(make_uid(ev), []).append(ev)
     return {uid: grp for uid, grp in groups.items() if len(grp) > 1}
+
+
+# v3.2.37: 題名の先頭のラベル（【小岩】【全2回講座】【ライブ配信/アーカイブ配信】等）を末尾へ移す。
+# カレンダーアプリの月表示では先頭の5〜6文字しか見えないため、先頭は催しの名前にする（分類は ICS で末尾に [分類] を付けている）。
+# 分類と同じラベル（【映画】→分類「映画」）と、告知の飾り（【まもなく!】【NEW】等）は消す。「」『』で始まる題名は名前の一部なので動かさない。
+_LEADING_LABEL = re.compile(r"^\s*(【[^】]{1,30}】|［[^］]{1,30}］|\[[^\]]{1,30}\]|〔[^〕]{1,30}〕|≪[^≫]{1,30}≫|《[^》]{1,30}》)\s*")
+_NOISE_LABEL = re.compile(r"^(?:まもなく|もうすぐ|間もなく|new|新着|新規|好評|大好評|残りわずか|残席わずか|お知らせ|重要|速報|再掲|更新|追加|注目|おすすめ|急募|ピックアップ|pickup)[!！]*$", re.I)
+
+
+def move_leading_labels(title: str, category: str = "") -> str:
+    rest, labels = title, []
+    cat_words = {norm(category), norm(normalize_category(category))} - {""}
+    while True:
+        m = _LEADING_LABEL.match(rest)
+        if not m or not rest[m.end():].strip():
+            break
+        label = m.group(1)
+        inner = norm(label[1:-1])
+        rest = rest[m.end():]
+        if inner in cat_words or _NOISE_LABEL.match(inner):
+            continue
+        labels.append(label)
+    if rest is title:
+        return title
+    return (rest.strip() + "".join(labels)).strip() or title
+
+
+def finalize_titles(events: list[Event]) -> int:
+    changed = 0
+    for ev in events:
+        new = move_leading_labels(ev.title, ev.category)
+        if new != ev.title:
+            ev.title = new
+            changed += 1
+    return changed
 
 
 def assign_uids(events: list[Event]) -> list[str]:
