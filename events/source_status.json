@@ -1,8 +1,8 @@
 {
-  "app_version": "3.2.36",
+  "app_version": "3.2.37",
   "mode": "live",
   "coverage_complete": false,
-  "generated_at": "2026-12-05T09:59:10.827378+09:00",
+  "generated_at": "2026-12-05T13:21:26.409315+09:00",
   "timezone": "Asia/Tokyo",
   "months_requested": 12,
   "scope": "江戸川区内の開催場所を確認できたイベントのみ",
@@ -1459,7 +1459,7 @@
         }
       },
       "detail_failed": 1,
-      "previous_accepted": 390,
+      "previous_accepted": 392,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
@@ -1786,22 +1786,23 @@
       "status": "ok",
       "candidate_links": 7,
       "detail_success": 0,
-      "accepted": 5,
+      "accepted": 4,
       "rejected": {
-        "outside_address": 1,
-        "non_event_or_empty_title": 1
+        "non_event_or_empty_title": 2,
+        "outside_address": 1
       },
       "http_status": 200,
-      "bytes": 562590,
+      "bytes": 562608,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
       "rejected_samples": {
+        "non_event_or_empty_title": [
+          "【受付終了】クズのつる外しとクリスマスリース・正月飾り作り",
+          "【受付終了】法大生と探検!自然の宝探し"
+        ],
         "outside_address": [
           "樹と友達になろう"
-        ],
-        "non_event_or_empty_title": [
-          "【受付終了】法大生と探検!自然の宝探し"
         ]
       },
       "previous_accepted": 5,
@@ -1810,11 +1811,11 @@
         "reason": "",
         "top_rejections": [
           [
-            "outside_address",
-            1
+            "non_event_or_empty_title",
+            2
           ],
           [
-            "non_event_or_empty_title",
+            "outside_address",
             1
           ]
         ]
@@ -1870,8 +1871,8 @@
       "rejected_samples": {
         "no_event_date": [
           "1月からの教室のお知らせ(ママとベビーの体操教室・親子体操教室)",
-          "【江戸川区】当面取り組むスポーツ施設整備事業",
-          "エドリク短距離記録会"
+          "エドリク短距離記録会",
+          "車いす優先利用日のお知らせ【11/4更新】"
         ],
         "date_without_year": [
           "スピアーズえどりくフィールド",
@@ -2550,7 +2551,7 @@
       "name": "江戸川まいぷれ",
       "url": "https://edogawa.mypl.net/event/",
       "http_status": 200,
-      "bytes": 66477,
+      "bytes": 66480,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
@@ -2593,7 +2594,7 @@
           "子育てイベント|はぐ♡すまひろば"
         ]
       },
-      "previous_accepted": 0,
+      "previous_accepted": 15,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
@@ -3130,7 +3131,7 @@
       "name": "アリオ葛西",
       "url": "https://kasai.ario.jp/event/",
       "http_status": 200,
-      "bytes": 86140,
+      "bytes": 86126,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
@@ -3146,7 +3147,7 @@
         "SDGsをたのしくまなべるサイト「みらいたうん」の今月のえほんが更新されたよ!",
         "第2・第4土曜日はおトクな請求時5%OFF!",
         "超Pay祭 paypayスクラッチくじ",
-        "12月めちゃトク祭(開催告知)",
+        "12月めちゃトク祭",
         "8のつく日はnanacoポイント4倍! 8のつく日",
         "アリオ、グランツリー武蔵小杉、プライムツリー赤池、セブンパーク天美で5%戻ってく",
         "ポイントアップキャンペーン nanacoポイント5倍"
@@ -3277,8 +3278,8 @@
         "geocode_failed_or_out_of_bounds": 2,
         "duplicate": 1
       },
-      "calls": 8,
-      "cache_hits": 68,
+      "calls": 3,
+      "cache_hits": 73,
       "skipped_budget": 0,
       "documents": [
         {
@@ -3481,7 +3482,7 @@
           "url": "https://www.edogawa-3field.jp/athletics/access/",
           "accepted": 0,
           "rejected": {},
-          "cache": "miss",
+          "cache": "hit",
           "extracted": 0
         },
         {
@@ -3501,8 +3502,17 @@
           "rejected": {
             "date_too_far": 8
           },
-          "cache": "miss",
+          "cache": "hit",
           "extracted": 13
+        },
+        {
+          "source": "江戸川陸上競技場",
+          "title": "バリアフリー情報",
+          "url": "https://www.edogawa-3field.jp/athletics/barrier-free/",
+          "accepted": 0,
+          "rejected": {},
+          "cache": "hit",
+          "extracted": 0
         },
         {
           "source": "江戸川陸上競技場",
@@ -3515,8 +3525,8 @@
         },
         {
           "source": "江戸川陸上競技場",
-          "title": "バリアフリー情報",
-          "url": "https://www.edogawa-3field.jp/athletics/barrier-free/",
+          "title": "アクセス・周辺多目的トイレ情報",
+          "url": "http://www.edogawa-3field.jp/athletics/access/",
           "accepted": 0,
           "rejected": {},
           "cache": "hit",
@@ -3535,15 +3545,6 @@
           "source": "江戸川陸上競技場",
           "title": "バリアフリー情報",
           "url": "http://www.edogawa-3field.jp/athletics/barrier-free/",
-          "accepted": 0,
-          "rejected": {},
-          "cache": "miss",
-          "extracted": 0
-        },
-        {
-          "source": "江戸川陸上競技場",
-          "title": "アクセス・周辺多目的トイレ情報",
-          "url": "http://www.edogawa-3field.jp/athletics/access/",
           "accepted": 0,
           "rejected": {},
           "cache": "hit",
@@ -4011,7 +4012,7 @@
           "url": "https://edogawa.mypl.net/inquiry/event_entry",
           "accepted": 0,
           "rejected": {},
-          "cache": "miss",
+          "cache": "hit",
           "extracted": 0
         },
         {
@@ -4022,7 +4023,7 @@
           "rejected": {
             "geocode_failed_or_out_of_bounds": 1
           },
-          "cache": "miss",
+          "cache": "hit",
           "extracted": 1
         },
         {
@@ -4269,9 +4270,9 @@
           "pages": 0,
           "candidates": 0,
           "page_errors": [
-            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x765bcc3f2bd0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
-            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2026/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x765bca123f50>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
-            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x765bcc5f7410>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))"
+            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x790effe12420>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
+            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2026/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x790effea5970>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
+            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x790efc5b9100>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))"
           ],
           "url_context": 1
         },
@@ -4295,7 +4296,7 @@
       "unresolved_venues": [
         "葛西小学校・小岩小学校ほか"
       ],
-      "previous_accepted": 105,
+      "previous_accepted": 110,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
@@ -4336,9 +4337,10 @@
   ],
   "places_master": {
     "added": 0,
-    "alias_added": 3,
+    "alias_added": 0,
     "coords_filled": 0
   },
+  "titles_with_leading_label_moved": 13,
   "place_links": {
     "linked": 435,
     "not_linked": 7,
@@ -4413,15 +4415,15 @@
     ]
   },
   "geocoding": {
-    "cache_hits": 111,
-    "gsi_queries": 4,
+    "cache_hits": 112,
+    "gsi_queries": 3,
     "nominatim_queries": 2,
-    "success": 1,
+    "success": 0,
     "failed": 3,
     "outside": 0
   },
   "totals": {
-    "raw_records": 624,
+    "raw_records": 623,
     "unique_events_before_date_window": 622,
     "image_backfill": {
       "attempted": 9,
@@ -4430,7 +4432,7 @@
     },
     "removed_beyond_60_days": 178,
     "unique_events": 444,
-    "deduplicated_records": 180,
+    "deduplicated_records": 179,
     "with_coordinates": 442,
     "without_coordinates": 2,
     "strict_edogawa_only": true
@@ -4467,7 +4469,7 @@
         "base_uid": "04587e212b0d8db00ce2dd5b03839d17@edogawa-events.local",
         "events": [
           {
-            "title": "【映画】わたしの知らない子どもたち",
+            "title": "わたしの知らない子どもたち",
             "start_date": "2026-12-04",
             "start_time": null,
             "end_time": null,
@@ -4476,7 +4478,7 @@
             "source": "船堀シネパル（映画）"
           },
           {
-            "title": "【映画】太陽を盗んだ男/4Kデジタルリマスター",
+            "title": "太陽を盗んだ男/4Kデジタルリマスター",
             "start_date": "2026-12-04",
             "start_time": null,
             "end_time": null,
@@ -4795,5 +4797,5 @@
       }
     }
   },
-  "execution_id": "b140f62abb560762"
+  "execution_id": "fb12ba74575d50dd"
 }
