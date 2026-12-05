@@ -2400,3 +2400,38 @@ class V3237TitleLabelTests(unittest.TestCase):
                          url="", category="区公式")]
         self.assertEqual(app.finalize_titles(evs), 1)
         self.assertEqual(evs[0].title, "作品展示【小岩】")
+
+
+class V3238QualityGateTests(unittest.TestCase):
+    """v3.2.38: 区公式トップページ（index.html）が「カテゴリ」という題で61日分登録された誤りの再発防止。"""
+
+    def _ev(self, title, url="https://www.city.edogawa.tokyo.jp/event/x.html",
+            source="江戸川区公式イベントカレンダー", desc="内容"):
+        return app.Event(title=title, start_date="2026-12-05", end_date="2026-12-05",
+                         venue="行船公園", address="東京都江戸川区北葛西3-2-1", url=url,
+                         source=source, category="区公式", description=desc)
+
+    def test_site_top_url_is_detected(self):
+        for u in ("https://www.city.edogawa.tokyo.jp/index.html", "https://www.city.edogawa.tokyo.jp/",
+                  "https://www.city.edogawa.tokyo.jp/event/index.html"):
+            self.assertTrue(app.is_site_top_url(u), u)
+        self.assertFalse(app.is_site_top_url("https://www.city.edogawa.tokyo.jp/event/makko1212.html"))
+
+    def test_category_label_title_is_non_event(self):
+        for t in ("カテゴリ", "カテゴリー", "メニュー", "トピックス", "ホーム"):
+            self.assertTrue(app.is_non_event_page(t), t)
+        self.assertTrue(app.is_non_event_page("江戸川区の支援体制", url="https://www.city.edogawa.tokyo.jp/index.html"))
+
+    def test_quality_gate_removes_label_and_top_page_records(self):
+        bad1 = self._ev("カテゴリ [区公式]", url="https://www.city.edogawa.tokyo.jp/index.html",
+                        desc="カテゴリ\nくらし・手続き\n子育て・教育")
+        bad2 = self._ev("【区公式】カテゴリ")
+        bad3 = self._ev("お知らせ", url="https://www.city.edogawa.tokyo.jp/index.html")
+        good = [self._ev("一之江抹香亭江戸園芸植物展示「春の七草展」"), self._ev("芋煮会", source="AI告知文: BUSHBASH"),
+                self._ev("印象派の夜明け前 バルビゾン派", url="http://www.bbcc.co.jp/", source="AI告知文: 関口美術館")]
+        kept, report = app.drop_untrustworthy([bad1, bad2, bad3] + good)
+        self.assertEqual([e.title for e in kept], [e.title for e in good])
+        self.assertEqual(report["removed"], 3)
+
+    def test_category_is_not_a_field_heading_title_for_detail(self):
+        self.assertEqual(app.untrustworthy_reason(self._ev("カテゴリ")), "title_is_site_label")
