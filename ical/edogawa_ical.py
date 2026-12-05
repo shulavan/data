@@ -57,7 +57,7 @@ UTC = timezone.utc
 # テスト・再現実行用に EDOGAWA_TODAY=YYYY-MM-DD で「今日」を固定できる（未設定なら実日付）。
 TODAY = (date.fromisoformat(os.environ["EDOGAWA_TODAY"]) if os.environ.get("EDOGAWA_TODAY")
          else datetime.now(JST).date())
-APP_VERSION = "3.2.37"
+APP_VERSION = "3.2.38"
 
 OUTPUT_ICS = EVENTS_DIR / "edogawa_events.ics"
 OUTPUT_JSON = EVENTS_DIR / "edogawa_events.json"
@@ -113,6 +113,12 @@ NON_EVENT_PAGE_TITLES = {
     "区内の主なイベント", "子育て教育", "まちづくり環境", "施設情報", "people",
     "このページに関するお問い合わせ", "このページに関するお問い合わせ先",
     "このページに関するお問合せ", "このページに関するお問合せ先",
+    # v3.2.38: サイトのナビ見出し（トップページの「カテゴリ」等）がタイトルになった誤登録を防ぐ
+    "カテゴリ", "カテゴリー", "カテゴリから探す", "カテゴリーから探す", "メニュー", "メインメニュー",
+    "グローバルナビゲーション", "トピックス", "注目情報", "ピックアップ", "おすすめ情報", "ホーム",
+    "本文", "本文へ", "本文へ移動", "ページの先頭へ", "ページトップへ", "サイト内検索", "検索",
+    "english", "menu", "home", "top", "category", "categories", "topics", "news", "index",
+    "江戸川区", "江戸川区ホームページ", "江戸川区公式ホームページ",
 }
 NON_EVENT_TITLE_PREFIXES = (
     "サイトマップ", "よくある質問", "よくある問い合わせ", "組織図", "組織一覧",
@@ -325,6 +331,14 @@ def is_members_only_event(title: str, text: str = "", source: str = "") -> bool:
     return False
 
 
+def is_site_top_url(url: str) -> bool:
+    """サイトのトップ・一覧のindex（/、/index.html、/event/index.html等）か。"""
+    if not url:
+        return False
+    path = urlparse(url).path.lower()
+    return path in ("", "/", "/index.html", "/index.htm", "/index.php", "/top.html", "/event/", "/event/index.html")
+
+
 def is_non_event_page(title: str, text: str = "", url: str = "") -> bool:
     """案内・カテゴリ・FAQ等をイベントとして誤登録しないための共通ゲート。"""
     if is_annual_overview_page(title, url) or is_application_closed(title):
@@ -332,6 +346,8 @@ def is_non_event_page(title: str, text: str = "", url: str = "") -> bool:
     # 「出品申込受付開始」「予約開始」等は、受付開始日の案内であって行事の開催日ではない。
     if re.search(r"(?:受付|申込み?|申し込み|応募|予約|募集|発売)開始", norm(title)):
         return True
+    if url and _same_host(url, CITY_BASE) and is_site_top_url(url):
+        return True  # 区公式サイトのトップページは個別イベントではない
     path_for_exclusion = urlparse(url).path.casefold() if url else ""
     # 子ども未来館の施設トップページはキャッチコピーや開催日一覧を含む案内ページであり、
     # 個別イベントではない。イベント詳細URLは除外しない。
@@ -2776,7 +2792,9 @@ def parse_city_calendar(months: int = 12) -> tuple[list[Event], dict[str, Any]]:
                     continue
                 full = urljoin(page_url, href)
                 path = urlparse(full).path
-                if not _same_host(full, CITY_BASE) or not ("/event/" in path or path.endswith(".html")):
+                # v3.2.38: 日別ページにはサイト共通のヘッダー/フッターリンク（トップページ等）も含まれる。
+                # 個別イベントは必ず /event/ 配下なので、それ以外（index.html等）は候補にしない。
+                if not _same_host(full, CITY_BASE) or "/event/" not in path or is_site_top_url(full):
                     continue
                 # 日別詳細リンクのテキストには開催日・時刻が記載される。開催日だけを採用。
                 m_date = re.search(r"20\d{2}年\d{1,2}月\d{1,2}日", raw)
@@ -4726,6 +4744,7 @@ def scrape_all(months: int = 12, include_supplements: bool = True) -> tuple[list
     merged_before_window = merge_events(split_multiday_timed(all_events))
     merged, lookahead_removed = filter_events_by_lookahead(merged_before_window)
     reports["titles_with_leading_label_moved"] = finalize_titles(merged)
+    merged, reports["quality_gate"] = drop_untrustworthy(merged)
     image_backfill = backfill_images(merged)
     coordinate_validation = validate_event_coordinates(merged)
     reports["place_links"] = link_event_places(merged)
@@ -4885,6 +4904,46 @@ def finalize_titles(events: list[Event]) -> int:
             ev.title = new
             changed += 1
     return changed
+
+
+_LABEL_KEY = lambda t: re.sub(r"[\s　・･/／｜|:：()（）【】\[\]［］]+", "", norm(t)).casefold()
+
+
+def untrustworthy_reason(ev: Event) -> str | None:
+    """配信直前の最終チェック。全ソース共通で、ユーザーに見せるべきでない記録の理由を返す。"""
+    bare = _LEADING_LABEL.sub("", ev.title or "")
+    bare = re.sub(r"(【[^】]*】|\[[^\]]*\]|［[^］]*］)\s*$", "", bare).strip()
+    key = _LABEL_KEY(bare)
+    if len(re.sub(r"\W", "", key)) < 2:
+        return "title_too_short"
+    labels = {_LABEL_KEY(x) for x in NON_EVENT_PAGE_TITLES}
+    if key in labels:
+        return "title_is_site_label"
+    if is_non_event_page(bare, "", "") and not any(w in bare for w in EVENT_WORDS):
+        return "title_is_field_label"
+    src = ev.source or ""
+    if ("区公式" in src or "江戸川区イベントカレンダー" in src) and ev.url and _same_host(ev.url, CITY_BASE) \
+            and is_site_top_url(ev.url):
+        return "city_site_top_page"
+    desc = (ev.description or "").lstrip()
+    if re.match(r"^(カテゴリー?|メニュー|本文へ|ページの先頭)\s*\n", desc) and "くらし" in desc[:80]:
+        return "description_is_site_navigation"
+    return None
+
+
+def drop_untrustworthy(events: list[Event]) -> tuple[list[Event], dict[str, Any]]:
+    kept, report = [], {"removed": 0, "reasons": {}, "samples": []}
+    for ev in events:
+        why = untrustworthy_reason(ev)
+        if why:
+            report["removed"] += 1
+            report["reasons"][why] = report["reasons"].get(why, 0) + 1
+            if len(report["samples"]) < 20:
+                report["samples"].append({"title": ev.title, "date": ev.start_date.isoformat() if hasattr(ev.start_date, "isoformat") else str(ev.start_date),
+                                          "source": ev.source, "url": ev.url, "reason": why})
+            continue
+        kept.append(ev)
+    return kept, report
 
 
 def assign_uids(events: list[Event]) -> list[str]:
