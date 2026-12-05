@@ -1957,12 +1957,12 @@ class CinepalTests(unittest.TestCase):
         with patch.object(app, "fetch_text", side_effect=fake_fetch({app.CINEPAL_URL: CINEPAL})), patch.object(app, "TODAY", DEC4):
             events, status = app.parse_cinepal()
         by = {e.title: e for e in events}
-        self.assertEqual(set(by), {"【映画】わたしの知らない子どもたち", "【映画】ゴジラ-0.0"})
-        w = by["【映画】わたしの知らない子どもたち"]
+        self.assertEqual(set(by), {"わたしの知らない子どもたち", "ゴジラ-0.0"})   # v3.2.37: 分類「映画」は末尾の [映画] だけ
+        w = by["わたしの知らない子どもたち"]
         self.assertEqual((w.start_date, w.end_date), ("2026-12-04", "2026-12-24"))
         self.assertIn("10:30", w.description)
         self.assertEqual(w.image_url, "https://www.towerhall.jp/tower/wp-content/uploads/2024/02/main-1.jpg")
-        g = by["【映画】ゴジラ-0.0"]
+        g = by["ゴジラ-0.0"]
         self.assertEqual(g.start_date, "2026-11-03")
         self.assertIn("10:00 / 12:50 / 15:40 / 18:30", g.description)
         self.assertIsNone(g.start_time)                          # 期間は終日扱い（回ごと・日ごとに分けない）
@@ -2362,3 +2362,41 @@ class ValidationTests(unittest.TestCase):
 if __name__ == "__main__":
     import unittest
     unittest.main()
+
+
+class V3237TitleLabelTests(unittest.TestCase):
+    """v3.2.37: 題名の先頭のラベルを末尾へ（カレンダーの月表示で先頭の数文字しか見えないため）。"""
+
+    def test_film_label_is_dropped_because_category_is_shown_at_the_end(self):
+        e = app.Event(title="ゴジラ-0.0", start_date="2026-11-03", end_date="2026-12-24", venue="船堀シネパル",
+                      address="", url="https://www.towerhall.jp/movie/", category="映画")
+        ics = app.build_ics([e])
+        self.assertIn("SUMMARY:ゴジラ-0.0 [映画]", ics)
+        self.assertEqual(app.move_leading_labels("【映画】ゴジラ-0.0", "映画"), "ゴジラ-0.0")
+
+    def test_leading_labels_move_to_the_end(self):
+        m = app.move_leading_labels
+        self.assertEqual(m("【小岩】環境をよくする絵画コンクール作品展示", "区公式"), "環境をよくする絵画コンクール作品展示【小岩】")
+        self.assertEqual(m("【全2回講座】どんな紙ができるかな", "区公式"), "どんな紙ができるかな【全2回講座】")
+        self.assertEqual(m("【ライブ配信/アーカイブ配信】第78回人権週間行事 講演と映画のつどい", "区公式"),
+                         "第78回人権週間行事 講演と映画のつどい【ライブ配信/アーカイブ配信】")
+        self.assertEqual(m("[EDONOWA]自分に合った販路の見つけ方", "区公式"), "自分に合った販路の見つけ方[EDONOWA]")
+        self.assertEqual(m("【NEW】【小岩】作品展", "区公式"), "作品展【小岩】")
+
+    def test_notice_decorations_are_dropped(self):
+        self.assertEqual(app.move_leading_labels("【まもなく!】12/5(土)学校説明会を実施します!", "学校公開"),
+                         "12/5(土)学校説明会を実施します!")
+
+    def test_quoted_names_and_label_only_titles_are_kept(self):
+        m = app.move_leading_labels
+        self.assertEqual(m("「なるとキッチン」のキッチンカー出店!", "商業施設"), "「なるとキッチン」のキッチンカー出店!")
+        self.assertEqual(m("「いつまでも動けるからだづくり」パネル展", "区公式"), "「いつまでも動けるからだづくり」パネル展")
+        self.assertEqual(m("【映画】", "映画"), "【映画】")
+
+    def test_finalize_titles_counts_changes(self):
+        evs = [app.Event(title="【小岩】作品展示", start_date="2026-12-10", end_date="2026-12-10", venue="", address="",
+                         url="", category="区公式"),
+               app.Event(title="作品展示", start_date="2026-12-10", end_date="2026-12-10", venue="", address="",
+                         url="", category="区公式")]
+        self.assertEqual(app.finalize_titles(evs), 1)
+        self.assertEqual(evs[0].title, "作品展示【小岩】")
