@@ -9,6 +9,7 @@
 """
 from __future__ import annotations
 
+import difflib
 import hashlib
 import json
 import math
@@ -20,6 +21,110 @@ from pathlib import Path
 from typing import Any
 
 VENUE_SRC = "venues"
+
+# v3.2.36: マスタ内の「同じ施設の重複」。iCal生成が会場辞書から作った場所（左）を、
+# 区オープンデータ等の場所（右）と同じ場所として扱う。ID は固定のまま残し、"same_as" で正規の場所を指す。
+SAME_AS: dict[str, str] = {
+    "ep_9eb82085": "ep_5d49f431",   # しのざき文化プラザ（住所 7-20-9 は誤記）→ 篠崎文化プラザ（7-20-19）
+    "ep_81eb1d43": "ep_166c4e7c",   # 一之江抹香亭 → 一之江抹香亭(一之江境川親水公園)
+    "ep_c9e06b0e": "ep_8e0c32e1",   # 子ども未来館 → 子ども未来館(篠崎子ども図書館)
+    "ep_e7d5d4ab": "ep_8e0c32e1",   # 江戸川区立篠崎子ども図書館 → 同上（同じ建物）
+    "ep_6f631e80": "ep_03b133f5",   # 松島コミュニティ会館（会場辞書）→ 松島コミュニティ会館
+    "ep_733d0695": "ep_2e6b9be0",   # 就労移行支援事業所natura（会場辞書）→ 同（区オープンデータ）
+    "ep_a8cc9c3e": "ep_be78a6b1",   # 江戸川区陸上競技場 → スピアーズえどりくフィールド(陸上競技場)
+    "ep_baf0970a": "ep_be78a6b1",   # 陸上競技場 → 同上
+    "ep_5fcc7647": "ep_2f46192d",   # 小岩健康サポートセンター → 江戸川保健所 生活衛生課・小岩健康サポートセンター（同じ住所）
+    "ep_9d70ae20": "ep_01264ff8",   # 行船公園・平成庭園 → 行船公園（平成庭園は園内）
+    "ep_617b8110": "ep_aab4480c",   # 江戸川区役所 → 区役所本庁舎
+}
+
+# 正規の場所に足す別名（イベントの会場表記の揺れ）
+EXTRA_ALIASES: dict[str, list[str]] = {
+    "ep_5d49f431": ["しのざき文化プラザ", "篠崎文化プラザ（しのざき文化プラザ）"],
+    "ep_be78a6b1": ["江戸川区陸上競技場", "江戸川陸上競技場", "陸上競技場", "えどりく", "スピアーズえどりくフィールド"],
+    "ep_8e0c32e1": ["子ども未来館", "江戸川区立篠崎子ども図書館", "篠崎子ども図書館"],
+    "ep_aab4480c": ["江戸川区役所", "区役所前庭", "江戸川区役所前庭"],
+    "ep_3dd87a60": ["はあとポート", "はあとポート児童相談所", "江戸川区児童相談所"],
+    "ep_df1d26ac": ["地域活動支援センターはるえ野"],
+    "ep_01264ff8": ["行船公園・平成庭園", "平成庭園"],
+    "ep_2f46192d": ["小岩健康サポートセンター"],
+}
+
+# イベントの会場として使われているが、マスタに無かった施設（位置は国土地理院の住所検索の結果）
+ADD_PLACES: list[dict[str, Any]] = [
+    {"id": "ep_v3236bb", "name": "BUSHBASH", "address": "東京都江戸川区南小岩7-28-11 ファーストセントラル101",
+     "lat": 35.732319, "lng": 139.884003, "aliases": ["BUSHBASH（小岩）", "ブッシュバッシュ"]},
+    {"id": "ep_v3236of", "name": "ライブシアターオルフェウス", "address": "東京都江戸川区西小岩1-27-16 オルフェウスビル2F",
+     "lat": None, "lng": None, "aliases": ["オルフェウス", "Live Theater Orpheus"]},
+    {"id": "ep_v3236s1", "name": "関口美術館 本館", "address": "東京都江戸川区中葛西6-7-12 アルトジャルダン1F",
+     "lat": 35.659813, "lng": 139.866684, "aliases": ["関口美術館"]},
+    {"id": "ep_v3236s2", "name": "関口美術館 東館", "address": "東京都江戸川区中葛西6-15-7",
+     "lat": 35.659527, "lng": 139.868271, "aliases": []},
+    {"id": "ep_v3236sh", "name": "清新町子育てひろば", "address": "東京都江戸川区清新町1-4-1-107",
+     "lat": 35.662071, "lng": 139.85289, "aliases": ["清新町 子育てひろば"]},
+    {"id": "ep_v3236ht", "name": "江戸川区発達相談・支援センター", "address": "東京都江戸川区平井4丁目1番29号",
+     "lat": 35.703335, "lng": 139.848434, "aliases": ["発達相談・支援センター"]},
+    {"id": "ep_v3236nn", "name": "一之江名主屋敷", "address": "東京都江戸川区春江町2丁目21番20号",
+     "lat": 35.698105, "lng": 139.889923, "aliases": ["一之江名主屋敷（旧田島家住宅）", "名主屋敷"]},
+    {"id": "ep_v3236ch", "name": "シャポー小岩", "address": "東京都江戸川区南小岩7-24-15",
+     "lat": 35.732392, "lng": 139.880576, "aliases": []},
+]
+
+# 同じ住所に複数の場所があるとき、イベント会場として選ばない出どころ（店舗の一覧）
+_SHOP_SRCS = {"conveni", "pachinko", "hotels"}
+
+
+def apply_curation(master: dict[str, Any]) -> dict[str, int]:
+    """SAME_AS・EXTRA_ALIASES・ADD_PLACES をマスタに反映する（何度実行しても同じ結果）。"""
+    places = master.setdefault("places", [])
+    by_id = {p["id"]: p for p in places}
+    stat = {"same_as": 0, "aliases": 0, "added": 0}
+    for pl in ADD_PLACES:
+        if pl["id"] in by_id:
+            continue
+        p = {"id": pl["id"], "name": pl["name"], "address": pl["address"], "lat": pl["lat"], "lng": pl["lng"],
+             "coord": "address_geocoded_gsi" if pl["lat"] is not None else "none",
+             "cats": [VENUE_SRC + ":venue"], "refs": [{"src": VENUE_SRC, "c": "venue", "i": len(places), "name": pl["name"]}]}
+        if pl.get("aliases"):
+            p["aliases"] = list(pl["aliases"])
+        places.append(p); by_id[p["id"]] = p
+        stat["added"] += 1
+    for dup, canon in SAME_AS.items():
+        d, c = by_id.get(dup), by_id.get(canon)
+        if not d or not c or dup == canon:
+            continue
+        if d.get("same_as") != canon:
+            d["same_as"] = canon; stat["same_as"] += 1
+        for n in [d["name"]] + list(d.get("aliases", [])):
+            if n != c["name"] and n not in c.setdefault("aliases", []):
+                c["aliases"].append(n); stat["aliases"] += 1
+        # 会場辞書の記録（refs の src=venues）を正規の場所にも付け、iCal の会場辞書から引けるようにする
+        for r in d.get("refs", []):
+            if r.get("src") == VENUE_SRC and not any(x.get("src") == VENUE_SRC and x.get("name") == r.get("name") for x in c.get("refs", [])):
+                c.setdefault("refs", []).append(dict(r))
+    for pid, names in EXTRA_ALIASES.items():
+        c = by_id.get(pid)
+        if not c:
+            continue
+        for n in names:
+            if n != c["name"] and n not in c.setdefault("aliases", []):
+                c["aliases"].append(n); stat["aliases"] += 1
+    for p in places:
+        if "aliases" in p and not p["aliases"]:
+            p.pop("aliases")
+    return stat
+
+
+def canonical(by_id: dict[str, dict[str, Any]], place: dict[str, Any] | None) -> dict[str, Any] | None:
+    """same_as をたどって正規の場所を返す（by_id は 場所ID → 場所）。"""
+    seen: set[str] = set()
+    while place is not None and place.get("same_as") and place["id"] not in seen:
+        seen.add(place["id"])
+        nxt = by_id.get(place["same_as"])
+        if nxt is None:
+            break
+        place = nxt
+    return place
 
 
 def _nfkc(s: Any) -> str:
@@ -77,6 +182,7 @@ def load(path: Path) -> dict[str, Any]:
     try:
         data = json.loads(Path(path).read_text(encoding="utf-8"))
         if isinstance(data, dict) and isinstance(data.get("places"), list):
+            apply_curation(data)
             return data
     except Exception:
         pass
@@ -95,14 +201,16 @@ def _quality(place: dict[str, Any]) -> str | None:
 
 def venues_dict(master: dict[str, Any]) -> dict[str, dict[str, Any]]:
     out: dict[str, dict[str, Any]] = {}
-    for p in master.get("places", []):
-        refs = [r for r in p.get("refs", []) if r.get("src") == VENUE_SRC]
+    by_id = {x["id"]: x for x in master.get("places", [])}
+    for p0 in master.get("places", []):
+        refs = [r for r in p0.get("refs", []) if r.get("src") == VENUE_SRC]
         if not refs:
             continue
+        p = canonical(by_id, p0) or p0          # 重複は正規の場所の位置・IDで引く
         info = {"name": refs[0].get("name") or p["name"], "address": p.get("address", ""),
                 "latitude": p.get("lat"), "longitude": p.get("lng"),
                 "coordinate_quality": _quality(p), "place_id": p["id"]}
-        names = [r.get("name") for r in refs] + [p["name"]] + list(p.get("aliases", []))
+        names = [r.get("name") for r in refs] + [p0["name"]] + list(p0.get("aliases", []))
         for n in names:
             n = _nfkc(n)
             if n and n not in out:
@@ -118,7 +226,13 @@ class PlaceIndex:
         self.by_id = {p["id"]: p for p in self.places}
         self.by_name: dict[str, list[dict[str, Any]]] = {}
         self.by_base: dict[str, list[dict[str, Any]]] = {}
+        self.by_addr: dict[str, list[dict[str, Any]]] = {}
         for p in self.places:
+            if p.get("same_as"):
+                continue                      # 重複の場所は正規の場所の別名として引く（apply_curation で別名を移してある）
+            ak = addr_key(p.get("address", ""))
+            if ak and re.search(r"\d", ak):
+                self.by_addr.setdefault(ak, []).append(p)
             for n in [p["name"]] + list(p.get("aliases", [])) + [r.get("name") for r in p.get("refs", [])]:
                 k = norm_name(n)
                 if len(k) >= 2 and p not in self.by_name.setdefault(k, []):
@@ -154,6 +268,42 @@ class PlaceIndex:
         return hit
 
     def _match(self, v: str, address: str, lat: Any, lon: Any) -> dict[str, Any] | None:
+        hit = self._match_name(v, address, lat, lon)
+        if hit:
+            return hit
+        # ④ 住所が同じ場所の中で、名前の共通部分が十分なもの
+        #   「はあとポート児童相談所 3階」→江戸川区児童相談所(はあとポート)、「文化スポーツプラザ1階…」→江戸川区文化スポーツプラザ、
+        #   「グリーパレス2階千歳・芙蓉」（誤記）→グリーンパレス。店舗（コンビニ等）は選ばない。
+        ak = addr_key(address)
+        same = [p for p in self.by_addr.get(ak, []) if not ({r.get("src") for r in p.get("refs", [])} <= _SHOP_SRCS)] if ak else []
+        if same:
+            nv = norm_name(v)
+            scored = []
+            for p in same:
+                for n in [p["name"]] + list(p.get("aliases", [])):
+                    nn = base_name(n)
+                    sm = difflib.SequenceMatcher(None, nv, nn, autojunk=False)
+                    common = sm.find_longest_match(0, len(nv), 0, len(nn)).size
+                    if common >= 3 and (common >= 0.5 * min(len(nn), len(nv)) or sm.ratio() >= 0.5):
+                        scored.append((common, sm.ratio(), p))
+            if scored:
+                scored.sort(key=lambda x: (-x[0], -x[1]))
+                return scored[0][2]
+            # 会場が「体育館」「大ホール」だけで、その住所の施設が1つしかない
+            if len(same) == 1 and len(nv) <= 8:
+                return same[0]
+        # ⑤ 会場名・住所の文字の中に施設名（5文字以上）が入っている（「試験場所 … タワーホール船堀 307会議室」、
+        #   住所が「東京都江戸川区タワーホール船堀(…)」の「大ホール」）。300m 以内か同じ住所に限る。
+        # 住所からは「東京都江戸川区タワーホール船堀(…)」の形の施設名だけを使う（「(篠崎ポニーランド隣)」等の目印は使わない）
+        m_fac = re.match(r"^\s*(?:〒?\d{3}-?\d{4}\s*)?(?:東京都)?(?:江戸川区)?([^\d(（]{3,})[（(]", _nfkc(address or ""))
+        text = norm_name(v + " " + (m_fac.group(1) if m_fac else ""))
+        cands = [p for k, ps in self.by_name.items() if len(k) >= 5 and k in text for p in ps]
+        if cands:
+            cands.sort(key=lambda p: -len(norm_name(p["name"])))
+            return self._pick(cands, address, lat, lon, 300)
+        return None
+
+    def _match_name(self, v: str, address: str, lat: Any, lon: Any) -> dict[str, Any] | None:
         # ① 会場名がそのまま一致（約460mずれた古い座標の会場もあるので 700m まで。住所が同じなら距離は問いません）
         hit = self._pick(self.by_name.get(norm_name(v), []), address, lat, lon, 700)
         if hit:
@@ -198,6 +348,7 @@ def save_venues(venues: dict[str, dict[str, Any]], path: Path) -> dict[str, int]
         name = _nfkc(v.get("name") or alias)
         alias = _nfkc(alias)
         p = by_id.get(v.get("place_id") or "") or by_vname.get(name)
+        p = canonical(by_id, p) if p is not None else None
         lat, lon = v.get("latitude"), v.get("longitude")
         if p is None:
             pid = new_id(master, name, lat, lon, v.get("address", ""))

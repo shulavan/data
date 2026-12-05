@@ -57,7 +57,7 @@ UTC = timezone.utc
 # テスト・再現実行用に EDOGAWA_TODAY=YYYY-MM-DD で「今日」を固定できる（未設定なら実日付）。
 TODAY = (date.fromisoformat(os.environ["EDOGAWA_TODAY"]) if os.environ.get("EDOGAWA_TODAY")
          else datetime.now(JST).date())
-APP_VERSION = "3.2.35"
+APP_VERSION = "3.2.36"
 
 OUTPUT_ICS = EVENTS_DIR / "edogawa_events.ics"
 OUTPUT_JSON = EVENTS_DIR / "edogawa_events.json"
@@ -1759,6 +1759,11 @@ def make_event(title: str, span: tuple[date, date], venue: str, address: str, ur
     if is_members_only_event(title, description, source):
         return None  # 会員・関係者向けの行事は区民向けカレンダーに載せない
     venue = clean_location_text(venue)
+    # v3.2.36: 本文の行が会場欄に入り込んだもの（「本館3階 空の広場 ※カメラは各自ご持参ください。…」
+    # 「マイクの有無 手話通訳 マグロ 12:00〜…」）は、施設の既定の会場名にする（場所IDが付かず、表示も崩れていた）。
+    if default_venue and venue and (len(venue) > 40 or re.search(r"※|日時|\d{1,2}:\d{2}|マイク|手話通訳|ご持参|下段に", venue)):
+        room = re.match(r"^(本館|別館|[^\s※]{1,12}?(?:\d+階|ホール|会議室|広場|ルーム))\s", venue)
+        venue = f"{default_venue} {room.group(1)}" if room and default_venue not in room.group(1) else default_venue
     address = clean_location_text(address)
     description = clean_description_text(description)
     if outside_facility_mention(description) or outside_facility_mention(venue) or outside_facility_mention(address):
@@ -1886,7 +1891,7 @@ def _source_rank(ev: Event) -> int:
 
 _CHROME_IMAGE_RE = re.compile(
     r"(?:/shared/(?:site_rn/)?images/|/site_rn/|/icon/|[/_-](?:logo|icon|btn|button|banner|dummy|noimage|"
-    r"no_image|default|spacer|pixel|1x1|loading|spinner|placeholder|brand|(?:co_)?go_?top|page_?top|totop|twitter|facebook|instagram|youtube|tweet|share|social|x_?icon|sdgs\d*|sns_\w+|qr\w*)(?:[._/-]|\d|$)"
+    r"no_image|default|spacer|pixel|1x1|loading|spinner|placeholder|brand|(?:co_)?go_?top|page_?top|totop|bnr_?partner|teamicon|twitter|facebook|instagram|youtube|tweet|share|social|x_?icon|sdgs\d*|sns_\w+|qr\w*)(?:[._/-]|\d|$)"
     r"|/(?:tw|fb|x|line|ig|insta|sns)\.(?:gif|png|svg|jpe?g)(?:[?#]|$)"   # 鶴岡市の tw.gif 等のSNSアイコン（v3.2.28）
     r"|/img/bigbanner/)", re.I)                                              # アリオの一覧上部バナー（別イベントの告知画像）
 
@@ -2063,6 +2068,14 @@ def _core_title(title: str) -> str:
 def _events_are_same(a: Event, b: Event) -> bool:
     if official_covers(a, b):
         return True
+    # v3.2.36: 同じ会期・同じ時刻・同じ場所で、題名の片方がもう片方を含む（関口美術館の公式サイトと artscape の
+    # 「印象派の夜明け前 バルビゾン派」「…バルビゾン派 Barbizon」）。出どころ・優先度に関係なく1件にする。
+    if (a.start_date, a.end_date, a.start_time) == (b.start_date, b.end_date, b.start_time) \
+            and not a.multi_venue and not b.multi_venue:
+        fa, fb = _title_fingerprint(a.title), _title_fingerprint(b.title)
+        short, long_ = (fa, fb) if len(fa) <= len(fb) else (fb, fa)
+        if len(short) >= 6 and short in long_ and _same_place(a, b):
+            return True
     # 同一の正規化イベントURLかつ同じ開催日なら情報源横断で統合。
     # 同日複数回開催で双方の時刻が異なる場合は別イベントとして保持する。
     urls_a, urls_b = event_url_set(a), event_url_set(b)
