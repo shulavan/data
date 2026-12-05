@@ -1,8 +1,8 @@
 {
-  "app_version": "3.2.37",
+  "app_version": "3.2.38",
   "mode": "live",
   "coverage_complete": false,
-  "generated_at": "2026-12-05T13:21:26.409315+09:00",
+  "generated_at": "2026-12-05T14:39:59.776942+09:00",
   "timezone": "Asia/Tokyo",
   "months_requested": 12,
   "scope": "江戸川区内の開催場所を確認できたイベントのみ",
@@ -1424,21 +1424,21 @@
           "error": null
         }
       ],
-      "candidate_urls": 194,
-      "detail_success": 193,
-      "accepted": 392,
+      "candidate_urls": 193,
+      "detail_success": 192,
+      "accepted": 280,
       "rejected": {
         "location_unverified": 19,
         "outside_address": 1,
         "address_conflicts_or_incomplete": 2
       },
       "calendar_view_links": 0,
-      "list_view_links": 861,
+      "list_view_links": 789,
       "calendar_months_successful": 12,
       "calendar_months_requested": 12,
       "day_detail_pages_requested": 132,
       "day_detail_pages_success": 132,
-      "day_detail_event_links": 2341,
+      "day_detail_event_links": 969,
       "day_detail_page_failures": 0,
       "day_detail_coverage_ratio": 1.0,
       "site_coverage": {
@@ -1805,7 +1805,7 @@
           "樹と友達になろう"
         ]
       },
-      "previous_accepted": 5,
+      "previous_accepted": 4,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
@@ -1846,11 +1846,11 @@
       "name": "江戸川陸上競技場",
       "url": "https://www.edogawa-3field.jp/athletics/category/athletics-news/",
       "status": "zero_valid_events",
-      "candidate_links": 28,
-      "detail_success": 28,
+      "candidate_links": 26,
+      "detail_success": 26,
       "accepted": 0,
       "rejected": {
-        "no_event_date": 26,
+        "no_event_date": 24,
         "date_without_year": 2
       },
       "http_status": 200,
@@ -1870,9 +1870,9 @@
       "truncated_candidates": 0,
       "rejected_samples": {
         "no_event_date": [
-          "1月からの教室のお知らせ(ママとベビーの体操教室・親子体操教室)",
-          "エドリク短距離記録会",
-          "車いす優先利用日のお知らせ【11/4更新】"
+          "1月からの教室のお知らせ (やさしいヨガ・やさしいエアロ・シェイプアップ・やさしいピラティス)",
+          "車いす優先利用日のお知らせ【11/4更新】",
+          "edogawa長距離トライアル"
         ],
         "date_without_year": [
           "スピアーズえどりくフィールド",
@@ -1882,11 +1882,11 @@
       "previous_accepted": 0,
       "diagnosis": {
         "verdict": "filtered_by_rules",
-        "reason": "候補28件が除外ルールで0件（最多: no_event_date x26）",
+        "reason": "候補26件が除外ルールで0件（最多: no_event_date x24）",
         "top_rejections": [
           [
             "no_event_date",
-            26
+            24
           ],
           [
             "date_without_year",
@@ -1979,7 +1979,7 @@
       "attempts": 1,
       "cache_hit": false,
       "status": "ok",
-      "candidate_links": 47,
+      "candidate_links": 45,
       "exact_date_links": 0,
       "seasonal_only_links": 13,
       "accepted": 0,
@@ -1988,7 +1988,7 @@
       "previous_accepted": 0,
       "diagnosis": {
         "verdict": "no_upcoming_or_duplicate",
-        "reason": "候補47件は過去開催・重複・日付なし等の正常な除外のみ",
+        "reason": "候補45件は過去開催・重複・日付なし等の正常な除外のみ",
         "top_rejections": []
       }
     },
@@ -2023,9 +2023,8 @@
           "cache_hit": false
         }
       ],
-      "skipped_without_event_word": 7,
+      "skipped_without_event_word": 6,
       "skipped_samples": [
-        "ホーム",
         "詳細を見る",
         "詳細を見る",
         "詳細を見る",
@@ -2255,12 +2254,10 @@
           "cache_hit": false
         }
       ],
-      "skipped_without_event_word": 9,
+      "skipped_without_event_word": 6,
       "skipped_samples": [
         "入館方法",
         "年パス",
-        "ENGLISH",
-        "ホーム",
         "INFO",
         "アッチに会える 「おばけのアッチ わくわくグリーティング!」",
         "入館方法",
@@ -2351,7 +2348,7 @@
       "name": "葛西臨海水族園",
       "url": "https://www.tokyo-zoo.net/zoo/kasai/",
       "http_status": 200,
-      "bytes": 551457,
+      "bytes": 551454,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
@@ -2362,10 +2359,10 @@
       "detail_success": 34,
       "accepted": 3,
       "rejected": {
-        "non_event_page": 1,
+        "non_event_page": 2,
         "date_without_year": 15,
         "no_event_date": 11,
-        "outside_facility_mention:上野動物園": 2,
+        "outside_facility_mention:上野動物園": 1,
         "outside_facility_mention:国立科学博物館": 1,
         "outside_facility_mention:恩賜上野動物園": 1
       },
@@ -2385,7 +2382,8 @@
       "truncated_candidates": 0,
       "rejected_samples": {
         "non_event_page": [
-          "イベントカレンダー"
+          "イベントカレンダー",
+          "12/12、「東京動物園協会野生生物保全基金」報告講演会を開催します(募集終了しました)"
         ],
         "date_without_year": [
           "開園時間・休園日・入園料",
@@ -2398,8 +2396,7 @@
           "乳幼児をお連れの方"
         ],
         "outside_facility_mention:上野動物園": [
-          "1/7-3/14 冬の周遊キャンペーン2027 都立動物園・水族園 謎めぐり 対象園を追加してパワーアップ開催!",
-          "12/12、「東京動物園協会野生生物保全基金」報告講演会を開催します"
+          "1/7-3/14 冬の周遊キャンペーン2027 都立動物園・水族園 謎めぐり 対象園を追加してパワーアップ開催!"
         ],
         "outside_facility_mention:国立科学博物館": [
           "9/27「小さな小さな生き物 『メイオベントス』の知られざる世界」開催!(10/10更新:講演会動画が公開されました)"
@@ -2422,7 +2419,7 @@
             11
           ],
           [
-            "outside_facility_mention:上野動物園",
+            "non_event_page",
             2
           ]
         ]
@@ -2521,10 +2518,9 @@
           "cache_hit": false
         }
       ],
-      "skipped_without_event_word": 3,
+      "skipped_without_event_word": 2,
       "skipped_samples": [
         "トップ",
-        "ホーム",
         "新川の歴史"
       ],
       "truncated_candidates": 0,
@@ -2551,7 +2547,7 @@
       "name": "江戸川まいぷれ",
       "url": "https://edogawa.mypl.net/event/",
       "http_status": 200,
-      "bytes": 66480,
+      "bytes": 66335,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
@@ -2629,8 +2625,7 @@
       "detail_success": 4,
       "accepted": 0,
       "rejected": {
-        "no_event_date": 3,
-        "date_without_year": 1
+        "non_event_page": 4
       },
       "feed_urls": [
         "https://trx.jp/feed",
@@ -2662,31 +2657,23 @@
       ],
       "truncated_candidates": 0,
       "rejected_samples": {
-        "no_event_date": [
+        "non_event_page": [
           "News",
           "News",
-          "News"
-        ],
-        "date_without_year": [
           "News"
         ]
       },
       "previous_accepted": 0,
       "diagnosis": {
-        "verdict": "filtered_by_rules",
-        "reason": "候補4件が除外ルールで0件（最多: no_event_date x3）",
+        "verdict": "no_upcoming_or_duplicate",
+        "reason": "候補4件は過去開催・重複・日付なし等の正常な除外のみ",
         "top_rejections": [
           [
-            "no_event_date",
-            3
-          ],
-          [
-            "date_without_year",
-            1
+            "non_event_page",
+            4
           ]
         ]
-      },
-      "unexpected_zero": true
+      }
     },
     "都立江戸川高校": {
       "name": "都立江戸川高校",
@@ -3278,8 +3265,8 @@
         "geocode_failed_or_out_of_bounds": 2,
         "duplicate": 1
       },
-      "calls": 3,
-      "cache_hits": 73,
+      "calls": 4,
+      "cache_hits": 68,
       "skipped_budget": 0,
       "documents": [
         {
@@ -3478,6 +3465,17 @@
       "pages": [
         {
           "source": "江戸川陸上競技場",
+          "title": "スピアーズえどりくフィールド",
+          "url": "https://www.edogawa-3field.jp/athletics/",
+          "accepted": 5,
+          "rejected": {
+            "date_too_far": 8
+          },
+          "cache": "hit",
+          "extracted": 13
+        },
+        {
+          "source": "江戸川陸上競技場",
           "title": "アクセス・周辺多目的トイレ情報",
           "url": "https://www.edogawa-3field.jp/athletics/access/",
           "accepted": 0,
@@ -3496,28 +3494,8 @@
         },
         {
           "source": "江戸川陸上競技場",
-          "title": "スピアーズえどりくフィールド",
-          "url": "https://www.edogawa-3field.jp/athletics/",
-          "accepted": 5,
-          "rejected": {
-            "date_too_far": 8
-          },
-          "cache": "hit",
-          "extracted": 13
-        },
-        {
-          "source": "江戸川陸上競技場",
           "title": "バリアフリー情報",
           "url": "https://www.edogawa-3field.jp/athletics/barrier-free/",
-          "accepted": 0,
-          "rejected": {},
-          "cache": "hit",
-          "extracted": 0
-        },
-        {
-          "source": "江戸川陸上競技場",
-          "title": "English",
-          "url": "https://www.edogawa-3field.jp/athletics/english/",
           "accepted": 0,
           "rejected": {},
           "cache": "hit",
@@ -3548,6 +3526,15 @@
           "accepted": 0,
           "rejected": {},
           "cache": "hit",
+          "extracted": 0
+        },
+        {
+          "source": "江戸川陸上競技場",
+          "title": "プライバシーポリシー",
+          "url": "https://www.edogawa-3field.jp/athletics/privacypolicy",
+          "accepted": 0,
+          "rejected": {},
+          "cache": "miss",
           "extracted": 0
         },
         {
@@ -4027,50 +4014,15 @@
           "extracted": 1
         },
         {
-          "source": "TRXフリーマーケット",
-          "title": "News",
-          "url": "https://trx.jp/archives/381",
-          "accepted": 0,
-          "rejected": {},
-          "cache": "hit",
-          "extracted": 0
-        },
-        {
-          "source": "TRXフリーマーケット",
-          "title": "News",
-          "url": "https://trx.jp/archives/327",
-          "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
-        },
-        {
-          "source": "TRXフリーマーケット",
-          "title": "News",
-          "url": "https://trx.jp/archives/504",
-          "accepted": 0,
-          "rejected": {},
-          "cache": "hit",
-          "extracted": 0
-        },
-        {
-          "source": "TRXフリーマーケット",
-          "title": "News",
-          "url": "https://trx.jp/archives/389",
-          "accepted": 0,
-          "rejected": {},
-          "cache": "hit",
-          "extracted": 0
-        },
-        {
           "source": "葛西警察署",
           "title": "葛西署 かさいやさしいまちづくりふぇすた(11月)",
           "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/kasai/about_ps/festa.html",
           "accepted": 0,
-          "rejected": {},
-          "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+          "rejected": {
+            "past_event": 1
+          },
+          "cache": "miss",
+          "extracted": 1
         },
         {
           "source": "小松川警察署",
@@ -4270,9 +4222,9 @@
           "pages": 0,
           "candidates": 0,
           "page_errors": [
-            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x790effe12420>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
-            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2026/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x790effea5970>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
-            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x790efc5b9100>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))"
+            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7fb1ed12faa0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
+            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2026/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7fb1f44a6570>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
+            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7fb1f43b6450>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))"
           ],
           "url_context": 1
         },
@@ -4318,14 +4270,13 @@
     }
   },
   "warnings": [
-    "60日超先のイベントを178件除外しました（開始日が2027-02-03より後）。",
+    "60日超先のイベントを127件除外しました（開始日が2027-02-03より後）。",
     "住所と座標が0.8km以上ずれていたイベント4件の座標を住所から補正しました（詳細: coordinate_validation.samples）。台帳の概算座標の見直しを推奨します。",
     "UID衝突27件を検出し、終了時刻・会場・タイトルで区別して一意化しました（詳細: quality_audit.uid_collision_details）。",
     "えどがわ朝日創業塾（朝日信用金庫公開日程）: communication_failed — HTTPError: 404 Client Error: Not Found for url: https://www.shinkin-sogyo.net/search_seminar/list/detail/id=1454",
     "江戸川区立図書館: communication_failed — SSLError: HTTPSConnectionPool(host='www.library.city.edogawa.tokyo.jp', port=443): Max retries exceeded with url: /toshow/event/ (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
-    "江戸川陸上競技場: 候補28件が除外ルールで0件（最多: no_event_date x26）。列対応/フィルター/会場抽出を要確認",
+    "江戸川陸上競技場: 候補26件が除外ルールで0件（最多: no_event_date x24）。列対応/フィルター/会場抽出を要確認",
     "魔法の文学館: 候補22件が除外ルールで0件（最多: date_without_year x16）。列対応/フィルター/会場抽出を要確認",
-    "TRXフリーマーケット: 候補4件が除外ルールで0件（最多: no_event_date x3）。列対応/フィルター/会場抽出を要確認",
     "都立江戸川高校: 候補174件が除外ルールで0件（最多: no_event_date x109）。列対応/フィルター/会場抽出を要確認",
     "都立葛西南高校: 候補700件が除外ルールで0件（最多: date_without_year x202）。列対応/フィルター/会場抽出を要確認",
     "都立紅葉川高校: 候補177件が除外ルールで0件（最多: no_event_date x126）。列対応/フィルター/会場抽出を要確認"
@@ -4341,8 +4292,13 @@
     "coords_filled": 0
   },
   "titles_with_leading_label_moved": 13,
+  "quality_gate": {
+    "removed": 0,
+    "reasons": {},
+    "samples": []
+  },
   "place_links": {
-    "linked": 435,
+    "linked": 374,
     "not_linked": 7,
     "moved_to_master_coordinates": 17,
     "multi_venue_skipped": 2
@@ -4351,12 +4307,12 @@
     "today": "2026-12-05",
     "max_start_date": "2027-02-03",
     "max_lookahead_days": 60,
-    "removed_beyond_window": 178,
+    "removed_beyond_window": 127,
     "policy": "開始日が生成日+60日を超えるイベントを除外。期間イベントの終了日は変更しない。"
   },
   "coordinate_validation": {
-    "events_checked": 395,
-    "addresses_queried": 74,
+    "events_checked": 334,
+    "addresses_queried": 73,
     "unverifiable_addresses": 1,
     "corrected": 4,
     "samples": [
@@ -4415,7 +4371,7 @@
     ]
   },
   "geocoding": {
-    "cache_hits": 112,
+    "cache_hits": 111,
     "gsi_queries": 3,
     "nominatim_queries": 2,
     "success": 0,
@@ -4423,22 +4379,22 @@
     "outside": 0
   },
   "totals": {
-    "raw_records": 623,
-    "unique_events_before_date_window": 622,
+    "raw_records": 511,
+    "unique_events_before_date_window": 510,
     "image_backfill": {
       "attempted": 9,
       "pages_with_image": 5,
       "events_filled": 6
     },
-    "removed_beyond_60_days": 178,
-    "unique_events": 444,
-    "deduplicated_records": 179,
-    "with_coordinates": 442,
+    "removed_beyond_60_days": 127,
+    "unique_events": 383,
+    "deduplicated_records": 128,
+    "with_coordinates": 381,
     "without_coordinates": 2,
     "strict_edogawa_only": true
   },
   "quality_audit": {
-    "unique_uid_count": 444,
+    "unique_uid_count": 383,
     "duplicate_uid_count": 0,
     "uid_collisions_resolved": 27,
     "uid_collision_details": [
@@ -4745,7 +4701,7 @@
     "multi_venue_without_single_point": 2,
     "invalid_date_ranges": 0,
     "outside_or_unverified_locations": 0,
-    "events_checked": 444
+    "events_checked": 383
   },
   "primary_source_health": {
     "event_csv_schema_recognized": true,
@@ -4797,5 +4753,5 @@
       }
     }
   },
-  "execution_id": "fb12ba74575d50dd"
+  "execution_id": "f6f4a2dba78ac85d"
 }

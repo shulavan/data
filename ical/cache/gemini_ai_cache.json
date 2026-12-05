@@ -2290,32 +2290,6 @@
  "8fc004c04b8dc9be20f18b207ae38eeb41e8e84274f18ca0bf0695bf9818e010": {
   "events": []
  },
- "e7597eba9995691ee8ee397f565acc08d78ecfb3e3f5f791769bf17c290b4858": {
-  "events": []
- },
- "3dbd9ce94e7742141817ed12e49d829585681b9832dae5da6d6433a7453692a8": {
-  "events": [
-   {
-    "date": "2026-04-06",
-    "title": "大井競馬場指定券WEB抽選サイトがオープン",
-    "start_time": "",
-    "end_time": "",
-    "venue": "大井競馬場",
-    "address": "",
-    "kind": "event",
-    "notes": "大井競馬場フリマの指定券販売に関するWEB抽選サイトを開設",
-    "weekday": "月",
-    "confidence": 0.9,
-    "evidence": "2026年4月6日 大井競馬場指定券WEB抽選サイトがオープン"
-   }
-  ]
- },
- "4b219ca9fb889200b435d91955cf709c3adc01e4653fd5c8e7ab84161b38ddff": {
-  "events": []
- },
- "1f1ef146af44ec72146735b7be87673bb48352507794bf147e7875dcec1708fe": {
-  "events": []
- },
  "9fe16e0a64137e218861cc3eca0c4a04352c9b5a776e110fafef2eda9a60232e": {
   "events": [
    {
@@ -4649,9 +4623,6 @@
  "11b7f0fecfd398ab3d72abc31596f64ff3d660ab70afbd0ec30137e918252345": {
   "events": []
  },
- "fbfbbb837232cb15c1bdd2cc951464bbaf605a55fd05a807ffec4808c41bc8c5": {
-  "events": []
- },
  "c257e3fa5b8633e2637bb6a98016b4805721573037ce9cac16a5bc59e9ce78f2": {
   "events": []
  },
@@ -4871,7 +4842,28 @@
    }
   ]
  },
- "72d774e3d00455368d33ac4ae43b4617741d1403bf56d4a27b8fed9c06b545da": {
+ "deef200d119bd3b9c3c3b1ed2f6426645ab891e285a7c32e1b2b6ce56bbfe5fa": {
+  "events": []
+ },
+ "38e8f75daec0bd37b3f9ae1e2de6c94be514aae67e51230692d37bbb2aba5fef": {
+  "events": [
+   {
+    "date": "2026-11-14",
+    "end_date": "",
+    "title": "葛西署 かさいやさしいまちづくりふぇすた(11月)",
+    "start_time": "10:00",
+    "end_time": "15:00",
+    "venue": "アリオ葛西店ウエストコート",
+    "address": "東京都江戸川区東葛西9丁目3番3号",
+    "kind": "event",
+    "notes": "事前申し込み不要。専門学校・地域団体によるステージ発表、交通機動隊パトカーの展示等。",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "令和8年11月14日(土曜)"
+   }
+  ]
+ },
+ "11680ed004eb21b1af39af6301d3e5e9457c883edd688e3eb2188b4a583fc9fe": {
   "events": [
    {
     "date": "2026-04-11",
@@ -4885,7 +4877,7 @@
     "notes": "",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "4月11(土)\n1:00 PM\n東邦チタニウム\nスピアーズえどりくフィールド"
+    "evidence": "4月11日(土)\n1:00 PM\n東京23FC\n0\n0\n東邦チタニウム\nスピアーズえどりくフィールド"
    },
    {
     "date": "2026-05-16",
@@ -4899,7 +4891,7 @@
     "notes": "",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "5月16日(土)\n1:00 PM\n東京ユナイテッドFC\nスピアーズえどりくフィールド"
+    "evidence": "5月16日(土)\n1:00 PM\n東京23FC\n1\n1\n東京ユナイテッドFC\nスピアーズえどりくフィールド"
    },
    {
     "date": "2026-07-26",
@@ -4913,7 +4905,7 @@
     "notes": "",
     "weekday": "日",
     "confidence": 1.0,
-    "evidence": "7月26日(日)\n5:00 PM\nSHIBUYA CITY FC\nスピアーズえどりくフィールド"
+    "evidence": "7月26日(日)\n5:00 PM\n東京23FC\n1\n4\nSHIBUYA CITY FC\nスピアーズえどりくフィールド"
    },
    {
     "date": "2026-09-05",
@@ -4927,7 +4919,7 @@
     "notes": "",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "9月5日(土)\n5:00 PM\n流通経済大学ドラゴンズ龍ヶ崎\nスピアーズえどりくフィールド"
+    "evidence": "9月5日(土)\n5:00 PM\n東京23FC\n4\n1\n流通経済大学ドラゴンズ龍ヶ崎\nスピアーズえどりくフィールド"
    },
    {
     "date": "2026-09-13",
@@ -4941,16 +4933,16 @@
     "notes": "",
     "weekday": "日",
     "confidence": 1.0,
-    "evidence": "9月13日(日)\n5:30 PM\n南葛SC\nスピアーズえどりくフィールド"
+    "evidence": "9月13日(日)\n5:30 PM\n東京23FC\n2\n0\n南葛SC\nスピアーズえどりくフィールド"
    }
   ]
  },
- "1c1d833d117e05c63e4ce97fe9a2de678a067ee7ed06411db4e99b001e8654ee": {
+ "fe0ebec22d85802103d4cc6f37b3c29c931b30528a2d3d9b236ec4dab2ec1813": {
   "events": [
    {
     "date": "2026-04-11",
     "end_date": "",
-    "title": "東京23FC vs東邦チタニウム (関東サッカーリーグ1部)",
+    "title": "東京23FC vs東邦チタニウム（関東サッカーリーグ1部）",
     "start_time": "13:00",
     "end_time": "",
     "venue": "スピアーズえどりくフィールド",
@@ -4964,7 +4956,7 @@
    {
     "date": "2026-05-16",
     "end_date": "",
-    "title": "東京23FC vs東京ユナイテッドFC (関東サッカーリーグ1部)",
+    "title": "東京23FC vs東京ユナイテッドFC（関東サッカーリーグ1部）",
     "start_time": "13:00",
     "end_time": "",
     "venue": "スピアーズえどりくフィールド",
@@ -4973,12 +4965,12 @@
     "notes": "有料試合",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "5月16日(土) 13:00KO vs東京ユナイテッドFC"
+    "evidence": "5月16日(土) 13:00KO vs東京ユナイテッドFC ★"
    },
    {
     "date": "2026-07-26",
     "end_date": "",
-    "title": "東京23FC vsSHIBUYA CITY FC (関東サッカーリーグ1部)",
+    "title": "東京23FC vsSHIBUYA CITY FC（関東サッカーリーグ1部）",
     "start_time": "17:00",
     "end_time": "",
     "venue": "スピアーズえどりくフィールド",
@@ -4987,12 +4979,12 @@
     "notes": "有料試合",
     "weekday": "日",
     "confidence": 1.0,
-    "evidence": "7月26日(日) 17:00KOvsSHIBUYA CITY FC"
+    "evidence": "7月26日(日) 17:00KOvsSHIBUYA CITY FC ★"
    },
    {
     "date": "2026-08-22",
     "end_date": "",
-    "title": "東京23FC vsエリース豊島FC (関東サッカーリーグ1部)",
+    "title": "東京23FC vsエリース豊島FC（関東サッカーリーグ1部）",
     "start_time": "17:00",
     "end_time": "",
     "venue": "スピアーズえどりくフィールド",
@@ -5006,7 +4998,7 @@
    {
     "date": "2026-09-05",
     "end_date": "",
-    "title": "東京23FC vs流通経済大学ドラゴンズ龍ヶ崎 (関東サッカーリーグ1部)",
+    "title": "東京23FC vs流通経済大学ドラゴンズ龍ヶ崎（関東サッカーリーグ1部）",
     "start_time": "17:00",
     "end_time": "",
     "venue": "スピアーズえどりくフィールド",
@@ -5020,7 +5012,7 @@
    {
     "date": "2026-09-13",
     "end_date": "",
-    "title": "東京23FC vs南葛SC (関東サッカーリーグ1部)",
+    "title": "東京23FC vs南葛SC（関東サッカーリーグ1部）",
     "start_time": "17:30",
     "end_time": "",
     "venue": "スピアーズえどりくフィールド",
