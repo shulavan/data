@@ -209,7 +209,8 @@ class V3219SourceRegressionTests(unittest.TestCase):
     def test_matsushima_community_hall_is_registered(self):
         reg = app.lookup_venue("松島コミュニティ会館和室")
         self.assertIsNotNone(reg)
-        self.assertIn("松島4-25-6", reg["address"])
+        import edogawa_places   # v3.2.36: 正規の場所（区オープンデータ）の表記「松島4丁目25番6号」でも同じ住所
+        self.assertEqual(edogawa_places.addr_key(reg["address"]), "松島4-25-6")
 
 
 # ======================================================================
