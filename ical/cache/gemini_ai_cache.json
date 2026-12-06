@@ -907,53 +907,6 @@
    }
   ]
  },
- "34623e31c5809f79c7297ca641b152afd34a84a3d4ec7be9f60b50c0ce15e0a9": {
-  "events": [
-   {
-    "date": "2026-12-13",
-    "title": "鳥類園ガイドツアー",
-    "start_time": "14:00",
-    "end_time": "15:00",
-    "venue": "ウォッチングセンター2階",
-    "address": "",
-    "kind": "event",
-    "notes": "参加費: 無料 / 持ち物: あれば双眼鏡や図鑑",
-    "weekday": "日",
-    "confidence": 0.95,
-    "evidence": "毎月第2日曜日 14:00~15:00"
-   },
-   {
-    "date": "2026-12-26",
-    "title": "自然”感”察ツアー",
-    "start_time": "14:00",
-    "end_time": "15:30",
-    "venue": "ウォッチングセンター2階",
-    "address": "",
-    "kind": "event",
-    "notes": "参加費: 無料 / 持ち物: あれば双眼鏡や図鑑",
-    "weekday": "土",
-    "confidence": 0.95,
-    "evidence": "毎月第4土曜日 14:00~15:30"
-   }
-  ]
- },
- "d75b0bdebbd5382442fda91e930abb7f0872f3eef47b479e0eb24ca8abf1e01e": {
-  "events": [
-   {
-    "date": "2026-08-23",
-    "title": "鳥類園ライトトラップ ~夜の昆虫観察会~",
-    "start_time": "18:00",
-    "end_time": "20:00",
-    "venue": "葛西臨海公園 鳥類園ウォッチングセンター",
-    "address": "",
-    "kind": "event",
-    "notes": "予約不要・定員なし・参加無料",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "2026年(令和8年) 8月14日(金)・23日(日) 18時00分~20時00分"
-   }
-  ]
- },
  "43d25cd745442c99740aa32e184fc1fd35d8d2345389cb8fc51cb7547a7c0d10": {
   "events": [
    {
@@ -973,23 +926,6 @@
  },
  "62f7c38f7b2b6ed57cb1df047462bb3bdf2f35aeffe7de9bc4782871d2b338f8": {
   "events": []
- },
- "134314711b3dc64dee6c64ec0a553a1278c043aeab95b173bfa617814e98ee2e": {
-  "events": [
-   {
-    "date": "2026-02-14",
-    "title": "葛西臨海公園 防災フェス&アウトドア ~もしもの時も、遊びの時も~",
-    "start_time": "10:00",
-    "end_time": "15:00",
-    "venue": "葛西臨海公園内 第3駐車場",
-    "address": "",
-    "kind": "event",
-    "notes": "参加無料(一部コンテンツ抽選・先着)。荒天中止。",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "日時:2026年2月14日(土)10:00~15:00"
-   }
-  ]
  },
  "86f3bb98197fdc10e7cdf45c311e8637fb20518b6a5476bb51b5b4433f88ba93": {
   "events": [
@@ -1558,737 +1494,6 @@
     "evidence": "8月27日(木)~30日(日)"
    }
   ]
- },
- "8bd5d80fbae412563163df058285d33c627385df724e381e7bb7ef94041c7192": {
-  "events": []
- },
- "ac4605734e872d88b0e667736658e0ec62273598ab0baac0227c3fa536b33cda": {
-  "events": [
-   {
-    "date": "2026-11-22",
-    "title": "新川百鬼夜行",
-    "start_time": "10:00",
-    "end_time": "16:30",
-    "venue": "新川さくら館・新川沿川",
-    "address": "東京都江戸川区船堀7-15-12",
-    "kind": "event",
-    "notes": "妖怪たちによる行列、和船、怪談会、トークショーなど",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "2026年11月22日(日)、新川さくら館と新川沿川を舞台に"
-   }
-  ]
- },
- "7c38c53549c6de99a26c0fc9aabb70e3677092cdf53f6b1ab064d0f3c5c693c8": {
-  "events": [
-   {
-    "date": "2026-11-21",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-11-22",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "日",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-11-23",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "月",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-11-24",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "火",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-11-25",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "水",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-11-26",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "木",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-11-27",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "金",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-11-28",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "土",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-11-29",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "日",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-11-30",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "月",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-01",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "火",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-02",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "水",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-03",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "木",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-04",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "金",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-05",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "土",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-06",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "日",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-07",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "月",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-08",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "火",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-09",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "水",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-10",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "木",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-11",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "金",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-12",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "土",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-13",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "日",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-14",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "月",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-15",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "火",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-16",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "水",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-17",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "木",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-18",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "金",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-19",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "土",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-20",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "日",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-21",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "月",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-22",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "火",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-23",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "水",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-24",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "木",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   },
-   {
-    "date": "2026-12-25",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "regular_service",
-    "notes": "点灯期間: 11月21日(土)~12月25日(金)",
-    "weekday": "金",
-    "confidence": 0.8,
-    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
-   }
-  ]
- },
- "858efc82d8fe30931c866e02e17146d7d0df1dbd17533e5f091813ff501e065a": {
-  "events": []
- },
- "adea88813c922cab03f1a89019fcb7c84d0ffd0340f87d1eabd762b2c2ecacb0": {
-  "events": [
-   {
-    "date": "2026-11-22",
-    "title": "新川百鬼夜行",
-    "start_time": "10:00",
-    "end_time": "16:30",
-    "venue": "新川さくら館および新川周辺",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "妖怪和船や怪談、百鬼夜行行列を予定",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "2026年11月22日(日)"
-   }
-  ]
- },
- "bea7a98463fdbf4a287ab88e4b81de2f7d821bfc31eadf718c9f01ec623de66c": {
-  "events": [
-   {
-    "date": "2026-09-20",
-    "title": "100歳になってもしっかり歩く「いきいきひろば健康講座」",
-    "start_time": "10:00",
-    "end_time": "11:30",
-    "venue": "新川さくら館 多目的ホール または 新川沿川",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "対象:自力で安全に運動・歩行ができる方 定員:30名程度 費用:全6回5,000円",
-    "weekday": "日",
-    "confidence": 0.95,
-    "evidence": "2026/9月~2027/2月までの毎月第3日曜日(全6回) 10:00~11:30"
-   },
-   {
-    "date": "2026-10-18",
-    "title": "100歳になってもしっかり歩く「いきいきひろば健康講座」",
-    "start_time": "10:00",
-    "end_time": "11:30",
-    "venue": "新川さくら館 多目的ホール または 新川沿川",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "対象:自力で安全に運動・歩行ができる方 定員:30名程度 費用:全6回5,000円",
-    "weekday": "日",
-    "confidence": 0.95,
-    "evidence": "2026/9月~2027/2月までの毎月第3日曜日(全6回) 10:00~11:30"
-   },
-   {
-    "date": "2026-11-15",
-    "title": "100歳になってもしっかり歩く「いきいきひろば健康講座」",
-    "start_time": "10:00",
-    "end_time": "11:30",
-    "venue": "新川さくら館 多目的ホール または 新川沿川",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "対象:自力で安全に運動・歩行ができる方 定員:30名程度 費用:全6回5,000円",
-    "weekday": "日",
-    "confidence": 0.95,
-    "evidence": "2026/9月~2027/2月までの毎月第3日曜日(全6回) 10:00~11:30"
-   },
-   {
-    "date": "2026-12-20",
-    "title": "100歳になってもしっかり歩く「いきいきひろば健康講座」",
-    "start_time": "10:00",
-    "end_time": "11:30",
-    "venue": "新川さくら館 多目的ホール または 新川沿川",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "対象:自力で安全に運動・歩行ができる方 定員:30名程度 費用:全6回5,000円",
-    "weekday": "日",
-    "confidence": 0.95,
-    "evidence": "2026/9月~2027/2月までの毎月第3日曜日(全6回) 10:00~11:30"
-   },
-   {
-    "date": "2027-01-17",
-    "title": "100歳になってもしっかり歩く「いきいきひろば健康講座」",
-    "start_time": "10:00",
-    "end_time": "11:30",
-    "venue": "新川さくら館 多目的ホール または 新川沿川",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "対象:自力で安全に運動・歩行ができる方 定員:30名程度 費用:全6回5,000円",
-    "weekday": "日",
-    "confidence": 0.95,
-    "evidence": "2026/9月~2027/2月までの毎月第3日曜日(全6回) 10:00~11:30"
-   },
-   {
-    "date": "2027-02-21",
-    "title": "100歳になってもしっかり歩く「いきいきひろば健康講座」",
-    "start_time": "10:00",
-    "end_time": "11:30",
-    "venue": "新川さくら館 多目的ホール または 新川沿川",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "対象:自力で安全に運動・歩行ができる方 定員:30名程度 費用:全6回5,000円",
-    "weekday": "日",
-    "confidence": 0.95,
-    "evidence": "2026/9月~2027/2月までの毎月第3日曜日(全6回) 10:00~11:30"
-   }
-  ]
- },
- "81443c87f1c97dc05124d84f624dfc0637b2586ef4154b4bed7b3513b37d12b7": {
-  "events": [
-   {
-    "date": "2026-07-31",
-    "title": "新川さくら館 「夏まつり」",
-    "start_time": "10:00",
-    "end_time": "17:00",
-    "venue": "新川さくら館 多目的ホール",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "入場料:平日は200円、週末は100円（2歳以下無料）",
-    "weekday": "金",
-    "confidence": 0.9,
-    "evidence": "開催期間: 7月31日(金)~8月8日(土)"
-   },
-   {
-    "date": "2026-08-01",
-    "title": "新川さくら館 「夏まつり」",
-    "start_time": "10:00",
-    "end_time": "17:00",
-    "venue": "新川さくら館 多目的ホール",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "入場料:平日は200円、週末は100円（2歳以下無料）",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "開催期間: 7月31日(金)~8月8日(土)"
-   },
-   {
-    "date": "2026-08-02",
-    "title": "新川さくら館 「夏まつり」",
-    "start_time": "10:00",
-    "end_time": "17:00",
-    "venue": "新川さくら館 多目的ホール",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "入場料:平日は200円、週末は100円（2歳以下無料）",
-    "weekday": "日",
-    "confidence": 0.9,
-    "evidence": "開催期間: 7月31日(金)~8月8日(土)"
-   },
-   {
-    "date": "2026-08-03",
-    "title": "新川さくら館 「夏まつり」",
-    "start_time": "10:00",
-    "end_time": "17:00",
-    "venue": "新川さくら館 多目的ホール",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "入場料:平日は200円、週末は100円（2歳以下無料）",
-    "weekday": "月",
-    "confidence": 0.9,
-    "evidence": "開催期間: 7月31日(金)~8月8日(土)"
-   },
-   {
-    "date": "2026-08-04",
-    "title": "新川さくら館 「夏まつり」",
-    "start_time": "10:00",
-    "end_time": "17:00",
-    "venue": "新川さくら館 多目的ホール",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "入場料:平日は200円、週末は100円（2歳以下無料）",
-    "weekday": "火",
-    "confidence": 0.9,
-    "evidence": "開催期間: 7月31日(金)~8月8日(土)"
-   },
-   {
-    "date": "2026-08-05",
-    "title": "新川さくら館 「夏まつり」",
-    "start_time": "10:00",
-    "end_time": "17:00",
-    "venue": "新川さくら館 多目的ホール",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "入場料:平日は200円、週末は100円（2歳以下無料）",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "開催期間: 7月31日(金)~8月8日(土)"
-   },
-   {
-    "date": "2026-08-06",
-    "title": "新川さくら館 「夏まつり」",
-    "start_time": "10:00",
-    "end_time": "17:00",
-    "venue": "新川さくら館 多目的ホール",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "入場料:平日は200円、週末は100円（2歳以下無料）",
-    "weekday": "木",
-    "confidence": 0.9,
-    "evidence": "開催期間: 7月31日(金)~8月8日(土)"
-   },
-   {
-    "date": "2026-08-07",
-    "title": "新川さくら館 「夏まつり」",
-    "start_time": "10:00",
-    "end_time": "20:00",
-    "venue": "新川さくら館 多目的ホール",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "入場料:平日は200円、週末は100円（2歳以下無料）",
-    "weekday": "金",
-    "confidence": 0.9,
-    "evidence": "開催期間: 7月31日(金)~8月8日(土)"
-   },
-   {
-    "date": "2026-08-08",
-    "title": "新川さくら館 「夏まつり」",
-    "start_time": "10:00",
-    "end_time": "20:00",
-    "venue": "新川さくら館 多目的ホール",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "入場料:平日は200円、週末は100円（2歳以下無料）",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "開催期間: 7月31日(金)~8月8日(土)"
-   },
-   {
-    "date": "2026-08-07",
-    "title": "金魚ちょうちん和船運航",
-    "start_time": "16:00",
-    "end_time": "",
-    "venue": "新川さくら館",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "料金:おひとり様600円（身長110cm以上）",
-    "weekday": "金",
-    "confidence": 0.9,
-    "evidence": "日程:8月7(金)・8日(土)"
-   },
-   {
-    "date": "2026-08-08",
-    "title": "金魚ちょうちん和船運航",
-    "start_time": "16:00",
-    "end_time": "",
-    "venue": "新川さくら館",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "料金:おひとり様600円（身長110cm以上）",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:8月7(金)・8日(土)"
-   }
-  ]
- },
- "8fc004c04b8dc9be20f18b207ae38eeb41e8e84274f18ca0bf0695bf9818e010": {
-  "events": []
  },
  "9fe16e0a64137e218861cc3eca0c4a04352c9b5a776e110fafef2eda9a60232e": {
   "events": [
@@ -3834,47 +3039,11 @@
    }
   ]
  },
- "5cb9b01c7ea5d0137060a42502e7b6d73e7ca24ab495f6e8206f71f544a75748": {
-  "events": [
-   {
-    "date": "2026-11-07",
-    "end_date": "",
-    "title": "小松川署 二輪車実技教室(サタデーバイクスクール)",
-    "start_time": "10:00",
-    "end_time": "12:00",
-    "venue": "江戸川河川敷(二輪車訓練場)",
-    "address": "東京都江戸川区東小岩3番24",
-    "kind": "event",
-    "notes": "定員30名 電話予約制 参加費無料(傷害保険料200円別)",
-    "weekday": "土",
-    "confidence": 0.95,
-    "evidence": "令和8年11月7日(土曜)"
-   }
-  ]
- },
  "8330d1978c61ef7d9c360c7bc7f5f93460ef952c67643be8b3c6b1f6aa4840c8": {
   "events": []
  },
  "acfb6c09e6d2018315676539d342666251860badddcbc900c7c9efd156cb4ecf": {
   "events": []
- },
- "6c746c9e727cbd5ab127f020958ff692e4aea5e5dcbb40d6438f89b737dca795": {
-  "events": [
-   {
-    "date": "2026-12-06",
-    "end_date": "",
-    "title": "KOITTOクリエイターズマーケット2026冬",
-    "start_time": "",
-    "end_time": "",
-    "venue": "KOITTO TERRACE",
-    "address": "東京都江戸川区",
-    "kind": "event",
-    "notes": "",
-    "weekday": "日",
-    "confidence": 0.9,
-    "evidence": "12月6日(日)KOITTOクリエイターズマーケット2026冬"
-   }
-  ]
  },
  "4d2f27c201456c43e5b36504d77f9e66994bfc7a2003a37a16505502ff11e0d0": {
   "events": [
@@ -4632,192 +3801,6 @@
  "8707871c48bfb6ac404047101faca149fe4007c312b91b5a7150bd410ea0d973": {
   "events": []
  },
- "642069016522dc7b7406354a8d2516f3bcc4599bfd0403b3a6058d7b8de58cbb": {
-  "events": [
-   {
-    "date": "2027-01-23",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円 全6回",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:1月23日・30日 2月13日・27日 3月6日・20日 (全6回 土曜日開催) 開始時間:10時~"
-   },
-   {
-    "date": "2027-01-30",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円 全6回",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:1月23日・30日 2月13日・27日 3月6日・20日 (全6回 土曜日開催) 開始時間:10時~"
-   },
-   {
-    "date": "2027-02-13",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円 全6回",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:1月23日・30日 2月13日・27日 3月6日・20日 (全6回 土曜日開催) 開始時間:10時~"
-   },
-   {
-    "date": "2027-02-27",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円 全6回",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:1月23日・30日 2月13日・27日 3月6日・20日 (全6回 土曜日開催) 開始時間:10時~"
-   },
-   {
-    "date": "2027-03-06",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円 全6回",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:1月23日・30日 2月13日・27日 3月6日・20日 (全6回 土曜日開催) 開始時間:10時~"
-   },
-   {
-    "date": "2027-03-20",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円 全6回",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:1月23日・30日 2月13日・27日 3月6日・20日 (全6回 土曜日開催) 開始時間:10時~"
-   },
-   {
-    "date": "2027-01-13",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん 全6回",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 1月13日・27日 2月17日・24日 3月17日・24日 (全6回 水曜日開催)"
-   },
-   {
-    "date": "2027-01-27",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん 全6回",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 1月13日・27日 2月17日・24日 3月17日・24日 (全6回 水曜日開催)"
-   },
-   {
-    "date": "2027-02-17",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん 全6回",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 1月13日・27日 2月17日・24日 3月17日・24日 (全6回 水曜日開催)"
-   },
-   {
-    "date": "2027-02-24",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん 全6回",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 1月13日・27日 2月17日・24日 3月17日・24日 (全6回 水曜日開催)"
-   },
-   {
-    "date": "2027-03-17",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん 全6回",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 1月13日・27日 2月17日・24日 3月17日・24日 (全6回 水曜日開催)"
-   },
-   {
-    "date": "2027-03-24",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん 全6回",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 1月13日・27日 2月17日・24日 3月17日・24日 (全6回 水曜日開催)"
-   },
-   {
-    "date": "2026-12-16",
-    "end_date": "",
-    "title": "エドリク短距離記録会",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "小中学生は保護者の同伴が必要",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "開催日 ・12月16日(水)"
-   }
-  ]
- },
  "179249e768ff669cfacf19aa9d6fbfe49c8bf0c06abdaa88b431e5aea1a78b35": {
   "events": []
  },
@@ -4860,80 +3843,6 @@
     "weekday": "土",
     "confidence": 1.0,
     "evidence": "令和8年11月14日(土曜)"
-   }
-  ]
- },
- "11680ed004eb21b1af39af6301d3e5e9457c883edd688e3eb2188b4a583fc9fe": {
-  "events": [
-   {
-    "date": "2026-04-11",
-    "end_date": "",
-    "title": "東京23FC vs 東邦チタニウム（第60回関東サッカーリーグ1部）",
-    "start_time": "13:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "4月11日(土)\n1:00 PM\n東京23FC\n0\n0\n東邦チタニウム\nスピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-05-16",
-    "end_date": "",
-    "title": "東京23FC vs 東京ユナイテッドFC（第60回関東サッカーリーグ1部）",
-    "start_time": "13:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "5月16日(土)\n1:00 PM\n東京23FC\n1\n1\n東京ユナイテッドFC\nスピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-07-26",
-    "end_date": "",
-    "title": "東京23FC vs SHIBUYA CITY FC（第60回関東サッカーリーグ1部）",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "7月26日(日)\n5:00 PM\n東京23FC\n1\n4\nSHIBUYA CITY FC\nスピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-09-05",
-    "end_date": "",
-    "title": "東京23FC vs 流通経済大学ドラゴンズ龍ヶ崎（第60回関東サッカーリーグ1部）",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "9月5日(土)\n5:00 PM\n東京23FC\n4\n1\n流通経済大学ドラゴンズ龍ヶ崎\nスピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-09-13",
-    "end_date": "",
-    "title": "東京23FC vs 南葛SC（第60回関東サッカーリーグ1部）",
-    "start_time": "17:30",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "9月13日(日)\n5:30 PM\n東京23FC\n2\n0\n南葛SC\nスピアーズえどりくフィールド"
    }
   ]
  },
@@ -5022,6 +3931,636 @@
     "weekday": "日",
     "confidence": 1.0,
     "evidence": "9月13日(日) 17:30KO vs南葛SC"
+   }
+  ]
+ },
+ "e07413cb16fe20c50f909d2452773090dd85d35c9007425eca9bf6818454df75": {
+  "events": [
+   {
+    "date": "2026-01-23",
+    "end_date": "",
+    "title": "やさしいヨガ教室",
+    "start_time": "10:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円",
+    "weekday": "土",
+    "confidence": 0.9,
+    "evidence": "日程:1月23日・30日 ... (全6回 土曜日開催)"
+   },
+   {
+    "date": "2026-01-30",
+    "end_date": "",
+    "title": "やさしいヨガ教室",
+    "start_time": "10:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円",
+    "weekday": "土",
+    "confidence": 0.9,
+    "evidence": "日程:1月23日・30日 ... (全6回 土曜日開催)"
+   },
+   {
+    "date": "2026-02-13",
+    "end_date": "",
+    "title": "やさしいヨガ教室",
+    "start_time": "10:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円",
+    "weekday": "土",
+    "confidence": 0.9,
+    "evidence": "2月13日・27日"
+   },
+   {
+    "date": "2026-02-27",
+    "end_date": "",
+    "title": "やさしいヨガ教室",
+    "start_time": "10:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円",
+    "weekday": "土",
+    "confidence": 0.9,
+    "evidence": "2月13日・27日"
+   },
+   {
+    "date": "2026-03-06",
+    "end_date": "",
+    "title": "やさしいヨガ教室",
+    "start_time": "10:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円",
+    "weekday": "土",
+    "confidence": 0.9,
+    "evidence": "3月6日・20日 (全6回 土曜日開催)"
+   },
+   {
+    "date": "2026-03-20",
+    "end_date": "",
+    "title": "やさしいヨガ教室",
+    "start_time": "10:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円",
+    "weekday": "土",
+    "confidence": 0.9,
+    "evidence": "3月6日・20日 (全6回 土曜日開催)"
+   },
+   {
+    "date": "2026-01-13",
+    "end_date": "",
+    "title": "ママとベビーの体操教室",
+    "start_time": "",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:首が据わたころ~1歳半(歩けない)お子さんとお母さん",
+    "weekday": "水",
+    "confidence": 0.9,
+    "evidence": "日程: 1月13日・27日"
+   },
+   {
+    "date": "2026-01-27",
+    "end_date": "",
+    "title": "ママとベビーの体操教室",
+    "start_time": "",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:首が据わたころ~1歳半(歩けない)お子さんとお母さん",
+    "weekday": "水",
+    "confidence": 0.9,
+    "evidence": "日程: 1月13日・27日"
+   },
+   {
+    "date": "2026-02-17",
+    "end_date": "",
+    "title": "ママとベビーの体操教室",
+    "start_time": "",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:首が据わたころ~1歳半(歩けない)お子さんとお母さん",
+    "weekday": "水",
+    "confidence": 0.9,
+    "evidence": "2月17日・24日"
+   },
+   {
+    "date": "2026-02-24",
+    "end_date": "",
+    "title": "ママとベビーの体操教室",
+    "start_time": "",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:首が据わたころ~1歳半(歩けない)お子さんとお母さん",
+    "weekday": "水",
+    "confidence": 0.9,
+    "evidence": "2月17日・24日"
+   },
+   {
+    "date": "2026-03-17",
+    "end_date": "",
+    "title": "ママとベビーの体操教室",
+    "start_time": "",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:首が据わたころ~1歳半(歩けない)お子さんとお母さん",
+    "weekday": "水",
+    "confidence": 0.9,
+    "evidence": "3月17日・24日 (全6回 水曜日開催)"
+   },
+   {
+    "date": "2026-03-24",
+    "end_date": "",
+    "title": "ママとベビーの体操教室",
+    "start_time": "",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:首が据わたころ~1歳半(歩けない)お子さんとお母さん",
+    "weekday": "水",
+    "confidence": 0.9,
+    "evidence": "3月17日・24日 (全6回 水曜日開催)"
+   }
+  ]
+ },
+ "ebb761c11dea57494289c987c62d70b13e2fbb530347184118bb8f73ebacf413": {
+  "events": [
+   {
+    "date": "2025-11-15",
+    "end_date": "2025-11-24",
+    "title": "鳥類園企画展「シギ・チドリ展」",
+    "start_time": "",
+    "end_time": "",
+    "venue": "鳥類園ウォッチングセンター",
+    "address": "",
+    "kind": "event",
+    "notes": "シギ・チドリのことを深く学べるパネルや模型など展示",
+    "weekday": "",
+    "confidence": 0.95,
+    "evidence": "11/15(土)~11/24(月祝)に鳥類園企画展"
+   },
+   {
+    "date": "2025-11-16",
+    "end_date": "",
+    "title": "シギ・チドリ展特別イベント 生きもの観察会",
+    "start_time": "13:30",
+    "end_time": "14:30",
+    "venue": "葛西臨海公園 鳥類園ウォッチングセンター",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:どなたでも / 定員:25人 / 申込:当日受付",
+    "weekday": "日",
+    "confidence": 0.95,
+    "evidence": "2025年(令和7年)11月16日(日)・24日(月祝) 13時30分集合~14時30分終了"
+   },
+   {
+    "date": "2025-11-24",
+    "end_date": "",
+    "title": "シギ・チドリ展特別イベント 生きもの観察会",
+    "start_time": "13:30",
+    "end_time": "14:30",
+    "venue": "葛西臨海公園 鳥類園ウォッチングセンター",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:どなたでも / 定員:25人 / 申込:当日受付",
+    "weekday": "祝",
+    "confidence": 0.95,
+    "evidence": "2025年(令和7年)11月16日(日)・24日(月祝) 13時30分集合~14時30分終了"
+   }
+  ]
+ },
+ "99d40d828bd283b39aa44735b46e64dce810bcbe7a884df7686f08f12377370d": {
+  "events": []
+ },
+ "bf914217b76c577f04f2d1942a429efe2d52822de1e93245b7cfc0cb5f6fb081": {
+  "events": []
+ },
+ "a84dcf00d586a4f1b2508511c6f63983180f5df0806dd258cdb8f5c28fdbcd2d": {
+  "events": []
+ },
+ "45e2dec2c4351d434604f72ff94845a12b88d8c08e833928f455e7ac28192eb7": {
+  "events": []
+ },
+ "1edb7a52bcdd1542802aa0fdc5ad5bd47c41bb821c8db029c5e97e52d97310e7": {
+  "events": [
+   {
+    "date": "2026-11-22",
+    "end_date": "",
+    "title": "新川百鬼夜行",
+    "start_time": "10:00",
+    "end_time": "16:30",
+    "venue": "新川さくら館・新川沿川",
+    "address": "東京都江戸川区船堀7-15-12",
+    "kind": "event",
+    "notes": "新川さくら館と新川沿川を舞台に「新川百鬼夜行」を開催します。",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "2026年11月22日(日)、新川さくら館と新川沿川を舞台に「新川百鬼夜行」を開催します。"
+   },
+   {
+    "date": "2026-11-22",
+    "end_date": "",
+    "title": "妖怪和船",
+    "start_time": "11:00",
+    "end_time": "14:00",
+    "venue": "新川",
+    "address": "東京都江戸川区船堀7-15-12",
+    "kind": "event",
+    "notes": "乗船料:1,000円 身長110cm以上",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "妖怪和船 11:00~14:00"
+   },
+   {
+    "date": "2026-11-22",
+    "end_date": "",
+    "title": "怪談と不思議な話の会",
+    "start_time": "11:00",
+    "end_time": "",
+    "venue": "ホール",
+    "address": "東京都江戸川区船堀7-15-12",
+    "kind": "event",
+    "notes": "参加費:2,000円 出演:吉田悠軌氏・中沢健氏",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "怪談と不思議な話の会 11:00~"
+   },
+   {
+    "date": "2026-11-22",
+    "end_date": "",
+    "title": "妖怪ファッションショー",
+    "start_time": "12:00",
+    "end_time": "",
+    "venue": "ホール",
+    "address": "東京都江戸川区船堀7-15-12",
+    "kind": "event",
+    "notes": "観覧無料",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "妖怪ファッションショー 12:00~"
+   },
+   {
+    "date": "2026-11-22",
+    "end_date": "",
+    "title": "妖怪トークショー",
+    "start_time": "13:00",
+    "end_time": "",
+    "venue": "ホール",
+    "address": "東京都江戸川区船堀7-15-12",
+    "kind": "event",
+    "notes": "観覧無料 出演:吉田悠軌氏・中沢健氏",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "妖怪トークショー 13:00~"
+   },
+   {
+    "date": "2026-11-22",
+    "end_date": "",
+    "title": "百鬼夜行行列 ・写真撮影",
+    "start_time": "15:00",
+    "end_time": "",
+    "venue": "広場~新川沿川",
+    "address": "東京都江戸川区船堀7-15-12",
+    "kind": "event",
+    "notes": "参加費:2,000円 小学生以下:1,000円 観覧無料",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "百鬼夜行行列 ・写真撮影 15:00~"
+   }
+  ]
+ },
+ "92a6feb42c600088211217f8cb235d90018fb599bbc432c8082211d7d962d7e0": {
+  "events": [
+   {
+    "date": "2026-11-21",
+    "end_date": "2026-12-25",
+    "title": "冬ざくらイルミネーション",
+    "start_time": "16:30",
+    "end_time": "21:30",
+    "venue": "新川さくら館 広場",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
+   }
+  ]
+ },
+ "981ca6adb7065bdd6b4bef62cbdd4bde7ab7d88e6d07df3cab51d4f03904c9b1": {
+  "events": [
+   {
+    "date": "2026-10-15",
+    "end_date": "2026-11-22",
+    "title": "「新川百鬼夜行」限定メニュー販売",
+    "start_time": "10:00",
+    "end_time": "17:00",
+    "venue": "新川さくら館のお休み処(売店)",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "regular_service",
+    "notes": "百目ソフト、雪女ドリンク、封印サワーを販売",
+    "weekday": "",
+    "confidence": 0.9,
+    "evidence": "販売期間:2026年10月15日(木)~11月22日(日)"
+   }
+  ]
+ },
+ "e6e1f327056cddcc65d145a5cea6c42f3632ed709c0a2662155e4545de69db2a": {
+  "events": [
+   {
+    "date": "2026-11-22",
+    "end_date": "",
+    "title": "新川百鬼夜行",
+    "start_time": "10:00",
+    "end_time": "16:30",
+    "venue": "新川さくら館および新川周辺",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "妖怪和船や怪談、百鬼夜行行列を予定",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "2026年11月22日(日)"
+   }
+  ]
+ },
+ "06bd6513f2f5e2e90aee9e8fd76ba22dcd2d6f0ea33ad380ab9497b52f87be48": {
+  "events": [
+   {
+    "date": "2026-09-20",
+    "end_date": "",
+    "title": "100歳になってもしっかり歩く「いきいきひろば健康講座」",
+    "start_time": "10:00",
+    "end_time": "11:30",
+    "venue": "新川さくら館 多目的ホール または 新川沿川",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "定員30名程度、全6回5,000円、要申込",
+    "weekday": "日",
+    "confidence": 0.9,
+    "evidence": "2026/9月~2027/2月までの毎月第3日曜日(全6回) 10:00~11:30"
+   },
+   {
+    "date": "2026-10-18",
+    "end_date": "",
+    "title": "100歳になってもしっかり歩く「いきいきひろば健康講座」",
+    "start_time": "10:00",
+    "end_time": "11:30",
+    "venue": "新川さくら館 多目的ホール または 新川沿川",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "定員30名程度、全6回5,000円、要申込",
+    "weekday": "日",
+    "confidence": 0.9,
+    "evidence": "2026/9月~2027/2月までの毎月第3日曜日(全6回) 10:00~11:30"
+   },
+   {
+    "date": "2026-11-15",
+    "end_date": "",
+    "title": "100歳になってもしっかり歩く「いきいきひろば健康講座」",
+    "start_time": "10:00",
+    "end_time": "11:30",
+    "venue": "新川さくら館 多目的ホール または 新川沿川",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "定員30名程度、全6回5,000円、要申込",
+    "weekday": "日",
+    "confidence": 0.9,
+    "evidence": "2026/9月~2027/2月までの毎月第3日曜日(全6回) 10:00~11:30"
+   },
+   {
+    "date": "2026-12-20",
+    "end_date": "",
+    "title": "100歳になってもしっかり歩く「いきいきひろば健康講座」",
+    "start_time": "10:00",
+    "end_time": "11:30",
+    "venue": "新川さくら館 多目的ホール または 新川沿川",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "定員30名程度、全6回5,000円、要申込",
+    "weekday": "日",
+    "confidence": 0.9,
+    "evidence": "2026/9月~2027/2月までの毎月第3日曜日(全6回) 10:00~11:30"
+   },
+   {
+    "date": "2027-01-17",
+    "end_date": "",
+    "title": "100歳になってもしっかり歩く「いきいきひろば健康講座」",
+    "start_time": "10:00",
+    "end_time": "11:30",
+    "venue": "新川さくら館 多目的ホール または 新川沿川",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "定員30名程度、全6回5,000円、要申込",
+    "weekday": "日",
+    "confidence": 0.9,
+    "evidence": "2026/9月~2027/2月までの毎月第3日曜日(全6回) 10:00~11:30"
+   },
+   {
+    "date": "2027-02-21",
+    "end_date": "",
+    "title": "100歳になってもしっかり歩く「いきいきひろば健康講座」",
+    "start_time": "10:00",
+    "end_time": "11:30",
+    "venue": "新川さくら館 多目的ホール または 新川沿川",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "定員30名程度、全6回5,000円、要申込",
+    "weekday": "日",
+    "confidence": 0.9,
+    "evidence": "2026/9月~2027/2月までの毎月第3日曜日(全6回) 10:00~11:30"
+   }
+  ]
+ },
+ "64c6abe5414eaedd2862ce7258d04f5abe770e2d9ef2a934c167799581c368a4": {
+  "events": [
+   {
+    "date": "2026-07-31",
+    "end_date": "2026-08-08",
+    "title": "新川さくら館 「夏まつり」",
+    "start_time": "10:00",
+    "end_time": "17:00",
+    "venue": "新川さくら館 多目的ホール",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "入場料:100円〜200円(2歳以下のお子さまは入場無料)",
+    "weekday": "",
+    "confidence": 0.95,
+    "evidence": "開催期間: 7月31日(金)~8月8日(土)"
+   },
+   {
+    "date": "2026-07-18",
+    "end_date": "2026-08-16",
+    "title": "金魚ちょうちん飾り・金魚イルミネーション",
+    "start_time": "18:30",
+    "end_time": "21:30",
+    "venue": "新川沿川(桜橋~小江戸橋間)および新川さくら館広場",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "夕涼みのお散歩にもぴったりのスポットです。",
+    "weekday": "",
+    "confidence": 0.95,
+    "evidence": "実施期間:7月18日(土)~8月16日(日)"
+   },
+   {
+    "date": "2026-08-07",
+    "end_date": "",
+    "title": "金魚ちょうちん和船運航",
+    "start_time": "16:00",
+    "end_time": "",
+    "venue": "新川さくら館",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "料金:おひとり様600円 身長110cm以上の方に限る",
+    "weekday": "金",
+    "confidence": 0.95,
+    "evidence": "日程:8月7日(金)・8日(土)"
+   },
+   {
+    "date": "2026-08-08",
+    "end_date": "",
+    "title": "金魚ちょうちん和船運航",
+    "start_time": "16:00",
+    "end_time": "",
+    "venue": "新川さくら館",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "料金:おひとり様600円 身長110cm以上の方に限る",
+    "weekday": "土",
+    "confidence": 0.95,
+    "evidence": "日程:8月7日(金)・8日(土)"
+   }
+  ]
+ },
+ "7f1635f54c940e4f6ff23107a88afccb6bc851abee5ec7cc44ab501bfc7e79b7": {
+  "events": [
+   {
+    "date": "2026-11-07",
+    "end_date": "",
+    "title": "小松川署 二輪車実技教室(サタデーバイクスクール)",
+    "start_time": "10:00",
+    "end_time": "12:00",
+    "venue": "江戸川河川敷(二輪車訓練場)",
+    "address": "東京都江戸川区東小岩3番24",
+    "kind": "event",
+    "notes": "電話予約制、定員30名、参加費無料（保険料200円必要）",
+    "weekday": "土",
+    "confidence": 0.9,
+    "evidence": "令和8年11月7日(土曜)"
+   }
+  ]
+ },
+ "9e0157e5b130f5ef960d840e48ff37da38e9b62f6209d6e8213aae0768e3ea52": {
+  "events": [
+   {
+    "date": "2026-04-11",
+    "end_date": "",
+    "title": "東京23FC vs 東邦チタニウム（第60回関東サッカーリーグ1部）",
+    "start_time": "13:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "4月11日(土)\n1:00 PM\n東京23FC\n0\n0\n東邦チタニウム\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-05-16",
+    "end_date": "",
+    "title": "東京23FC vs 東京ユナイテッドFC（第60回関東サッカーリーグ1部）",
+    "start_time": "13:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "5月16日(土)\n1:00 PM\n東京23FC\n1\n1\n東京ユナイテッドFC\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-07-26",
+    "end_date": "",
+    "title": "東京23FC vs SHIBUYA CITY FC（第60回関東サッカーリーグ1部）",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "7月26日(日)\n5:00 PM\n東京23FC\n1\n4\nSHIBUYA CITY FC\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-09-05",
+    "end_date": "",
+    "title": "東京23FC vs 流通経済大学ドラゴンズ龍ヶ崎（第60回関東サッカーリーグ1部）",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "9月5日(土)\n5:00 PM\n東京23FC\n4\n1\n流通経済大学ドラゴンズ龍ヶ崎\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-09-13",
+    "end_date": "",
+    "title": "東京23FC vs 南葛SC（第60回関東サッカーリーグ1部）",
+    "start_time": "17:30",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "9月13日(日)\n5:30 PM\n東京23FC\n2\n0\n南葛SC\nスピアーズえどりくフィールド"
+   }
+  ]
+ },
+ "8f7952a723e45e5dafc444bd9f32d525ca3921c528ce0acc3109136c869f2088": {
+  "events": [
+   {
+    "date": "2026-12-06",
+    "end_date": "",
+    "title": "KOITTOクリエイターズマーケット2026冬",
+    "start_time": "",
+    "end_time": "",
+    "venue": "KOITTO TERRACE",
+    "address": "東京都江戸川区",
+    "kind": "event",
+    "notes": "雨天決行",
+    "weekday": "日",
+    "confidence": 0.9,
+    "evidence": "12月6日(日)KOITTOクリエイターズマーケット2026冬"
    }
   ]
  }
