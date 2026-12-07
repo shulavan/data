@@ -1669,164 +1669,6 @@
    }
   ]
  },
- "27c06d82f341942542d412b0ea42d2ec5fce463a4cd8bcc431cd9788d976340d": {
-  "events": [
-   {
-    "date": "2026-12-04",
-    "end_date": "",
-    "title": "eyelet (eyelet / FIXED / SESTEAR)",
-    "start_time": "20:30",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:¥1500 (+1Drink order)",
-    "weekday": "金",
-    "confidence": 1.0,
-    "evidence": "2026年12月04日(金)"
-   },
-   {
-    "date": "2026-12-05",
-    "end_date": "",
-    "title": "133-individuals (133-individuals / ue 魚田二月 O’tiempoman iraniran SCGT)",
-    "start_time": "18:00",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:2500yen (+1Drink order)",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "2026年12月05日(土)"
-   },
-   {
-    "date": "2026-12-06",
-    "end_date": "",
-    "title": "芋煮会 (芋煮会)",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:-- (+1Drink order)",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "2026年12月06日(日)"
-   },
-   {
-    "date": "2026-12-12",
-    "end_date": "",
-    "title": "tba",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:-- (+1Drink order)",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "2026年12月12日(土)"
-   },
-   {
-    "date": "2026-12-13",
-    "end_date": "",
-    "title": "BUSHBASH ZINE MEETING #2",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:-- (+1Drink order)",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "2026年12月13日(日)"
-   },
-   {
-    "date": "2026-12-17",
-    "end_date": "",
-    "title": "KOIWA EXTREME (ABC BUTCHER / &more)",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:-- (+1Drink order)",
-    "weekday": "木",
-    "confidence": 1.0,
-    "evidence": "2026年12月17日(木)"
-   },
-   {
-    "date": "2026-12-19",
-    "end_date": "",
-    "title": "EXPLOSION GUT presents (tba)",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:tba (+1Drink order)",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "2026年12月19日(土)"
-   },
-   {
-    "date": "2026-12-20",
-    "end_date": "",
-    "title": "BUSHBASH KARAOKE BASH (tba)",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:¥1000 (+1Drink order)",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "2026年12月20日(日)"
-   },
-   {
-    "date": "2026-12-26",
-    "end_date": "",
-    "title": "DJ HOLIDAY presents (tba)",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:tba (+1Drink order)",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "2026年12月26日(土)"
-   },
-   {
-    "date": "2026-12-27",
-    "end_date": "",
-    "title": "LFQ”大東の塔” release party (tba)",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:tba (+1Drink order)",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "2026年12月27日(日)"
-   },
-   {
-    "date": "2026-12-29",
-    "end_date": "",
-    "title": "DISTRO DAY year end special 2026 (tba)",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:tba (+1Drink order)",
-    "weekday": "火",
-    "confidence": 1.0,
-    "evidence": "2026年12月29日(火)"
-   }
-  ]
- },
  "e6c52412830e73724b28b4c75f84ee07593124b5665c6699d4d63ad394b52a12": {
   "events": [
    {
@@ -3665,27 +3507,6 @@
    }
   ]
  },
- "9d559f129335c347087b64aadf08f424875c1b9a2cf6a0e54e7cb62b4e97aa65": {
-  "events": [
-   {
-    "title": "綾瀬車両基地 5000系見学会",
-    "date": "2027-02-13",
-    "end_date": "",
-    "time": "",
-    "weekday": "",
-    "venue": "地下鉄博物館",
-    "address": "東京都江戸川区東葛西六丁目3番1号",
-    "target": "",
-    "cost": "",
-    "capacity": "",
-    "deadline": "",
-    "url": "https://www.chikahaku.jp/event/",
-    "kind": "event",
-    "confidence": 1.0,
-    "evidence": "2027/2/13 イベント綾瀬車両基地 5000系見学会"
-   }
-  ]
- },
  "d49093e8f43f3e606521509b00534e1cc36538d87c428d467aa269832ffae71d": {
   "events": [
    {
@@ -3827,112 +3648,6 @@
  },
  "deef200d119bd3b9c3c3b1ed2f6426645ab891e285a7c32e1b2b6ce56bbfe5fa": {
   "events": []
- },
- "38e8f75daec0bd37b3f9ae1e2de6c94be514aae67e51230692d37bbb2aba5fef": {
-  "events": [
-   {
-    "date": "2026-11-14",
-    "end_date": "",
-    "title": "葛西署 かさいやさしいまちづくりふぇすた(11月)",
-    "start_time": "10:00",
-    "end_time": "15:00",
-    "venue": "アリオ葛西店ウエストコート",
-    "address": "東京都江戸川区東葛西9丁目3番3号",
-    "kind": "event",
-    "notes": "事前申し込み不要。専門学校・地域団体によるステージ発表、交通機動隊パトカーの展示等。",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "令和8年11月14日(土曜)"
-   }
-  ]
- },
- "fe0ebec22d85802103d4cc6f37b3c29c931b30528a2d3d9b236ec4dab2ec1813": {
-  "events": [
-   {
-    "date": "2026-04-11",
-    "end_date": "",
-    "title": "東京23FC vs東邦チタニウム（関東サッカーリーグ1部）",
-    "start_time": "13:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "有料試合",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "4月11日(土) 13:00KO vs東邦チタニウム"
-   },
-   {
-    "date": "2026-05-16",
-    "end_date": "",
-    "title": "東京23FC vs東京ユナイテッドFC（関東サッカーリーグ1部）",
-    "start_time": "13:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "有料試合",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "5月16日(土) 13:00KO vs東京ユナイテッドFC ★"
-   },
-   {
-    "date": "2026-07-26",
-    "end_date": "",
-    "title": "東京23FC vsSHIBUYA CITY FC（関東サッカーリーグ1部）",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "有料試合",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "7月26日(日) 17:00KOvsSHIBUYA CITY FC ★"
-   },
-   {
-    "date": "2026-08-22",
-    "end_date": "",
-    "title": "東京23FC vsエリース豊島FC（関東サッカーリーグ1部）",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "有料試合",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "8月22日(土) 17:00KO vsエリース豊島FC"
-   },
-   {
-    "date": "2026-09-05",
-    "end_date": "",
-    "title": "東京23FC vs流通経済大学ドラゴンズ龍ヶ崎（関東サッカーリーグ1部）",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "有料試合",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "9月5日(土) 17:00KO vs流通経済大学ドラゴンズ龍ヶ崎"
-   },
-   {
-    "date": "2026-09-13",
-    "end_date": "",
-    "title": "東京23FC vs南葛SC（関東サッカーリーグ1部）",
-    "start_time": "17:30",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "有料試合",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "9月13日(日) 17:30KO vs南葛SC"
-   }
-  ]
  },
  "e07413cb16fe20c50f909d2452773090dd85d35c9007425eca9bf6818454df75": {
   "events": [
@@ -4106,62 +3821,7 @@
    }
   ]
  },
- "ebb761c11dea57494289c987c62d70b13e2fbb530347184118bb8f73ebacf413": {
-  "events": [
-   {
-    "date": "2025-11-15",
-    "end_date": "2025-11-24",
-    "title": "鳥類園企画展「シギ・チドリ展」",
-    "start_time": "",
-    "end_time": "",
-    "venue": "鳥類園ウォッチングセンター",
-    "address": "",
-    "kind": "event",
-    "notes": "シギ・チドリのことを深く学べるパネルや模型など展示",
-    "weekday": "",
-    "confidence": 0.95,
-    "evidence": "11/15(土)~11/24(月祝)に鳥類園企画展"
-   },
-   {
-    "date": "2025-11-16",
-    "end_date": "",
-    "title": "シギ・チドリ展特別イベント 生きもの観察会",
-    "start_time": "13:30",
-    "end_time": "14:30",
-    "venue": "葛西臨海公園 鳥類園ウォッチングセンター",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:どなたでも / 定員:25人 / 申込:当日受付",
-    "weekday": "日",
-    "confidence": 0.95,
-    "evidence": "2025年(令和7年)11月16日(日)・24日(月祝) 13時30分集合~14時30分終了"
-   },
-   {
-    "date": "2025-11-24",
-    "end_date": "",
-    "title": "シギ・チドリ展特別イベント 生きもの観察会",
-    "start_time": "13:30",
-    "end_time": "14:30",
-    "venue": "葛西臨海公園 鳥類園ウォッチングセンター",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:どなたでも / 定員:25人 / 申込:当日受付",
-    "weekday": "祝",
-    "confidence": 0.95,
-    "evidence": "2025年(令和7年)11月16日(日)・24日(月祝) 13時30分集合~14時30分終了"
-   }
-  ]
- },
- "99d40d828bd283b39aa44735b46e64dce810bcbe7a884df7686f08f12377370d": {
-  "events": []
- },
- "bf914217b76c577f04f2d1942a429efe2d52822de1e93245b7cfc0cb5f6fb081": {
-  "events": []
- },
  "a84dcf00d586a4f1b2508511c6f63983180f5df0806dd258cdb8f5c28fdbcd2d": {
-  "events": []
- },
- "45e2dec2c4351d434604f72ff94845a12b88d8c08e833928f455e7ac28192eb7": {
   "events": []
  },
  "1edb7a52bcdd1542802aa0fdc5ad5bd47c41bb821c8db029c5e97e52d97310e7": {
@@ -4394,67 +4054,99 @@
    }
   ]
  },
- "64c6abe5414eaedd2862ce7258d04f5abe770e2d9ef2a934c167799581c368a4": {
+ "34623e31c5809f79c7297ca641b152afd34a84a3d4ec7be9f60b50c0ce15e0a9": {
+  "events": []
+ },
+ "d75b0bdebbd5382442fda91e930abb7f0872f3eef47b479e0eb24ca8abf1e01e": {
   "events": [
    {
-    "date": "2026-07-31",
-    "end_date": "2026-08-08",
-    "title": "新川さくら館 「夏まつり」",
-    "start_time": "10:00",
-    "end_time": "17:00",
-    "venue": "新川さくら館 多目的ホール",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "入場料:100円〜200円(2歳以下のお子さまは入場無料)",
-    "weekday": "",
-    "confidence": 0.95,
-    "evidence": "開催期間: 7月31日(金)~8月8日(土)"
-   },
-   {
-    "date": "2026-07-18",
-    "end_date": "2026-08-16",
-    "title": "金魚ちょうちん飾り・金魚イルミネーション",
-    "start_time": "18:30",
-    "end_time": "21:30",
-    "venue": "新川沿川(桜橋~小江戸橋間)および新川さくら館広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "夕涼みのお散歩にもぴったりのスポットです。",
-    "weekday": "",
-    "confidence": 0.95,
-    "evidence": "実施期間:7月18日(土)~8月16日(日)"
-   },
-   {
-    "date": "2026-08-07",
+    "date": "2026-08-14",
     "end_date": "",
-    "title": "金魚ちょうちん和船運航",
-    "start_time": "16:00",
-    "end_time": "",
-    "venue": "新川さくら館",
-    "address": "東京都江戸川区船堀7丁目15番12号",
+    "title": "鳥類園ライトトラップ ~夜の昆虫観察会~",
+    "start_time": "18:00",
+    "end_time": "20:00",
+    "venue": "葛西臨海公園 鳥類園ウォッチングセンター",
+    "address": "",
     "kind": "event",
-    "notes": "料金:おひとり様600円 身長110cm以上の方に限る",
+    "notes": "予約不要、定員なし、参加無料 ※雨天中止",
     "weekday": "金",
-    "confidence": 0.95,
-    "evidence": "日程:8月7日(金)・8日(土)"
+    "confidence": 0.5,
+    "evidence": "8月14日(金)・23日(日) 18時00分~20時00分 ※雨天の予報がでておりますので、14日は中止"
    },
    {
-    "date": "2026-08-08",
+    "date": "2026-08-23",
     "end_date": "",
-    "title": "金魚ちょうちん和船運航",
-    "start_time": "16:00",
-    "end_time": "",
-    "venue": "新川さくら館",
-    "address": "東京都江戸川区船堀7丁目15番12号",
+    "title": "鳥類園ライトトラップ ~夜の昆虫観察会~",
+    "start_time": "18:00",
+    "end_time": "20:00",
+    "venue": "葛西臨海公園 鳥類園ウォッチングセンター",
+    "address": "",
     "kind": "event",
-    "notes": "料金:おひとり様600円 身長110cm以上の方に限る",
-    "weekday": "土",
-    "confidence": 0.95,
-    "evidence": "日程:8月7日(金)・8日(土)"
+    "notes": "予約不要、定員なし、参加無料 ※雨天中止",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "8月14日(金)・23日(日) 18時00分~20時00分"
    }
   ]
  },
- "7f1635f54c940e4f6ff23107a88afccb6bc851abee5ec7cc44ab501bfc7e79b7": {
+ "134314711b3dc64dee6c64ec0a553a1278c043aeab95b173bfa617814e98ee2e": {
+  "events": [
+   {
+    "date": "2026-02-14",
+    "end_date": "",
+    "title": "葛西臨海公園 防災フェス&アウトドア ~もしもの時も、遊びの時も~",
+    "start_time": "10:00",
+    "end_time": "15:00",
+    "venue": "葛西臨海公園内 第3駐車場",
+    "address": "東京都江戸川区",
+    "kind": "event",
+    "notes": "参加無料(一部コンテンツは抽選制、先着申込制) ※荒天の場合は中止",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "日時:2026年2月14日(土)10:00~15:00"
+   }
+  ]
+ },
+ "b8e236f64d1bcc21c6a05d5542f3147d80cf74ec4c7ecd0a160b5479cc62c8ef": {
+  "events": []
+ },
+ "a91e5259f03b4d615d2802cbcf91fbcd8dda2187cde402f10a4edcbda04c1197": {
+  "events": [
+   {
+    "date": "2026-12-06",
+    "end_date": "",
+    "title": "第12回新川みどりとごちそう市&ミニミニ動物園",
+    "start_time": "10:00",
+    "end_time": "15:00",
+    "venue": "新川さくら館",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "雨天実施(和船のみ荒天中止)、ミニミニ動物園は予約不要・無料",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "日時:2026年12月6(日)10:00~15:00"
+   }
+  ]
+ },
+ "4df85557f2699908f247adff2e4380db6f78fcdef5e23517d3dba91b4ffbe796": {
+  "events": [
+   {
+    "date": "2026-11-14",
+    "end_date": "",
+    "title": "葛西署 かさいやさしいまちづくりふぇすた",
+    "start_time": "10:00",
+    "end_time": "15:00",
+    "venue": "アリオ葛西店ウエストコート",
+    "address": "東京都江戸川区東葛西9丁目3番3号",
+    "kind": "event",
+    "notes": "事前申し込み不要。ステージ発表、パトカー展示、キャラクターふれあいなど。",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "令和8年11月14日(土曜) 午前10時00分から午後3時00分までの間"
+   }
+  ]
+ },
+ "dabadaafaf2ab285f5135dd3135062c666ef2cd3e497a646ebfdfb6f5ba7241d": {
   "events": [
    {
     "date": "2026-11-07",
@@ -4465,14 +4157,186 @@
     "venue": "江戸川河川敷(二輪車訓練場)",
     "address": "東京都江戸川区東小岩3番24",
     "kind": "event",
-    "notes": "電話予約制、定員30名、参加費無料（保険料200円必要）",
+    "notes": "定員30名 電話予約制 参加費無料(保険料200円)",
     "weekday": "土",
-    "confidence": 0.9,
+    "confidence": 1.0,
     "evidence": "令和8年11月7日(土曜)"
    }
   ]
  },
- "9e0157e5b130f5ef960d840e48ff37da38e9b62f6209d6e8213aae0768e3ea52": {
+ "519b5fe3a0e3a4bb83b5e630542b5494e145c2a11d2016117a5091dded107710": {
+  "events": [
+   {
+    "date": "2026-12-04",
+    "end_date": "",
+    "title": "eyelet（eyelet / FIXED / SESTEAR）",
+    "start_time": "20:30",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:¥1500 (+1Drink order)",
+    "weekday": "金",
+    "confidence": 1.0,
+    "evidence": "2026年12月04日(金)\neyelet"
+   },
+   {
+    "date": "2026-12-05",
+    "end_date": "",
+    "title": "133-individuals（133-individuals / ue 魚田二月 O’tiempoman iraniran SCGT）",
+    "start_time": "18:00",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:2500yen (+1Drink order)",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "2026年12月05日(土)\n133-individuals"
+   },
+   {
+    "date": "2026-12-10",
+    "end_date": "",
+    "title": "BAR LOUNGE（BAR / 居酒屋 営業）",
+    "start_time": "18:00",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:charge free (要Drink order)",
+    "weekday": "木",
+    "confidence": 1.0,
+    "evidence": "2026年12月10日(木)\nBAR LOUNGE"
+   },
+   {
+    "date": "2026-12-11",
+    "end_date": "",
+    "title": "POP DEM DOORS（J.COLUMBUS x BLAH-MUZIK / Kiu / UMBRO / MTBOOK / SKI7 / IC5L4VE / bl00dR4y / KN）",
+    "start_time": "",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:¥1500 (+1Drink order)",
+    "weekday": "金",
+    "confidence": 1.0,
+    "evidence": "2026年12月11日(金)\nPOP DEM DOORS"
+   },
+   {
+    "date": "2026-12-12",
+    "end_date": "",
+    "title": "The Battle of Armageddon vol.9（ZONE(静岡) / SAIGAN TERROR / FEROCIOUS X / SECOND TO NONE）",
+    "start_time": "18:30",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:3000yen (+1Drink order)",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "2026年12月12日(土)\nThe Battle of Armageddon vol.9"
+   },
+   {
+    "date": "2026-12-13",
+    "end_date": "",
+    "title": "BUSHBASH ZINE MEETING #2",
+    "start_time": "",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "(+1Drink order)",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "2026年12月13日(日)\nBUSHBASH ZINE MEETING #2"
+   },
+   {
+    "date": "2026-12-17",
+    "end_date": "",
+    "title": "KOIWA EXTREME（ABC BUTCHER / &more）",
+    "start_time": "",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "(+1Drink order)",
+    "weekday": "木",
+    "confidence": 1.0,
+    "evidence": "2026年12月17日(木)\nKOIWA EXTREME"
+   },
+   {
+    "date": "2026-12-19",
+    "end_date": "",
+    "title": "EXPLOSION GUT presents（tba）",
+    "start_time": "",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:tba (+1Drink order)",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "2026年12月19日(土)\nEXPLOSION GUT presents"
+   },
+   {
+    "date": "2026-12-20",
+    "end_date": "",
+    "title": "BUSHBASH KARAOKE BASH（tba）",
+    "start_time": "",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:¥1000 (+1Drink order)",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "2026年12月20日(日)\nBUSHBASH KARAOKE BASH"
+   },
+   {
+    "date": "2026-12-26",
+    "end_date": "",
+    "title": "DJ HOLIDAY presents（tba）",
+    "start_time": "",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:tba (+1Drink order)",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "2026年12月26日(土)\nDJ HOLIDAY presents"
+   },
+   {
+    "date": "2026-12-27",
+    "end_date": "",
+    "title": "LFQ”大東の塔” release party（tba）",
+    "start_time": "",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:tba (+1Drink order)",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "2026年12月27日(日)\nLFQ”大東の塔” release party"
+   },
+   {
+    "date": "2026-12-29",
+    "end_date": "",
+    "title": "DISTRO DAY year end special 2026（tba）",
+    "start_time": "",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:tba (+1Drink order)",
+    "weekday": "火",
+    "confidence": 1.0,
+    "evidence": "2026年12月29日(火)\nDISTRO DAY year end special 2026"
+   }
+  ]
+ },
+ "d047d28ac4c178a2f75971b4e02496615c7f23590b8202dbd0e94934e6dfa580": {
   "events": [
    {
     "date": "2026-04-11",
@@ -4546,22 +4410,116 @@
    }
   ]
  },
- "8f7952a723e45e5dafc444bd9f32d525ca3921c528ce0acc3109136c869f2088": {
+ "08dc009829f5719f0d9626f195080f11a3e9a06842be571e08e024b2c82f4d5e": {
   "events": [
    {
-    "date": "2026-12-06",
+    "date": "2026-04-11",
     "end_date": "",
-    "title": "KOITTOクリエイターズマーケット2026冬",
-    "start_time": "",
+    "title": "東京23FC vs東邦チタニウム（関東サッカーリーグ1部）",
+    "start_time": "13:00",
     "end_time": "",
-    "venue": "KOITTO TERRACE",
-    "address": "東京都江戸川区",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
     "kind": "event",
-    "notes": "雨天決行",
+    "notes": "有料試合",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "4月11日(土) 13:00KO vs東邦チタニウム"
+   },
+   {
+    "date": "2026-05-16",
+    "end_date": "",
+    "title": "東京23FC vs東京ユナイテッドFC（関東サッカーリーグ1部）",
+    "start_time": "13:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "5月16日(土) 13:00KO vs東京ユナイテッドFC"
+   },
+   {
+    "date": "2026-07-26",
+    "end_date": "",
+    "title": "東京23FC vsSHIBUYA CITY FC（関東サッカーリーグ1部）",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
     "weekday": "日",
-    "confidence": 0.9,
-    "evidence": "12月6日(日)KOITTOクリエイターズマーケット2026冬"
+    "confidence": 1.0,
+    "evidence": "7月26日(日) 17:00KOvsSHIBUYA CITY FC"
+   },
+   {
+    "date": "2026-08-22",
+    "end_date": "",
+    "title": "東京23FC vsエリース豊島FC（関東サッカーリーグ1部）",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "8月22日(土) 17:00KO vsエリース豊島FC"
+   },
+   {
+    "date": "2026-09-05",
+    "end_date": "",
+    "title": "東京23FC vs流通経済大学ドラゴンズ龍ヶ崎（関東サッカーリーグ1部）",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "9月5日(土) 17:00KO vs流通経済大学ドラゴンズ龍ヶ崎"
+   },
+   {
+    "date": "2026-09-13",
+    "end_date": "",
+    "title": "東京23FC vs南葛SC（関東サッカーリーグ1部）",
+    "start_time": "17:30",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "9月13日(日) 17:30KO vs南葛SC"
    }
   ]
+ },
+ "680cd5d129b1f46d0afb85caf95405286ae2d1b5070883ddccf35bc97624d759": {
+  "events": [
+   {
+    "title": "綾瀬車両基地 5000系見学会",
+    "date": "2027-02-13",
+    "end_date": "",
+    "time": "",
+    "weekday": "",
+    "venue": "地下鉄博物館",
+    "address": "東京都江戸川区東葛西六丁目3番1号東京メトロ東西線葛西駅高架下",
+    "target": "",
+    "cost": "",
+    "capacity": "",
+    "how_to_apply": "",
+    "deadline": "",
+    "kind": "event",
+    "confidence": 1.0,
+    "evidence": "2027/2/13 イベント綾瀬車両基地 5000系見学会"
+   }
+  ]
+ },
+ "52bee6d9bbe8b4b7bd13ea335f56bf83ca878860f96eef6d29bbf32da96513fa": {
+  "events": []
  }
 }
