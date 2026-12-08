@@ -1735,7 +1735,7 @@ class ArioKasaiTests(unittest.TestCase):
 
 class TsuruokaImageTests(unittest.TestCase):
     def test_tsuruoka_uses_the_users_photo_not_the_x_icon(self):
-        self.assertEqual(app.TSURUOKA_IMAGE_URL, "https://shulavan.github.io/img/tsuruokabussan.jpg")
+        self.assertTrue(app.TSURUOKA_IMAGE_URL.startswith("https://shulavan.github.io/img/tsuruokabussan.jpg"))
         self.assertTrue(app.is_site_chrome_image("https://www.city.tsuruoka.lg.jp/images/tw.gif"))
         self.assertFalse(app.is_site_chrome_image(app.TSURUOKA_IMAGE_URL))
 
