@@ -2,7 +2,7 @@
   "app_version": "3.2.39",
   "mode": "live",
   "coverage_complete": false,
-  "generated_at": "2026-12-08T10:21:48.726108+09:00",
+  "generated_at": "2026-12-08T16:04:11.463059+09:00",
   "timezone": "Asia/Tokyo",
   "months_requested": 12,
   "scope": "江戸川区内の開催場所を確認できたイベントのみ",
@@ -770,7 +770,7 @@
           "site_label": "江戸川区公式",
           "type": 1,
           "http_status": 200,
-          "bytes": 53821,
+          "bytes": 54349,
           "error": null
         },
         {
@@ -780,7 +780,7 @@
           "site_label": "江戸川区公式",
           "type": 2,
           "http_status": 200,
-          "bytes": 76953,
+          "bytes": 76835,
           "error": null
         },
         {
@@ -1424,9 +1424,9 @@
           "error": null
         }
       ],
-      "candidate_urls": 186,
-      "detail_success": 185,
-      "accepted": 262,
+      "candidate_urls": 187,
+      "detail_success": 186,
+      "accepted": 265,
       "rejected": {
         "location_unverified": 19,
         "outside_address": 1,
@@ -1438,7 +1438,7 @@
       "calendar_months_requested": 12,
       "day_detail_pages_requested": 125,
       "day_detail_pages_success": 125,
-      "day_detail_event_links": 899,
+      "day_detail_event_links": 902,
       "day_detail_page_failures": 0,
       "day_detail_coverage_ratio": 1.0,
       "site_coverage": {
@@ -1459,7 +1459,7 @@
         }
       },
       "detail_failed": 1,
-      "previous_accepted": 265,
+      "previous_accepted": 262,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
@@ -1857,9 +1857,9 @@
       "truncated_candidates": 0,
       "rejected_samples": {
         "no_event_date": [
-          "アスレチックミーティング陸上指導教室のお知らせ",
           "駐車場工事のおしらせ",
-          "1月からの教室のお知らせ(ママとベビーの体操教室・親子体操教室)"
+          "edogawa長距離トライアル",
+          "【江戸川区】当面取り組むスポーツ施設整備事業"
         ],
         "date_without_year": [
           "スピアーズえどりくフィールド",
@@ -1998,7 +1998,7 @@
         }
       ],
       "api_ok": false,
-      "previous_accepted": 0,
+      "previous_accepted": 3,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
@@ -2039,7 +2039,7 @@
           "第68回しのプラ亭落語会"
         ]
       },
-      "previous_accepted": 0,
+      "previous_accepted": 24,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
@@ -2071,7 +2071,7 @@
           "圓藏亭昔語り"
         ]
       },
-      "previous_accepted": 0,
+      "previous_accepted": 28,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
@@ -2108,7 +2108,7 @@
           "健康enjoyフラダンス教室"
         ]
       },
-      "previous_accepted": 0,
+      "previous_accepted": 13,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
@@ -2648,7 +2648,7 @@
       "name": "新川さくら館",
       "url": "https://sakurakan-edogawa.jp/topics/",
       "http_status": 200,
-      "bytes": 19270,
+      "bytes": 19169,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
@@ -2693,8 +2693,8 @@
       "rejected_samples": {
         "date_without_year": [
           "休館日",
-          "「新川百鬼夜行」開催報告",
-          "(終了)第12回新川みどりとごちそう市&ミニミニ動物園"
+          "年末年始休館のお知らせ",
+          "「新川百鬼夜行」開催報告"
         ]
       },
       "previous_accepted": 0,
@@ -2714,7 +2714,7 @@
       "name": "江戸川まいぷれ",
       "url": "https://edogawa.mypl.net/event/",
       "http_status": 200,
-      "bytes": 66282,
+      "bytes": 66288,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
@@ -3092,7 +3092,7 @@
           "1学年遠足"
         ]
       },
-      "previous_accepted": 0,
+      "previous_accepted": 1,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
@@ -3419,19 +3419,19 @@
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "tier": "free_only",
-      "accepted": 88,
+      "accepted": 85,
       "rejected": {
-        "past_event": 208,
+        "past_event": 196,
         "weekday_mismatch": 1,
-        "date_too_far": 10,
+        "date_too_far": 9,
         "multi_venue_rejected": 1,
         "evidence_not_in_text": 1,
         "location_unverified:location_unverified": 1,
         "geocode_failed_or_out_of_bounds": 1,
         "duplicate": 1
       },
-      "calls": 13,
-      "cache_hits": 59,
+      "calls": 10,
+      "cache_hits": 62,
       "skipped_budget": 0,
       "documents": [
         {
@@ -3632,14 +3632,12 @@
       "pages": [
         {
           "source": "江戸川陸上競技場",
-          "title": "スピアーズえどりくフィールド",
-          "url": "https://www.edogawa-3field.jp/athletics/",
+          "title": "利用案内",
+          "url": "https://www.edogawa-3field.jp/athletics/guidance/",
           "accepted": 0,
-          "rejected": {
-            "past_event": 12
-          },
+          "rejected": {},
           "cache": "hit",
-          "extracted": 12
+          "extracted": 0
         },
         {
           "source": "江戸川陸上競技場",
@@ -3652,12 +3650,14 @@
         },
         {
           "source": "江戸川陸上競技場",
-          "title": "利用案内",
-          "url": "https://www.edogawa-3field.jp/athletics/guidance/",
+          "title": "スピアーズえどりくフィールド",
+          "url": "https://www.edogawa-3field.jp/athletics/",
           "accepted": 0,
-          "rejected": {},
+          "rejected": {
+            "past_event": 12
+          },
           "cache": "hit",
-          "extracted": 0
+          "extracted": 12
         },
         {
           "source": "江戸川陸上競技場",
@@ -4087,6 +4087,15 @@
         },
         {
           "source": "新川さくら館",
+          "title": "年末年始休館のお知らせ",
+          "url": "https://www.sakurakan-edogawa.jp/topics/detail/id=282",
+          "accepted": 0,
+          "rejected": {},
+          "cache": "miss",
+          "extracted": 0
+        },
+        {
+          "source": "新川さくら館",
           "title": "「新川百鬼夜行」開催報告",
           "url": "https://www.sakurakan-edogawa.jp/topics/detail/id=285",
           "accepted": 0,
@@ -4099,65 +4108,42 @@
           "title": "(終了)第12回新川みどりとごちそう市&ミニミニ動物園",
           "url": "https://www.sakurakan-edogawa.jp/topics/detail/id=280",
           "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "miss",
-          "extracted": 1
+          "rejected": {},
+          "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
         },
         {
           "source": "新川さくら館",
           "title": "新川百鬼夜行",
           "url": "https://www.sakurakan-edogawa.jp/topics/detail/id=278",
           "accepted": 0,
-          "rejected": {
-            "past_event": 6
-          },
+          "rejected": {},
           "cache": "miss",
-          "extracted": 6
+          "extracted": 0
         },
         {
           "source": "新川さくら館",
           "title": "冬ざくらイルミネーション実施のお知らせ",
           "url": "https://www.sakurakan-edogawa.jp/topics/detail/id=279",
-          "accepted": 1,
+          "accepted": 0,
           "rejected": {},
-          "cache": "miss",
-          "extracted": 1
+          "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
         },
         {
           "source": "新川さくら館",
           "title": "(終了)「新川百鬼夜行」限定メニュー販売中",
           "url": "https://www.sakurakan-edogawa.jp/topics/detail/id=281",
           "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
+          "rejected": {},
           "cache": "miss",
-          "extracted": 1
+          "extracted": 0
         },
         {
           "source": "新川さくら館",
           "title": "「新川百鬼夜行」開催のお知らせ!!",
           "url": "https://www.sakurakan-edogawa.jp/topics/detail/id=277",
           "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "miss",
-          "extracted": 1
-        },
-        {
-          "source": "新川さくら館",
-          "title": "100歳になってもしっかり歩く「いきいきひろば健康講座」開催のお知らせ",
-          "url": "https://www.sakurakan-edogawa.jp/topics/detail/id=274",
-          "accepted": 2,
-          "rejected": {
-            "past_event": 3,
-            "date_too_far": 1
-          },
-          "cache": "miss",
-          "extracted": 6
+          "rejected": {},
+          "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
         },
         {
           "source": "江戸川まいぷれ",
@@ -4187,7 +4173,7 @@
           "rejected": {
             "past_event": 1
           },
-          "cache": "miss",
+          "cache": "hit",
           "extracted": 1
         },
         {
@@ -4218,7 +4204,7 @@
           "url": "https://www.tfd.metro.tokyo.lg.jp/fs/kasai/index.html",
           "accepted": 0,
           "rejected": {},
-          "cache": "miss",
+          "cache": "hit",
           "extracted": 0
         },
         {
@@ -4227,7 +4213,7 @@
           "url": "https://www.tfd.metro.tokyo.lg.jp/fs/koiwa/index.html",
           "accepted": 0,
           "rejected": {},
-          "cache": "miss",
+          "cache": "hit",
           "extracted": 0
         },
         {
@@ -4386,9 +4372,9 @@
           "pages": 0,
           "candidates": 0,
           "page_errors": [
-            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x76e79b17c620>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
-            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2026/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x76e79b17cbc0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
-            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x76e79b17c7d0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))"
+            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7cbca3173560>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
+            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2026/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7cbca3171070>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
+            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7cbca3171c40>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))"
           ],
           "url_context": 1
         },
@@ -4412,18 +4398,18 @@
       "unresolved_venues": [
         "葛西小学校・小岩小学校ほか"
       ],
-      "previous_accepted": 89,
+      "previous_accepted": 88,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
         "top_rejections": [
           [
             "past_event",
-            208
+            196
           ],
           [
             "date_too_far",
-            10
+            9
           ],
           [
             "weekday_mismatch",
@@ -4464,7 +4450,7 @@
     "samples": []
   },
   "place_links": {
-    "linked": 344,
+    "linked": 347,
     "not_linked": 2,
     "moved_to_master_coordinates": 16,
     "multi_venue_skipped": 2
@@ -4477,7 +4463,7 @@
     "policy": "開始日が生成日+60日を超えるイベントを除外。期間イベントの終了日は変更しない。"
   },
   "coordinate_validation": {
-    "events_checked": 305,
+    "events_checked": 308,
     "addresses_queried": 62,
     "unverifiable_addresses": 1,
     "corrected": 4,
@@ -4537,30 +4523,30 @@
     ]
   },
   "geocoding": {
-    "cache_hits": 91,
-    "gsi_queries": 3,
+    "cache_hits": 92,
+    "gsi_queries": 2,
     "nominatim_queries": 1,
-    "success": 1,
+    "success": 0,
     "failed": 2,
     "outside": 0
   },
   "totals": {
     "raw_records": 518,
-    "unique_events_before_date_window": 477,
+    "unique_events_before_date_window": 480,
     "image_backfill": {
       "attempted": 15,
       "pages_with_image": 12,
       "events_filled": 13
     },
     "removed_beyond_60_days": 129,
-    "unique_events": 348,
-    "deduplicated_records": 170,
-    "with_coordinates": 346,
+    "unique_events": 351,
+    "deduplicated_records": 167,
+    "with_coordinates": 349,
     "without_coordinates": 2,
     "strict_edogawa_only": true
   },
   "quality_audit": {
-    "unique_uid_count": 348,
+    "unique_uid_count": 351,
     "duplicate_uid_count": 0,
     "uid_collisions_resolved": 21,
     "uid_collision_details": [
@@ -4803,7 +4789,7 @@
     "multi_venue_without_single_point": 2,
     "invalid_date_ranges": 0,
     "outside_or_unverified_locations": 0,
-    "events_checked": 348
+    "events_checked": 351
   },
   "primary_source_health": {
     "event_csv_schema_recognized": true,
@@ -4855,5 +4841,5 @@
       }
     }
   },
-  "execution_id": "ec064bd17e4bb1ac"
+  "execution_id": "2177687712c423af"
 }
