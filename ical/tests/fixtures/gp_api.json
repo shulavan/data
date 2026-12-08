@@ -1,1 +1,6 @@
-
+{"events":[
+{"title":"はじめてのヨガ","start_date":"2026-12-15 09:30:00","end_date":"2026-12-15 12:30:00","all_day":false,"url":"https://www.green-palace.jp/event/tribe_events-3217/","description":"","image":false,"categories":[{"name":"教室"}]},
+{"title":"第46回グリーンパレス物産市","start_date":"2026-12-15 10:00:00","end_date":"2026-12-17 15:00:00","all_day":false,"url":"https://www.green-palace.jp/event/tribe_events-2933/","description":"<p>グリーンパレス本館１階ロビーにて、産直物産品販売会を開催いたします。</p>","image":false,"categories":[{"name":"催事"}]},
+{"title":"開館17:00まで","start_date":"2026-12-28 09:00:00","end_date":"2026-12-29 08:59:59","all_day":true,"url":"https://www.green-palace.jp/event/x/","description":"","image":false,"categories":[{"name":"休館"}]},
+{"title":"休館日(年末年始)","start_date":"2026-12-29 09:00:00","end_date":"2027-01-04 08:59:59","all_day":true,"url":"https://www.green-palace.jp/event/y/","description":"","image":false,"categories":[{"name":"休館"}]}
+],"total":4,"total_pages":1}
