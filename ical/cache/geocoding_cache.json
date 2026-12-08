@@ -670,5 +670,11 @@
     "lon": 139.881882,
     "municipality": "江戸川区",
     "provider": "GSI"
+  },
+  "東京都江戸川区南葛西1-11-1": {
+    "lat": 35.653336,
+    "lon": 139.87059,
+    "municipality": "江戸川区",
+    "provider": "GSI"
   }
 }
