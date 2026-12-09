@@ -3643,178 +3643,6 @@
  "deef200d119bd3b9c3c3b1ed2f6426645ab891e285a7c32e1b2b6ce56bbfe5fa": {
   "events": []
  },
- "e07413cb16fe20c50f909d2452773090dd85d35c9007425eca9bf6818454df75": {
-  "events": [
-   {
-    "date": "2026-01-23",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:1月23日・30日 ... (全6回 土曜日開催)"
-   },
-   {
-    "date": "2026-01-30",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:1月23日・30日 ... (全6回 土曜日開催)"
-   },
-   {
-    "date": "2026-02-13",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "2月13日・27日"
-   },
-   {
-    "date": "2026-02-27",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "2月13日・27日"
-   },
-   {
-    "date": "2026-03-06",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "3月6日・20日 (全6回 土曜日開催)"
-   },
-   {
-    "date": "2026-03-20",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人(申込順) 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "3月6日・20日 (全6回 土曜日開催)"
-   },
-   {
-    "date": "2026-01-13",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わたころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 1月13日・27日"
-   },
-   {
-    "date": "2026-01-27",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わたころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 1月13日・27日"
-   },
-   {
-    "date": "2026-02-17",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わたころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "2月17日・24日"
-   },
-   {
-    "date": "2026-02-24",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わたころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "2月17日・24日"
-   },
-   {
-    "date": "2026-03-17",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わたころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "3月17日・24日 (全6回 水曜日開催)"
-   },
-   {
-    "date": "2026-03-24",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わたころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "3月17日・24日 (全6回 水曜日開催)"
-   }
-  ]
- },
  "34623e31c5809f79c7297ca641b152afd34a84a3d4ec7be9f60b50c0ce15e0a9": {
   "events": []
  },
@@ -4082,24 +3910,6 @@
  "52bee6d9bbe8b4b7bd13ea335f56bf83ca878860f96eef6d29bbf32da96513fa": {
   "events": []
  },
- "15462f32e4df907642848ecfb19a8a9d84994bf25596f3958c43900bf7d71eaf": {
-  "events": [
-   {
-    "date": "2026-11-14",
-    "end_date": "",
-    "title": "葛西署 かさいやさしいまちづくりふぇすた",
-    "start_time": "10:00",
-    "end_time": "15:00",
-    "venue": "アリオ葛西店ウエストコート",
-    "address": "東京都江戸川区東葛西9丁目3番3号",
-    "kind": "event",
-    "notes": "事前申し込みは不要です。直接会場へお越しください。",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "令和8年11月14日(土曜)"
-   }
-  ]
- },
  "5b6d0694532a468b1443ecf53bbb70e824f36e96aa22088d43ea737549c2d457": {
   "events": []
  },
@@ -4195,7 +4005,107 @@
    }
   ]
  },
- "08dc009829f5719f0d9626f195080f11a3e9a06842be571e08e024b2c82f4d5e": {
+ "9333ab9c05a69e1b2765f2bbf3c248671690854d64b83ddae9e9a4c0077f8dbe": {
+  "events": [
+   {
+    "date": "2026-12-06",
+    "end_date": "",
+    "title": "第12回新川みどりとごちそう市&ミニミニ動物園",
+    "start_time": "10:00",
+    "end_time": "15:00",
+    "venue": "新川さくら館",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "雨天実施(和船のみ荒天中止)",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "日時:2026年12月6日(日)10:00~15:00"
+   },
+   {
+    "date": "2026-12-06",
+    "end_date": "",
+    "title": "新川名物「和船」の運航",
+    "start_time": "11:00",
+    "end_time": "",
+    "venue": "新川さくら館",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "乗船料:600円 乗船条件:身長110cm以上",
+    "weekday": "日",
+    "confidence": 0.9,
+    "evidence": "運航時間:11:00~/12:00~"
+   },
+   {
+    "date": "2026-12-06",
+    "end_date": "",
+    "title": "新川名物「和船」の運航",
+    "start_time": "12:00",
+    "end_time": "",
+    "venue": "新川さくら館",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "乗船料:600円 乗船条件:身長110cm以上",
+    "weekday": "日",
+    "confidence": 0.9,
+    "evidence": "運航時間:11:00~/12:00~"
+   }
+  ]
+ },
+ "0c52de2de4aa26b02701040aa61aabb82b2b379b1a5f6912697e97b9a5f2d910": {
+  "events": [
+   {
+    "date": "2026-11-21",
+    "end_date": "2026-12-25",
+    "title": "冬ざくらイルミネーション",
+    "start_time": "16:30",
+    "end_time": "21:30",
+    "venue": "新川さくら館 広場",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "[開催期間]11月21(土)~12月25日(金)"
+   }
+  ]
+ },
+ "d2dbe483dbbf5983a2d9c40de5c4ca3adbe1916523497227c10ec1452eb8b8d3": {
+  "events": [
+   {
+    "date": "2026-11-22",
+    "end_date": "",
+    "title": "新川百鬼夜行",
+    "start_time": "10:00",
+    "end_time": "16:30",
+    "venue": "新川さくら館および新川周辺",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "妖怪和船や怪談、百鬼夜行行列を予定",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "2026年11月22日(日)"
+   }
+  ]
+ },
+ "0a709956c6cc03fe35701f9d532c71f4af46068f8ba4d856de83890e6c43c8b1": {
+  "events": [
+   {
+    "date": "2026-11-14",
+    "end_date": "",
+    "title": "葛西署 かさいやさしいまちづくりふぇすた",
+    "start_time": "10:00",
+    "end_time": "15:00",
+    "venue": "アリオ葛西店ウエストコート",
+    "address": "東京都江戸川区東葛西9丁目3番3号",
+    "kind": "event",
+    "notes": "事前の申し込みは不要です。直接会場へお越しください。",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "令和8年11月14日(土曜)"
+   }
+  ]
+ },
+ "739adc05730017ebd853f5d0826c32dec2f66fc496340073a6249a60da22dfe2": {
   "events": [
    {
     "date": "2026-04-11",
@@ -4209,7 +4119,7 @@
     "notes": "有料試合",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "4月11日(土) 13:00KO vs東邦チタニウム"
+    "evidence": "4月11日(土) 13:00KO vs東邦チタニウム ★"
    },
    {
     "date": "2026-05-16",
@@ -4223,7 +4133,7 @@
     "notes": "有料試合",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "5月16日(土) 13:00KO vs東京ユナイテッドFC"
+    "evidence": "5月16日(土) 13:00KO vs東京ユナイテッドFC ★"
    },
    {
     "date": "2026-07-26",
@@ -4237,7 +4147,7 @@
     "notes": "有料試合",
     "weekday": "日",
     "confidence": 1.0,
-    "evidence": "7月26日(日) 17:00KOvsSHIBUYA CITY FC"
+    "evidence": "7月26日(日) 17:00KOvsSHIBUYA CITY FC ★"
    },
    {
     "date": "2026-08-22",
@@ -4251,7 +4161,7 @@
     "notes": "有料試合",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "8月22日(土) 17:00KO vsエリース豊島FC"
+    "evidence": "8月22日(土) 17:00KO vsエリース豊島FC ★"
    },
    {
     "date": "2026-09-05",
@@ -4265,7 +4175,7 @@
     "notes": "有料試合",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "9月5日(土) 17:00KO vs流通経済大学ドラゴンズ龍ヶ崎"
+    "evidence": "9月5日(土) 17:00KO vs流通経済大学ドラゴンズ龍ヶ崎 ★"
    },
    {
     "date": "2026-09-13",
@@ -4279,7 +4189,7 @@
     "notes": "有料試合",
     "weekday": "日",
     "confidence": 1.0,
-    "evidence": "9月13日(日) 17:30KO vs南葛SC"
+    "evidence": "9月13日(日) 17:30KO vs南葛SC ★"
    }
   ]
  }
