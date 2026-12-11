@@ -3696,178 +3696,6 @@
    }
   ]
  },
- "519b5fe3a0e3a4bb83b5e630542b5494e145c2a11d2016117a5091dded107710": {
-  "events": [
-   {
-    "date": "2026-12-04",
-    "end_date": "",
-    "title": "eyelet（eyelet / FIXED / SESTEAR）",
-    "start_time": "20:30",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:¥1500 (+1Drink order)",
-    "weekday": "金",
-    "confidence": 1.0,
-    "evidence": "2026年12月04日(金)\neyelet"
-   },
-   {
-    "date": "2026-12-05",
-    "end_date": "",
-    "title": "133-individuals（133-individuals / ue 魚田二月 O’tiempoman iraniran SCGT）",
-    "start_time": "18:00",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:2500yen (+1Drink order)",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "2026年12月05日(土)\n133-individuals"
-   },
-   {
-    "date": "2026-12-10",
-    "end_date": "",
-    "title": "BAR LOUNGE（BAR / 居酒屋 営業）",
-    "start_time": "18:00",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:charge free (要Drink order)",
-    "weekday": "木",
-    "confidence": 1.0,
-    "evidence": "2026年12月10日(木)\nBAR LOUNGE"
-   },
-   {
-    "date": "2026-12-11",
-    "end_date": "",
-    "title": "POP DEM DOORS（J.COLUMBUS x BLAH-MUZIK / Kiu / UMBRO / MTBOOK / SKI7 / IC5L4VE / bl00dR4y / KN）",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:¥1500 (+1Drink order)",
-    "weekday": "金",
-    "confidence": 1.0,
-    "evidence": "2026年12月11日(金)\nPOP DEM DOORS"
-   },
-   {
-    "date": "2026-12-12",
-    "end_date": "",
-    "title": "The Battle of Armageddon vol.9（ZONE(静岡) / SAIGAN TERROR / FEROCIOUS X / SECOND TO NONE）",
-    "start_time": "18:30",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:3000yen (+1Drink order)",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "2026年12月12日(土)\nThe Battle of Armageddon vol.9"
-   },
-   {
-    "date": "2026-12-13",
-    "end_date": "",
-    "title": "BUSHBASH ZINE MEETING #2",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "(+1Drink order)",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "2026年12月13日(日)\nBUSHBASH ZINE MEETING #2"
-   },
-   {
-    "date": "2026-12-17",
-    "end_date": "",
-    "title": "KOIWA EXTREME（ABC BUTCHER / &more）",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "(+1Drink order)",
-    "weekday": "木",
-    "confidence": 1.0,
-    "evidence": "2026年12月17日(木)\nKOIWA EXTREME"
-   },
-   {
-    "date": "2026-12-19",
-    "end_date": "",
-    "title": "EXPLOSION GUT presents（tba）",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:tba (+1Drink order)",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "2026年12月19日(土)\nEXPLOSION GUT presents"
-   },
-   {
-    "date": "2026-12-20",
-    "end_date": "",
-    "title": "BUSHBASH KARAOKE BASH（tba）",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:¥1000 (+1Drink order)",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "2026年12月20日(日)\nBUSHBASH KARAOKE BASH"
-   },
-   {
-    "date": "2026-12-26",
-    "end_date": "",
-    "title": "DJ HOLIDAY presents（tba）",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:tba (+1Drink order)",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "2026年12月26日(土)\nDJ HOLIDAY presents"
-   },
-   {
-    "date": "2026-12-27",
-    "end_date": "",
-    "title": "LFQ”大東の塔” release party（tba）",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:tba (+1Drink order)",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "2026年12月27日(日)\nLFQ”大東の塔” release party"
-   },
-   {
-    "date": "2026-12-29",
-    "end_date": "",
-    "title": "DISTRO DAY year end special 2026（tba）",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:tba (+1Drink order)",
-    "weekday": "火",
-    "confidence": 1.0,
-    "evidence": "2026年12月29日(火)\nDISTRO DAY year end special 2026"
-   }
-  ]
- },
  "680cd5d129b1f46d0afb85caf95405286ae2d1b5070883ddccf35bc97624d759": {
   "events": [
    {
@@ -3890,12 +3718,6 @@
   ]
  },
  "52bee6d9bbe8b4b7bd13ea335f56bf83ca878860f96eef6d29bbf32da96513fa": {
-  "events": []
- },
- "5b6d0694532a468b1443ecf53bbb70e824f36e96aa22088d43ea737549c2d457": {
-  "events": []
- },
- "426ab5cedb57f5fac2f42f4baf97ce617a58d7bde0869caeb82367411bb9ea8f": {
   "events": []
  },
  "0957f3be23c039e590e58b9ef9b5d14912f3d2d9339340cb711e591971e5828a": {
@@ -3995,7 +3817,207 @@
    }
   ]
  },
- "0a709956c6cc03fe35701f9d532c71f4af46068f8ba4d856de83890e6c43c8b1": {
+ "9830f262705d5fd14f42f1d516b0fab9d97f0f1ce0c9b6c9a1046182fb40597f": {
+  "events": [
+   {
+    "date": "2026-12-11",
+    "end_date": "",
+    "title": "駐車場工事",
+    "start_time": "",
+    "end_time": "",
+    "venue": "",
+    "address": "",
+    "kind": "event",
+    "notes": "正面玄関側のみ駐車可能",
+    "weekday": "金",
+    "confidence": 0.9,
+    "evidence": "11日(金):正面玄関側のみ駐車可能"
+   },
+   {
+    "date": "2026-12-18",
+    "end_date": "",
+    "title": "駐車場工事",
+    "start_time": "",
+    "end_time": "",
+    "venue": "",
+    "address": "",
+    "kind": "event",
+    "notes": "駐車場奥側のみ駐車可能",
+    "weekday": "金",
+    "confidence": 0.9,
+    "evidence": "18(金):駐車場奥側のみ駐車可能"
+   },
+   {
+    "date": "2027-01-23",
+    "end_date": "",
+    "title": "やさしいヨガ教室",
+    "start_time": "10:00",
+    "end_time": "",
+    "venue": "",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
+    "weekday": "土",
+    "confidence": 0.9,
+    "evidence": "日程:1月23日・30日"
+   },
+   {
+    "date": "2027-01-30",
+    "end_date": "",
+    "title": "やさしいヨガ教室",
+    "start_time": "10:00",
+    "end_time": "",
+    "venue": "",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
+    "weekday": "土",
+    "confidence": 0.9,
+    "evidence": "日程:1月23日・30日"
+   },
+   {
+    "date": "2027-02-13",
+    "end_date": "",
+    "title": "やさしいヨガ教室",
+    "start_time": "10:00",
+    "end_time": "",
+    "venue": "",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
+    "weekday": "土",
+    "confidence": 0.9,
+    "evidence": "日程:1月23日・30日 2月13日・27日"
+   },
+   {
+    "date": "2027-02-27",
+    "end_date": "",
+    "title": "やさしいヨガ教室",
+    "start_time": "10:00",
+    "end_time": "",
+    "venue": "",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
+    "weekday": "土",
+    "confidence": 0.9,
+    "evidence": "日程:1月23日・30日 2月13日・27日"
+   },
+   {
+    "date": "2027-03-06",
+    "end_date": "",
+    "title": "やさしいヨガ教室",
+    "start_time": "10:00",
+    "end_time": "",
+    "venue": "",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
+    "weekday": "土",
+    "confidence": 0.9,
+    "evidence": "日程:1月23日・30日 2月13日・27日 3月6日・20日"
+   },
+   {
+    "date": "2027-03-20",
+    "end_date": "",
+    "title": "やさしいヨガ教室",
+    "start_time": "10:00",
+    "end_time": "",
+    "venue": "",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
+    "weekday": "土",
+    "confidence": 0.9,
+    "evidence": "日程:1月23日・30日 2月13日・27日 3月6日・20日"
+   },
+   {
+    "date": "2027-01-13",
+    "end_date": "",
+    "title": "ママとベビーの体操教室",
+    "start_time": "",
+    "end_time": "",
+    "venue": "",
+    "address": "",
+    "kind": "event",
+    "notes": "対象: 首が据わたころ~1歳半(歩けない)お子さんとお母さん",
+    "weekday": "水",
+    "confidence": 0.9,
+    "evidence": "日程: 1月13日・27日"
+   },
+   {
+    "date": "2027-01-27",
+    "end_date": "",
+    "title": "ママとベビーの体操教室",
+    "start_time": "",
+    "end_time": "",
+    "venue": "",
+    "address": "",
+    "kind": "event",
+    "notes": "対象: 首が据わたころ~1歳半(歩けない)お子さんとお母さん",
+    "weekday": "水",
+    "confidence": 0.9,
+    "evidence": "日程: 1月13日・27日"
+   },
+   {
+    "date": "2027-02-17",
+    "end_date": "",
+    "title": "ママとベビーの体操教室",
+    "start_time": "",
+    "end_time": "",
+    "venue": "",
+    "address": "",
+    "kind": "event",
+    "notes": "対象: 首が据わたころ~1歳半(歩けない)お子さんとお母さん",
+    "weekday": "水",
+    "confidence": 0.9,
+    "evidence": "日程: 1月13日・27日 2月17日・24日"
+   },
+   {
+    "date": "2027-02-24",
+    "end_date": "",
+    "title": "ママとベビーの体操教室",
+    "start_time": "",
+    "end_time": "",
+    "venue": "",
+    "address": "",
+    "kind": "event",
+    "notes": "対象: 首が据わたころ~1歳半(歩けない)お子さんとお母さん",
+    "weekday": "水",
+    "confidence": 0.9,
+    "evidence": "日程: 1月13日・27日 2月17日・24日"
+   },
+   {
+    "date": "2027-03-17",
+    "end_date": "",
+    "title": "ママとベビーの体操教室",
+    "start_time": "",
+    "end_time": "",
+    "venue": "",
+    "address": "",
+    "kind": "event",
+    "notes": "対象: 首が据わたころ~1歳半(歩けない)お子さんとお母さん",
+    "weekday": "水",
+    "confidence": 0.9,
+    "evidence": "日程: 1月13日・27日 2月17日・24日 3月17日・24日"
+   },
+   {
+    "date": "2027-03-24",
+    "end_date": "",
+    "title": "ママとベビーの体操教室",
+    "start_time": "",
+    "end_time": "",
+    "venue": "",
+    "address": "",
+    "kind": "event",
+    "notes": "対象: 首が据わたころ~1歳半(歩けない)お子さんとお母さん",
+    "weekday": "水",
+    "confidence": 0.9,
+    "evidence": "日程: 1月13日・27日 2月17日・24日 3月17日・24日"
+   }
+  ]
+ },
+ "389f1829993fb4a48ae966a2718370cf1e715601016d21bf162ce41bbae454df": {
   "events": [
    {
     "date": "2026-11-14",
@@ -4006,186 +4028,224 @@
     "venue": "アリオ葛西店ウエストコート",
     "address": "東京都江戸川区東葛西9丁目3番3号",
     "kind": "event",
-    "notes": "事前の申し込みは不要です。直接会場へお越しください。",
+    "notes": "事前申し込みは不要です。直接会場へお越しください。",
     "weekday": "土",
     "confidence": 1.0,
     "evidence": "令和8年11月14日(土曜)"
    }
   ]
  },
- "005e3a06da92c0aa22606a93c5fe1612805ac38e3b3a01547baeca5218dd5de5": {
+ "dabadaafaf2ab285f5135dd3135062c666ef2cd3e497a646ebfdfb6f5ba7241d": {
   "events": [
    {
-    "date": "2027-01-23",
+    "date": "2026-11-07",
     "end_date": "",
-    "title": "やさしいヨガ教室",
+    "title": "小松川署 二輪車実技教室(サタデーバイクスクール)",
     "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
+    "end_time": "12:00",
+    "venue": "江戸川河川敷(二輪車訓練場)",
+    "address": "東京都江戸川区東小岩3番24",
     "kind": "event",
-    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
+    "notes": "電話予約制、参加費無料（傷害保険加入料200円必要）",
     "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:1月23日・30日 (全6回 土曜日開催) 開始時間:10時~"
-   },
-   {
-    "date": "2027-01-30",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:1月23日・30日 (全6回 土曜日開催) 開始時間:10時~"
-   },
-   {
-    "date": "2027-02-13",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:2月13日・27日 (全6回 土曜日開催) 開始時間:10時~"
-   },
-   {
-    "date": "2027-02-27",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:2月13日・27日 (全6回 土曜日開催) 開始時間:10時~"
-   },
-   {
-    "date": "2027-03-06",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:3月6日・20日 (全6回 土曜日開催) 開始時間:10時~"
-   },
-   {
-    "date": "2027-03-20",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:3月6日・20日 (全6回 土曜日開催) 開始時間:10時~"
-   },
-   {
-    "date": "2027-01-13",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 1月13日・27日 (全6回 水曜日開催)"
-   },
-   {
-    "date": "2027-01-27",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 1月13日・27日 (全6回 水曜日開催)"
-   },
-   {
-    "date": "2027-02-17",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 2月17日・24日 (全6回 水曜日開催)"
-   },
-   {
-    "date": "2027-02-24",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 2月17日・24日 (全6回 水曜日開催)"
-   },
-   {
-    "date": "2027-03-17",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 3月17日・24日 (全6回 水曜日開催)"
-   },
-   {
-    "date": "2027-03-24",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 3月17日・24日 (全6回 水曜日開催)"
+    "confidence": 1.0,
+    "evidence": "令和8年11月7日(土曜)"
    }
   ]
  },
- "72d774e3d00455368d33ac4ae43b4617741d1403bf56d4a27b8fed9c06b545da": {
+ "f95094b7e658564fb22b7786854413b6b90f2d3407e26ca4bdea848d00290448": {
+  "events": []
+ },
+ "7a600f9ae369f9f35d6726a000660919185051c405f6f1179272074b3cafa1cb": {
+  "events": []
+ },
+ "251b11e9c8437c19c5d66326b381b2fc68144773170f21158ed3de0369cd5cf4": {
+  "events": [
+   {
+    "date": "2026-12-04",
+    "end_date": "",
+    "title": "eyelet (eyelet / FIXED / SESTEAR)",
+    "start_time": "20:30",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:¥1500 (+1Drink order)",
+    "weekday": "金",
+    "confidence": 1.0,
+    "evidence": "2026年12月04日(金)"
+   },
+   {
+    "date": "2026-12-05",
+    "end_date": "",
+    "title": "133-individuals (133-individuals / ue 魚田二月 O’tiempoman iraniran SCGT)",
+    "start_time": "18:00",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:2500yen (+1Drink order)",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "2026年12月05日(土)"
+   },
+   {
+    "date": "2026-12-10",
+    "end_date": "",
+    "title": "BAR LOUNGE (BAR / 居酒屋 営業)",
+    "start_time": "",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:charge free (要Drink order)",
+    "weekday": "木",
+    "confidence": 1.0,
+    "evidence": "2026年12月10日(木)"
+   },
+   {
+    "date": "2026-12-11",
+    "end_date": "",
+    "title": "POP DEM DOORS (J.COLUMBUS x BLAH-MUZIK / Kiu / UMBRO / MTBOOK / SKI7 / IC5L4VE / bl00dR4y / KN)",
+    "start_time": "",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:¥1500 (+1Drink order)",
+    "weekday": "金",
+    "confidence": 1.0,
+    "evidence": "2026年12月11日(金)"
+   },
+   {
+    "date": "2026-12-12",
+    "end_date": "",
+    "title": "The Battle of Armageddon vol.9 (ZONE(静岡) / SAIGAN TERROR / FEROCIOUS X / SECOND TO NONE)",
+    "start_time": "18:30",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:3000yen (+1Drink order)",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "2026年12月12日(土)"
+   },
+   {
+    "date": "2026-12-13",
+    "end_date": "",
+    "title": "BUSHBASH ZINE MEETING #2 (J.COLUMBUS(WDsounds) Conteksts distribution 憲法と日常 MSR TOKYO SEASON OFF 宮崎希沙 KN(BUSHBASH) vegan snack/sweets: miss-o)",
+    "start_time": "",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:1000yen (+1Drink order)",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "2026年12月13日(日)"
+   },
+   {
+    "date": "2026-12-16",
+    "end_date": "",
+    "title": "NEXT FAVS (music: knd medium fish Petit Angel(死体カセット) シュク KRS(ZENOISE) ebatee &many more)",
+    "start_time": "",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:¥1000 (w/1d)",
+    "weekday": "水",
+    "confidence": 1.0,
+    "evidence": "2026年12月16日(水)"
+   },
+   {
+    "date": "2026-12-17",
+    "end_date": "",
+    "title": "KOIWA EXTREME 15 (PSUDOKU (Norway) / ABC BUTCHER / SHINDA SAIBO NO KATAMARI / SEEPING PROTOPLASM)",
+    "start_time": "19:00",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:3000yen (+1Drink order)",
+    "weekday": "木",
+    "confidence": 1.0,
+    "evidence": "2026年12月17日(木)"
+   },
+   {
+    "date": "2026-12-18",
+    "end_date": "",
+    "title": "DISCONTENT japan tour (DISCONTENT(northeast/us) MENOS OF MAJORITY SYNDIKATE)",
+    "start_time": "19:30",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:presale ¥4500 (+1Drink order)",
+    "weekday": "金",
+    "confidence": 1.0,
+    "evidence": "2026年12月18日(金)"
+   },
+   {
+    "date": "2026-12-19",
+    "end_date": "",
+    "title": "EXPLOSION GUT presents (AFTERDISMANTLING ANALSKULLFUCK BOTTON BENJO geji GUT EXPLOSION 蜜糖豚汁 / HONEY SLOPPY PIGGY (中国) SUICIDE SOLUTION , -DISTRO- SNAKE DOG RECORDINGS Happy Despatch Productions)",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:3000 / 3500yen (+1Drink order)",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "2026年12月19日(土)"
+   },
+   {
+    "date": "2026-12-26",
+    "end_date": "",
+    "title": "DJ HOLIDAY presents (tba)",
+    "start_time": "",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:tba (+1Drink order)",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "2026年12月26日(土)"
+   },
+   {
+    "date": "2026-12-27",
+    "end_date": "",
+    "title": "LFQ”大東の塔” release party (tba)",
+    "start_time": "",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:tba (+1Drink order)",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "2026年12月27日(日)"
+   },
+   {
+    "date": "2026-12-29",
+    "end_date": "",
+    "title": "DISTRO DAY year end special 2026 (tba)",
+    "start_time": "",
+    "end_time": "",
+    "venue": "BUSHBASH",
+    "address": "",
+    "kind": "event",
+    "notes": "ADV/DOOR:tba (+1Drink order)",
+    "weekday": "火",
+    "confidence": 1.0,
+    "evidence": "2026年12月29日(火)"
+   }
+  ]
+ },
+ "0984910f48c5e3da9d9e02a1ae9d4f62596c9b36edd0cfbd414fc94188a2245a": {
   "events": [
    {
     "date": "2026-04-11",
@@ -4199,7 +4259,7 @@
     "notes": "",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "4月11日(土)\n1:00 PM\n東京23FC\n0\n0\n東邦チタニウム\nスピアーズえどりくフィールド"
+    "evidence": "4月11日(土) 1:00 PM 東京23FC 0 0 東邦チタニウム スピアーズえどりくフィールド"
    },
    {
     "date": "2026-05-16",
@@ -4213,7 +4273,7 @@
     "notes": "",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "5月16日(土)\n1:00 PM\n東京23FC\n1\n1\n東京ユナイテッドFC\nスピアーズえどりくフィールド"
+    "evidence": "5月16日(土) 1:00 PM 東京23FC 1 1 東京ユナイテッドFC スピアーズえどりくフィールド"
    },
    {
     "date": "2026-07-26",
@@ -4227,7 +4287,7 @@
     "notes": "",
     "weekday": "日",
     "confidence": 1.0,
-    "evidence": "7月26日(日)\n5:00 PM\n東京23FC\n1\n4\nSHIBUYA CITY FC\nスピアーズえどりくフィールド"
+    "evidence": "7月26日(日) 5:00 PM 東京23FC 1 4 SHIBUYA CITY FC スピアーズえどりくフィールド"
    },
    {
     "date": "2026-09-05",
@@ -4241,7 +4301,7 @@
     "notes": "",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "9月5日(土)\n5:00 PM\n東京23FC\n4\n1\n流通経済大学ドラゴンズ龍ヶ崎\nスピアーズえどりくフィールド"
+    "evidence": "9月5日(土) 5:00 PM 東京23FC 4 1 流通経済大学ドラゴンズ龍ヶ崎 スピアーズえどりくフィールド"
    },
    {
     "date": "2026-09-13",
@@ -4255,7 +4315,7 @@
     "notes": "",
     "weekday": "日",
     "confidence": 1.0,
-    "evidence": "9月13日(日)\n5:30 PM\n東京23FC\n2\n0\n南葛SC\nスピアーズえどりくフィールド"
+    "evidence": "9月13日(日) 5:30 PM 東京23FC 2 0 南葛SC スピアーズえどりくフィールド"
    }
   ]
  }

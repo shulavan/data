@@ -676,5 +676,11 @@
     "lon": 139.87059,
     "municipality": "江戸川区",
     "provider": "GSI"
+  },
+  "東京都江戸川区東瑞江1-18-15": {
+    "lat": 35.689522,
+    "lon": 139.899429,
+    "municipality": "江戸川区",
+    "provider": "GSI"
   }
 }
