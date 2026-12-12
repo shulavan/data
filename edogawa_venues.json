@@ -1,0 +1,6090 @@
+{
+  "江戸川区役所": {
+    "name": "江戸川区役所",
+    "address": "江戸川区役所（東京都江戸川区中央1-4-1）",
+    "latitude": 35.706612,
+    "longitude": 139.868324,
+    "coordinate_quality": "legacy_approximate"
+  },
+  "区役所": {
+    "name": "江戸川区役所",
+    "address": "江戸川区役所（東京都江戸川区中央1-4-1）",
+    "latitude": 35.706612,
+    "longitude": 139.868324,
+    "coordinate_quality": "legacy_approximate"
+  },
+  "西葛西駅南口広場": {
+    "name": "西葛西駅 南口広場",
+    "address": "西葛西駅 南口広場（東京都江戸川区西葛西6-14）",
+    "latitude": 35.664182,
+    "longitude": 139.859214,
+    "coordinate_quality": "legacy_approximate"
+  },
+  "西葛西駅 南口広場": {
+    "name": "西葛西駅 南口広場",
+    "address": "西葛西駅 南口広場（東京都江戸川区西葛西6-14）",
+    "latitude": 35.664182,
+    "longitude": 139.859214,
+    "coordinate_quality": "legacy_approximate"
+  },
+  "西葛西駅南口": {
+    "name": "西葛西駅 南口広場",
+    "address": "西葛西駅 南口広場（東京都江戸川区西葛西6-14）",
+    "latitude": 35.664182,
+    "longitude": 139.859214,
+    "coordinate_quality": "legacy_approximate"
+  },
+  "船堀駅北口広場": {
+    "name": "船堀駅 北口広場",
+    "address": "船堀駅 北口広場（東京都江戸川区船堀3-5）",
+    "latitude": 35.684412,
+    "longitude": 139.864518,
+    "coordinate_quality": "legacy_approximate"
+  },
+  "船堀駅 北口広場": {
+    "name": "船堀駅 北口広場",
+    "address": "船堀駅 北口広場（東京都江戸川区船堀3-5）",
+    "latitude": 35.684412,
+    "longitude": 139.864518,
+    "coordinate_quality": "legacy_approximate"
+  },
+  "船堀駅北口": {
+    "name": "船堀駅 北口広場",
+    "address": "船堀駅 北口広場（東京都江戸川区船堀3-5）",
+    "latitude": 35.684412,
+    "longitude": 139.864518,
+    "coordinate_quality": "legacy_approximate"
+  },
+  "船堀駅前": {
+    "name": "船堀駅 北口広場",
+    "address": "船堀駅 北口広場（東京都江戸川区船堀3-5）",
+    "latitude": 35.684412,
+    "longitude": 139.864518,
+    "coordinate_quality": "legacy_approximate"
+  },
+  "中央図書館": {
+    "name": "中央図書館",
+    "address": "江戸川区中央3丁目1番3号",
+    "latitude": 35.7106142,
+    "longitude": 139.8699177,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩図書館": {
+    "name": "小岩図書館",
+    "address": "江戸川区東小岩3丁目6番9号",
+    "latitude": 35.7313489,
+    "longitude": 139.8904219,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "松江図書館": {
+    "name": "松江図書館",
+    "address": "江戸川区松江2丁目1番10号",
+    "latitude": 35.6968626,
+    "longitude": 139.8711446,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小松川図書館": {
+    "name": "小松川図書館",
+    "address": "江戸川区平井1丁目11番26号",
+    "latitude": 35.7014771,
+    "longitude": 139.8509571,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "篠崎図書館": {
+    "name": "篠崎図書館",
+    "address": "江戸川区篠崎町7丁目20番19号 篠崎文化プラザ内",
+    "latitude": 35.7055923,
+    "longitude": 139.9026231,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "葛西図書館": {
+    "name": "葛西図書館",
+    "address": "江戸川区江戸川6丁目24番1号",
+    "latitude": 35.6755344,
+    "longitude": 139.8708686,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "西葛西図書館": {
+    "name": "西葛西図書館",
+    "address": "江戸川区西葛西5丁目10番47号",
+    "latitude": 35.6648409,
+    "longitude": 139.8628326,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "東葛西図書館": {
+    "name": "東葛西図書館",
+    "address": "江戸川区東葛西8丁目22番1号(東葛西コミュニティ会館内)",
+    "latitude": 35.6547123,
+    "longitude": 139.8798042,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "東部図書館": {
+    "name": "東部図書館",
+    "address": "江戸川区江戸川2丁目35番6号",
+    "latitude": 35.6842134,
+    "longitude": 139.8999806,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "鹿骨コミュニティ図書館": {
+    "name": "鹿骨コミュニティ図書館",
+    "address": "江戸川区鹿骨1丁目54番2号(鹿骨区民館内)",
+    "latitude": 35.7095241,
+    "longitude": 139.8899476,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "清新町コミュニティ図書館": {
+    "name": "清新町コミュニティ図書館",
+    "address": "江戸川区清新町1丁目2番2号(清新町コミュニティ会館内)",
+    "latitude": 35.6588952,
+    "longitude": 139.8559975,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "篠崎子ども図書館": {
+    "name": "江戸川区立篠崎子ども図書館",
+    "address": "江戸川区立篠崎子ども図書館（東京都江戸川区篠崎町3-12-10）",
+    "latitude": 35.705692,
+    "longitude": 139.9127911,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "魔法の文学館": {
+    "name": "魔法の文学館",
+    "address": "魔法の文学館（江戸川区角野栄子児童文学館・東京都江戸川区南葛西7-3-1）",
+    "latitude": 35.649048,
+    "longitude": 139.881989,
+    "coordinate_quality": "address_geocoded_gsi_block"
+  },
+  "角野栄子児童文学館": {
+    "name": "魔法の文学館",
+    "address": "魔法の文学館（江戸川区角野栄子児童文学館・東京都江戸川区南葛西7-3-1）",
+    "latitude": 35.649048,
+    "longitude": 139.881989,
+    "coordinate_quality": "address_geocoded_gsi_block"
+  },
+  "総合文化センター": {
+    "name": "総合文化センター",
+    "address": "江戸川区中央4丁目14番1号",
+    "latitude": 35.7112421,
+    "longitude": 139.8681232,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "タワーホール船堀": {
+    "name": "タワーホール船堀",
+    "address": "江戸川区船堀4丁目1番1号",
+    "latitude": 35.6843961,
+    "longitude": 139.8647749,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "船堀タワー": {
+    "name": "タワーホール船堀",
+    "address": "タワーホール船堀（東京都江戸川区船堀4-1-1）",
+    "latitude": 35.6843961,
+    "longitude": 139.8647749,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "グリーンパレス": {
+    "name": "グリーンパレス",
+    "address": "江戸川区松島1丁目38番1号",
+    "latitude": 35.7056784,
+    "longitude": 139.8662876,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "新川さくら館": {
+    "name": "新川さくら館",
+    "address": "江戸川区船堀7丁目15番12号",
+    "latitude": 35.6753073,
+    "longitude": 139.8692249,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "一之江抹香亭": {
+    "name": "一之江抹香亭",
+    "address": "東京都江戸川区一之江5丁目13番16号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "えどがわエコセンター": {
+    "name": "えどがわエコセンター",
+    "address": "えどがわエコセンター（東京都江戸川区春江町2-41-20）",
+    "latitude": 35.699242,
+    "longitude": 139.890656,
+    "coordinate_quality": "address_geocoded_gsi"
+  },
+  "小松川さくらホール": {
+    "name": "小松川さくらホール",
+    "address": "江戸川区小松川3丁目6番3号",
+    "latitude": 35.6965297,
+    "longitude": 139.8489896,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "葛西区民館": {
+    "name": "葛西区民館",
+    "address": "江戸川区中葛西3丁目10番1号",
+    "latitude": 35.6658783,
+    "longitude": 139.8696336,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小松川区民館": {
+    "name": "小松川区民館",
+    "address": "江戸川区平井4丁目1番1号",
+    "latitude": 35.7029439,
+    "longitude": 139.8480568,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "東部区民館": {
+    "name": "東部区民館",
+    "address": "江戸川区東瑞江1丁目17番1号",
+    "latitude": 35.6898912,
+    "longitude": 139.8995325,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "松江区民プラザ": {
+    "name": "松江区民プラザ",
+    "address": "江戸川区松江2丁目1番10号",
+    "latitude": 35.69695,
+    "longitude": 139.8712768,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "鹿骨区民館": {
+    "name": "鹿骨区民館",
+    "address": "江戸川区鹿骨1丁目54番2号",
+    "latitude": 35.7095502,
+    "longitude": 139.8897815,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "篠崎コミュニティ会館": {
+    "name": "篠崎コミュニティ会館",
+    "address": "江戸川区上篠崎4丁目21番8号",
+    "latitude": 35.7080055,
+    "longitude": 139.9012601,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "上一色コミュニティセンター": {
+    "name": "上一色コミュニティセンター",
+    "address": "江戸川区上一色2丁目6番10号",
+    "latitude": 35.7256026,
+    "longitude": 139.8725265,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "コミュニティプラザ一之江": {
+    "name": "コミュニティプラザ一之江",
+    "address": "江戸川区一之江7丁目35番22号 一富ビルディング4階",
+    "latitude": 35.6860977,
+    "longitude": 139.8817802,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "船堀コミュニティ会館": {
+    "name": "船堀コミュニティ会館",
+    "address": "江戸川区船堀一丁目3番1号",
+    "latitude": 35.6862189,
+    "longitude": 139.8621371,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "南小岩コミュニティ会館": {
+    "name": "南小岩コミュニティ会館",
+    "address": "江戸川区南小岩7丁目17番10号",
+    "latitude": 35.7305676,
+    "longitude": 139.8820665,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "北小岩コミュニティ会館": {
+    "name": "北小岩コミュニティ会館",
+    "address": "江戸川区北小岩6丁目35番17号",
+    "latitude": 35.7420725,
+    "longitude": 139.8869826,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "新田コミュニティ会館": {
+    "name": "新田コミュニティ会館",
+    "address": "江戸川区中葛西7丁目17番1号",
+    "latitude": 35.6546599,
+    "longitude": 139.8665094,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩健康サポートセンター": {
+    "name": "小岩健康サポートセンター",
+    "address": "小岩健康サポートセンター（東京都江戸川区東小岩3-23-3）",
+    "latitude": 35.7339312,
+    "longitude": 139.894038,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "東部健康サポートセンター": {
+    "name": "東部健康サポートセンター",
+    "address": "江戸川区瑞江2丁目5番7号(東部フレンドホール3階)",
+    "latitude": 35.6939705,
+    "longitude": 139.8976038,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "なぎさ健康サポートセンター": {
+    "name": "なぎさ健康サポートセンター",
+    "address": "江戸川区南葛西7丁目1番27号",
+    "latitude": 35.6457984,
+    "longitude": 139.8810251,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小松川健康サポートセンター": {
+    "name": "小松川健康サポートセンター",
+    "address": "江戸川区小松川3丁目6番1号",
+    "latitude": 35.6962346,
+    "longitude": 139.8486332,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "鹿骨健康サポートセンター": {
+    "name": "鹿骨健康サポートセンター",
+    "address": "江戸川区鹿骨1丁目55番10号",
+    "latitude": 35.7096891,
+    "longitude": 139.8906701,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "清新町健康サポートセンター": {
+    "name": "清新町健康サポートセンター",
+    "address": "江戸川区清新町1丁目3番11号",
+    "latitude": 35.6630093,
+    "longitude": 139.855675,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "葛西健康サポートセンター": {
+    "name": "葛西健康サポートセンター",
+    "address": "江戸川区中葛西3丁目10番1号",
+    "latitude": 35.665926,
+    "longitude": 139.8695116,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "中央健康サポートセンター": {
+    "name": "中央健康サポートセンター",
+    "address": "江戸川区中央4丁目24番19号",
+    "latitude": 35.7095062,
+    "longitude": 139.8681623,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "葛西清掃事務所": {
+    "name": "葛西清掃事務所",
+    "address": "東京都江戸川区臨海町4丁目1-2",
+    "latitude": 35.644523,
+    "longitude": 139.863496,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "自然動物園": {
+    "name": "自然動物園",
+    "address": "江戸川区北葛西3丁目2番1号 行船公園内",
+    "latitude": 35.6712637,
+    "longitude": 139.8582034,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "行船公園": {
+    "name": "行船公園",
+    "address": "江戸川区北葛西3丁目2番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平成庭園": {
+    "name": "行船公園・平成庭園",
+    "address": "行船公園・平成庭園（東京都江戸川区北葛西3-2-1）",
+    "latitude": 35.671312,
+    "longitude": 139.858724,
+    "coordinate_quality": "legacy_approximate"
+  },
+  "篠崎ポニーランド": {
+    "name": "篠崎ポニーランド",
+    "address": "江戸川区篠崎町3丁目12番17号 江戸川河川敷内",
+    "latitude": 35.7060771,
+    "longitude": 139.9141396,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "なぎさポニーランド": {
+    "name": "なぎさポニーランド",
+    "address": "江戸川区南葛西7丁目3番(なぎさ公園内)",
+    "latitude": 35.6499082,
+    "longitude": 139.8814446,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "葛西臨海水族園": {
+    "name": "葛西臨海水族園",
+    "address": "江戸川区臨海町6丁目2番3号",
+    "latitude": 35.6399652,
+    "longitude": 139.8622474,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "葛西臨海公園": {
+    "name": "葛西臨海公園",
+    "address": "葛西臨海公園（東京都江戸川区臨海町6-2-1）",
+    "latitude": 35.642514,
+    "longitude": 139.859812,
+    "coordinate_quality": "legacy_approximate"
+  },
+  "葛西海浜公園": {
+    "name": "葛西海浜公園",
+    "address": "東京都江戸川区",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "篠崎公園": {
+    "name": "篠崎公園",
+    "address": "江戸川区上篠崎1・4・8丁目、篠崎町6・7・8丁目、西篠崎1丁目、谷河内2丁目、南篠崎町4丁目、鹿骨",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "大島小松川公園": {
+    "name": "都立大島小松川公園",
+    "address": "都立大島小松川公園（東京都江戸川区小松川1-7）",
+    "latitude": 35.693215,
+    "longitude": 139.847512,
+    "coordinate_quality": "legacy_approximate"
+  },
+  "総合レクリエーション公園": {
+    "name": "総合レクリエーション公園",
+    "address": "総合レクリエーション公園（東京都江戸川区南葛西・西葛西）",
+    "latitude": 35.661812,
+    "longitude": 139.862514,
+    "coordinate_quality": "legacy_approximate"
+  },
+  "スポーツランド": {
+    "name": "スポーツランド",
+    "address": "江戸川区東篠崎1丁目8番1号",
+    "latitude": 35.6983629,
+    "longitude": 139.9170403,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "スポーツセンター": {
+    "name": "スポーツセンター",
+    "address": "江戸川区西葛西4丁目2番20号",
+    "latitude": 35.6679742,
+    "longitude": 139.8625784,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川陸上競技場": {
+    "name": "江戸川区陸上競技場",
+    "address": "江戸川区陸上競技場（東京都江戸川区清新町2-1-1）",
+    "latitude": 35.6550761,
+    "longitude": 139.8525699,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "陸上競技場": {
+    "name": "陸上競技場",
+    "address": "東京都江戸川区清新町2丁目1-1",
+    "latitude": 35.651832,
+    "longitude": 139.855811,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川球場": {
+    "name": "オーエンススタジアム江戸川（江戸川区球場）",
+    "address": "東京都江戸川区西葛西7丁目2番1号",
+    "coordinate_quality": "address_geocoding_required"
+  },
+  "球場": {
+    "name": "オーエンススタジアム江戸川（江戸川区球場）",
+    "address": "東京都江戸川区西葛西7丁目2番1号",
+    "coordinate_quality": "address_geocoding_required"
+  },
+  "アリオ葛西": {
+    "name": "アリオ葛西",
+    "address": "アリオ葛西（東京都江戸川区東葛西9-3-3）",
+    "latitude": 35.652742,
+    "longitude": 139.881357,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "都立江戸川高校": {
+    "name": "都立江戸川高校",
+    "address": "江戸川区松島2丁目38番1号",
+    "latitude": 35.708777,
+    "longitude": 139.8659067,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "都立小松川高校": {
+    "name": "都立小松川高校",
+    "address": "江戸川区平井1丁目27番10号",
+    "latitude": 35.7028051,
+    "longitude": 139.8524218,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "都立小岩高校": {
+    "name": "都立小岩高校",
+    "address": "江戸川区本一色3丁目10番1号",
+    "latitude": 35.7211629,
+    "longitude": 139.869236,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "都立葛西南高校": {
+    "name": "都立葛西南高校",
+    "address": "江戸川区南葛西1丁目11番1号",
+    "latitude": 35.6536792,
+    "longitude": 139.870684,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "都立紅葉川高校": {
+    "name": "都立紅葉川高校",
+    "address": "江戸川区臨海町2丁目1番1号",
+    "latitude": 35.6527936,
+    "longitude": 139.8587709,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "都立篠崎高校": {
+    "name": "都立篠崎高校",
+    "address": "江戸川区東篠崎1丁目10番1号",
+    "latitude": 35.7006109,
+    "longitude": 139.9162056,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "子ども未来館": {
+    "name": "子ども未来館",
+    "address": "東京都江戸川区篠崎町3丁目12番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "郷土資料室": {
+    "name": "江戸川区郷土資料室",
+    "address": "東京都江戸川区篠崎町7丁目20番19号 篠崎ツインプレイス3階",
+    "latitude": 35.706812,
+    "longitude": 139.903845,
+    "coordinate_quality": "legacy_facility_coordinate_approximate"
+  },
+  "しのざき文化プラザ": {
+    "name": "しのざき文化プラザ",
+    "address": "東京都江戸川区篠崎町7丁目20番9号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "うらら一之江": {
+    "name": "うらら一之江",
+    "address": "東京都江戸川区一之江7丁目50番6号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "葛西海浜公園・西なぎさ": {
+    "name": "葛西海浜公園 西なぎさ",
+    "address": "東京都江戸川区臨海町6丁目地先",
+    "latitude": 35.637812,
+    "longitude": 139.856214,
+    "coordinate_quality": "legacy_park_approximate"
+  },
+  "総合レクリエーション公園サービスセンター": {
+    "name": "総合レクリエーション公園サービスセンター",
+    "address": "東京都江戸川区南葛西3丁目17番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "オーエンススタジアム江戸川": {
+    "name": "オーエンススタジアム江戸川（江戸川区球場）",
+    "address": "東京都江戸川区西葛西7丁目2番1号",
+    "coordinate_quality": "address_geocoding_required"
+  },
+  "松島コミュニティ会館": {
+    "name": "松島コミュニティ会館",
+    "address": "江戸川区松島4丁目25番6号",
+    "latitude": 35.7112516,
+    "longitude": 139.858227,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "松島コミュニティ会館和室": {
+    "name": "松島コミュニティ会館",
+    "address": "松島コミュニティ会館（東京都江戸川区松島4-25-6）"
+  },
+  "江戸川少年センター": {
+    "name": "江戸川少年センター",
+    "address": "東京都江戸川区中央3丁目4-4",
+    "latitude": 35.707014,
+    "longitude": 139.874551,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩消防署 篠崎出張所": {
+    "name": "小岩消防署 篠崎出張所",
+    "address": "東京都江戸川区南篠崎町5丁目13-1",
+    "latitude": 35.690668,
+    "longitude": 139.912549,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小松川警察署": {
+    "name": "小松川警察署",
+    "address": "東京都江戸川区松島1丁目19-22",
+    "latitude": 35.699306,
+    "longitude": 139.866865,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩警察署": {
+    "name": "小岩警察署",
+    "address": "東京都江戸川区東小岩6丁目9-17",
+    "latitude": 35.730521,
+    "longitude": 139.890906,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "葛西警察署": {
+    "name": "葛西警察署",
+    "address": "東京都江戸川区東葛西6丁目39-1",
+    "latitude": 35.658281,
+    "longitude": 139.882695,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川消防署 瑞江出張所": {
+    "name": "江戸川消防署 瑞江出張所",
+    "address": "東京都江戸川区西瑞江3丁目26",
+    "latitude": 35.682109,
+    "longitude": 139.893398,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "葛西消防署 船堀出張所": {
+    "name": "葛西消防署 船堀出張所",
+    "address": "東京都江戸川区船堀6丁目11-17",
+    "latitude": 35.675017,
+    "longitude": 139.87085,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩消防署": {
+    "name": "小岩消防署",
+    "address": "東京都江戸川区鹿骨2丁目42-11",
+    "latitude": 35.705417,
+    "longitude": 139.898027,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川区球場": {
+    "name": "江戸川区球場",
+    "address": "東京都江戸川区西葛西7丁目2-1",
+    "latitude": 35.658689,
+    "longitude": 139.861021,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩テニスコート": {
+    "name": "小岩テニスコート",
+    "address": "江戸川区北小岩6丁目43番1号",
+    "latitude": 35.7462994,
+    "longitude": 139.8873827,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "谷河内テニスコート": {
+    "name": "谷河内テニスコート",
+    "address": "江戸川区谷河内2丁目9番19号",
+    "latitude": 35.7010705,
+    "longitude": 139.8990388,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "総合体育館": {
+    "name": "総合体育館",
+    "address": "江戸川区松本1丁目35番1号",
+    "latitude": 35.7174569,
+    "longitude": 139.8765498,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "臨海球技場": {
+    "name": "臨海球技場",
+    "address": "江戸川区臨海町1丁目1番2号",
+    "latitude": 35.648892,
+    "longitude": 139.8549919,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "松江テニスコート": {
+    "name": "松江テニスコート",
+    "address": "江戸川区松江5丁目5番1号",
+    "latitude": 35.6879938,
+    "longitude": 139.866464,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "水辺のスポーツガーデン": {
+    "name": "水辺のスポーツガーデン",
+    "address": "江戸川区東篠崎2丁目3番先 (旧江戸川河川敷内)",
+    "latitude": 35.6929179,
+    "longitude": 139.9141565,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "西葛西テニスコート": {
+    "name": "西葛西テニスコート",
+    "address": "江戸川区西葛西8丁目17番1号",
+    "latitude": 35.656318,
+    "longitude": 139.8627834,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "新左近川親水公園カヌー場": {
+    "name": "新左近川親水公園カヌー場",
+    "address": "東京都江戸川区",
+    "latitude": 35.6538649,
+    "longitude": 139.8592331,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "葛西ラグビースポーツパーク(2022年4月3日オープン)": {
+    "name": "葛西ラグビースポーツパーク(2022年4月3日オープン)",
+    "address": "江戸川区臨海町3丁目地先",
+    "latitude": 35.6536291,
+    "longitude": 139.86625,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩郵便局": {
+    "name": "小岩郵便局",
+    "address": "東京都江戸川区南小岩8丁目1-10",
+    "latitude": 35.725069,
+    "longitude": 139.889746,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "葛西郵便局": {
+    "name": "葛西郵便局",
+    "address": "東京都江戸川区中葛西1丁目3-1",
+    "latitude": 35.666406,
+    "longitude": 139.871025,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川郵便局": {
+    "name": "江戸川郵便局",
+    "address": "東京都江戸川区松島1丁目19-24",
+    "latitude": 35.699418,
+    "longitude": 139.866523,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川北税務署": {
+    "name": "江戸川北税務署",
+    "address": "東京都江戸川区平井1丁目16-11",
+    "latitude": 35.700781,
+    "longitude": 139.852295,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川南税務署": {
+    "name": "江戸川南税務署",
+    "address": "東京都江戸川区清新町2丁目3-13",
+    "latitude": 35.652196,
+    "longitude": 139.85791,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川都税事務所": {
+    "name": "江戸川都税事務所",
+    "address": "東京都江戸川区中央4丁目24-19",
+    "latitude": 35.706285,
+    "longitude": 139.871602,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "法務局江戸川出張所(登記所)": {
+    "name": "法務局江戸川出張所(登記所)",
+    "address": "東京都江戸川区中央1丁目16-2",
+    "latitude": 35.70138,
+    "longitude": 139.873105,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川技術専門校": {
+    "name": "江戸川技術専門校",
+    "address": "東京都江戸川区中央2丁目31-27",
+    "latitude": 35.703507,
+    "longitude": 139.878301,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "船堀ワークプラザ": {
+    "name": "船堀ワークプラザ",
+    "address": "東京都江戸川区船堀3丁目7-17三王ビル6階",
+    "latitude": 35.67941,
+    "longitude": 139.868564,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "ヤングほっとワークえどがわ": {
+    "name": "ヤングほっとワークえどがわ",
+    "address": "東京都江戸川区船堀3丁目7-17三王ビル6階",
+    "latitude": 35.679436,
+    "longitude": 139.868516,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川労働基準監督署": {
+    "name": "江戸川労働基準監督署",
+    "address": "東京都江戸川区船堀2丁目4-11",
+    "latitude": 35.681806,
+    "longitude": 139.862324,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川年金事務所": {
+    "name": "江戸川年金事務所",
+    "address": "東京都江戸川区中央3丁目4-24",
+    "latitude": 35.706745,
+    "longitude": 139.874336,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩公証役場": {
+    "name": "小岩公証役場",
+    "address": "東京都江戸川区西小岩3丁目31-14ジブラルタル生命小岩ビル5階",
+    "latitude": 35.731701,
+    "longitude": 139.883027,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "水道局江戸川営業所": {
+    "name": "水道局江戸川営業所",
+    "address": "東京都江戸川区松江5丁目4-12",
+    "latitude": 35.684479,
+    "longitude": 139.869424,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "下水道局東部第二管理事務所江戸川出張所": {
+    "name": "下水道局東部第二管理事務所江戸川出張所",
+    "address": "東京都江戸川区松江5丁目22-10",
+    "latitude": 35.683021,
+    "longitude": 139.872002,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "下水道局葛西水再生センター": {
+    "name": "下水道局葛西水再生センター",
+    "address": "東京都江戸川区臨海町1丁目1-1",
+    "latitude": 35.645234,
+    "longitude": 139.85542,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "社会福祉協議会": {
+    "name": "社会福祉協議会",
+    "address": "東京都江戸川区松島1丁目38-1",
+    "latitude": 35.702891,
+    "longitude": 139.86958,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "そよ風松島荘": {
+    "name": "そよ風松島荘",
+    "address": "東京都江戸川区松島1丁目19-15",
+    "latitude": 35.699826,
+    "longitude": 139.86666,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "ボランティアセンター": {
+    "name": "ボランティアセンター",
+    "address": "東京都江戸川区松島1丁目38-1",
+    "latitude": 35.703038,
+    "longitude": 139.86958,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "消費者センター": {
+    "name": "消費者センター",
+    "address": "東京都江戸川区松島1丁目38-1",
+    "latitude": 35.702734,
+    "longitude": 139.86959,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "希望の家": {
+    "name": "希望の家",
+    "address": "東京都江戸川区江戸川5丁目32-6",
+    "latitude": 35.669705,
+    "longitude": 139.88626,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "えがおの家": {
+    "name": "えがおの家",
+    "address": "東京都江戸川区東葛西5丁目10-5",
+    "latitude": 35.6625,
+    "longitude": 139.877871,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩育成室": {
+    "name": "小岩育成室",
+    "address": "東京都江戸川区北小岩2丁目14-17",
+    "latitude": 35.73671,
+    "longitude": 139.888208,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "葛西育成室": {
+    "name": "葛西育成室",
+    "address": "東京都江戸川区宇喜田町175",
+    "latitude": 35.670052,
+    "longitude": 139.864326,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "虹の家": {
+    "name": "虹の家",
+    "address": "東京都江戸川区西篠崎2丁目18-22",
+    "latitude": 35.707569,
+    "longitude": 139.899834,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "みんなの家": {
+    "name": "みんなの家",
+    "address": "東京都江戸川区本一色3丁目38-3",
+    "latitude": 35.717465,
+    "longitude": 139.875996,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "福祉作業所": {
+    "name": "福祉作業所",
+    "address": "東京都江戸川区西小岩3丁目25-15",
+    "latitude": 35.734401,
+    "longitude": 139.880449,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "障害者支援ハウス": {
+    "name": "障害者支援ハウス",
+    "address": "東京都江戸川区中葛西2丁目11-8",
+    "latitude": 35.670165,
+    "longitude": 139.878311,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "東京光の村授産学園": {
+    "name": "東京光の村授産学園",
+    "address": "東京都江戸川区北小岩2丁目33-3",
+    "latitude": 35.734132,
+    "longitude": 139.890762,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江東園ケアセンターつばき": {
+    "name": "江東園ケアセンターつばき",
+    "address": "東京都江戸川区春江町2丁目5-15",
+    "latitude": 35.697543,
+    "longitude": 139.890498,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "もぐらの家": {
+    "name": "もぐらの家",
+    "address": "東京都江戸川区春江町3丁目21-6",
+    "latitude": 35.690121,
+    "longitude": 139.89207,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "一之江あゆみの園": {
+    "name": "一之江あゆみの園",
+    "address": "東京都江戸川区西一之江3丁目12-13",
+    "latitude": 35.690121,
+    "longitude": 139.879531,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "地域活動・相談支援センターかさい": {
+    "name": "地域活動・相談支援センターかさい",
+    "address": "東京都江戸川区中葛西2丁目8-3",
+    "latitude": 35.670104,
+    "longitude": 139.875449,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "障害者就労支援センター": {
+    "name": "障害者就労支援センター",
+    "address": "東京都江戸川区東小岩6丁目15-2",
+    "latitude": 35.731918,
+    "longitude": 139.89152,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "地域生活支援センターえどがわ": {
+    "name": "地域生活支援センターえどがわ",
+    "address": "東京都江戸川区松島3丁目46-10かとりコーポ101",
+    "latitude": 35.706573,
+    "longitude": 139.869081,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "さくらの家": {
+    "name": "さくらの家",
+    "address": "東京都江戸川区小松川3丁目13-4",
+    "latitude": 35.695316,
+    "longitude": 139.856796,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "ベリィソイズ(福祉作業所分室)": {
+    "name": "ベリィソイズ(福祉作業所分室)",
+    "address": "東京都江戸川区北小岩2丁目14-17",
+    "latitude": 35.736969,
+    "longitude": 139.888079,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "地域生活支援センター はるえ野": {
+    "name": "地域生活支援センター はるえ野",
+    "address": "東京都江戸川区春江町2丁目41-8",
+    "latitude": 35.696277,
+    "longitude": 139.893965,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "就労移行支援事業所natura(ナチュラ)": {
+    "name": "就労移行支援事業所natura(ナチュラ)",
+    "address": "東京都江戸川区中葛西2丁目8-3-1階",
+    "latitude": 35.669979,
+    "longitude": 139.875437,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "鹿本育成室": {
+    "name": "鹿本育成室",
+    "address": "東京都江戸川区本一色2丁目10-15",
+    "latitude": 35.714957,
+    "longitude": 139.876291,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "あったかハウス": {
+    "name": "あったかハウス",
+    "address": "東京都江戸川区南葛西1丁目1-1-101",
+    "latitude": 35.649646,
+    "longitude": 139.871522,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "なごみの家 小岩": {
+    "name": "なごみの家 小岩",
+    "address": "東京都江戸川区東小岩5丁目19-8",
+    "latitude": 35.730309,
+    "longitude": 139.891249,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "なごみの家 松江北": {
+    "name": "なごみの家 松江北",
+    "address": "東京都江戸川区中央2丁目13-12",
+    "latitude": 35.700587,
+    "longitude": 139.876669,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "なごみの家 長島桑川": {
+    "name": "なごみの家 長島桑川",
+    "address": "東京都江戸川区東葛西6丁目34-1",
+    "latitude": 35.659988,
+    "longitude": 139.88177,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "なごみの家 鹿骨": {
+    "name": "なごみの家 鹿骨",
+    "address": "東京都江戸川区鹿骨1丁目54-2",
+    "latitude": 35.706405,
+    "longitude": 139.893101,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "篠崎育成室": {
+    "name": "篠崎育成室",
+    "address": "東京都江戸川区篠崎町3丁目18-5",
+    "latitude": 35.699331,
+    "longitude": 139.915764,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "なごみの家 北小岩": {
+    "name": "なごみの家 北小岩",
+    "address": "東京都江戸川区北小岩6丁目17-9",
+    "latitude": 35.739933,
+    "longitude": 139.888317,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "なごみの家 瑞江": {
+    "name": "なごみの家 瑞江",
+    "address": "東京都江戸川区江戸川2丁目8-1",
+    "latitude": 35.683941,
+    "longitude": 139.906164,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "なごみの家 葛西南部": {
+    "name": "なごみの家 葛西南部",
+    "address": "東京都江戸川区清新町2丁目7-20",
+    "latitude": 35.652881,
+    "longitude": 139.859317,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "なごみの家 小松川平井": {
+    "name": "なごみの家 小松川平井",
+    "address": "東京都江戸川区平井1丁目9-6",
+    "latitude": 35.698406,
+    "longitude": 139.852089,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "臨海育成室": {
+    "name": "臨海育成室",
+    "address": "東京都江戸川区臨海町2丁目2-2",
+    "latitude": 35.649036,
+    "longitude": 139.865859,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "なごみの家一之江": {
+    "name": "なごみの家一之江",
+    "address": "東京都江戸川区一之江4丁目1-18",
+    "latitude": 35.684662,
+    "longitude": 139.885802,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川保健所・保健予防課": {
+    "name": "江戸川保健所・保健予防課",
+    "address": "江戸川区中央4丁目24番19号",
+    "latitude": 35.7095235,
+    "longitude": 139.8682697,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川保健所 生活衛生課・小岩健康サポートセンター": {
+    "name": "江戸川保健所 生活衛生課・小岩健康サポートセンター",
+    "address": "江戸川区東小岩3丁目23番3号",
+    "latitude": 35.7339312,
+    "longitude": 139.894038,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小松川清掃分室": {
+    "name": "小松川清掃分室",
+    "address": "東京都江戸川区平井1丁目8-8",
+    "latitude": 35.699236,
+    "longitude": 139.85168,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩清掃事務所": {
+    "name": "小岩清掃事務所",
+    "address": "東京都江戸川区東小岩1丁目7-7",
+    "latitude": 35.719028,
+    "longitude": 139.893584,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川清掃工場": {
+    "name": "江戸川清掃工場",
+    "address": "東京都江戸川区江戸川2丁目10",
+    "latitude": 35.68184,
+    "longitude": 139.9075,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "南部粗大ごみ持込施設": {
+    "name": "南部粗大ごみ持込施設",
+    "address": "東京都江戸川区西葛西1丁目10-169",
+    "latitude": 35.668585,
+    "longitude": 139.858906,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "北部粗大ごみ持込施設": {
+    "name": "北部粗大ごみ持込施設",
+    "address": "東京都江戸川区篠崎町2丁目62-17",
+    "latitude": 35.704401,
+    "longitude": 139.914658,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "子ども未来館(篠崎子ども図書館)": {
+    "name": "子ども未来館(篠崎子ども図書館)",
+    "address": "江戸川区篠崎町3丁目12番10号(篠崎ポニーランド隣)",
+    "latitude": 35.705692,
+    "longitude": 139.9127911,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "松江コミュニティ会館": {
+    "name": "松江コミュニティ会館",
+    "address": "江戸川区松江7丁目5番12号",
+    "latitude": 35.6911837,
+    "longitude": 139.8729331,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "臨海町コミュニティ会館": {
+    "name": "臨海町コミュニティ会館",
+    "address": "江戸川区臨海町2丁目2番9号",
+    "latitude": 35.6527415,
+    "longitude": 139.8599621,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "東葛西コミュニティ会館": {
+    "name": "東葛西コミュニティ会館",
+    "address": "江戸川区東葛西8丁目22番1号",
+    "latitude": 35.654734,
+    "longitude": 139.879643,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "西小岩コミュニティ会館": {
+    "name": "西小岩コミュニティ会館",
+    "address": "江戸川区西小岩4丁目3番22号",
+    "latitude": 35.7372247,
+    "longitude": 139.8801719,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "瑞江コミュニティ会館": {
+    "name": "瑞江コミュニティ会館",
+    "address": "江戸川区西瑞江3丁目18番地1号",
+    "latitude": 35.6867923,
+    "longitude": 139.8909445,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩区民館": {
+    "name": "小岩区民館",
+    "address": "江戸川区東小岩6丁目9番14号",
+    "latitude": 35.733879,
+    "longitude": 139.8880766,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩アーバンプラザ": {
+    "name": "小岩アーバンプラザ",
+    "address": "江戸川区北小岩1丁目17番1号",
+    "latitude": 35.7359014,
+    "longitude": 139.8922754,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "東部フレンドホール": {
+    "name": "東部フレンドホール",
+    "address": "江戸川区瑞江2丁目5番7号",
+    "latitude": 35.6939836,
+    "longitude": 139.8977356,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "南葛西会館": {
+    "name": "南葛西会館",
+    "address": "江戸川区南葛西6丁目8番9号",
+    "latitude": 35.6467357,
+    "longitude": 139.8760499,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "一之江コミュニティ会館": {
+    "name": "一之江コミュニティ会館",
+    "address": "江戸川区一之江2丁目6番15号",
+    "latitude": 35.6946992,
+    "longitude": 139.8832495,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "二之江コミュニティ会館": {
+    "name": "二之江コミュニティ会館",
+    "address": "江戸川区江戸川6丁目46番地",
+    "latitude": 35.6769321,
+    "longitude": 139.8808871,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "平井コミュニティ会館": {
+    "name": "平井コミュニティ会館",
+    "address": "江戸川区平井4丁目18番10号",
+    "latitude": 35.7056476,
+    "longitude": 139.848169,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "北葛西コミュニティ会館": {
+    "name": "北葛西コミュニティ会館",
+    "address": "江戸川区北葛西2丁目11番39号",
+    "latitude": 35.6731732,
+    "longitude": 139.8572662,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "清新町コミュニティ会館": {
+    "name": "清新町コミュニティ会館",
+    "address": "江戸川区清新町1丁目2番2号",
+    "latitude": 35.6587911,
+    "longitude": 139.8560023,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "篠崎コミュニティホール": {
+    "name": "篠崎コミュニティホール",
+    "address": "江戸川区篠崎町7丁目27番1号交通会館篠崎ビル5階",
+    "latitude": 35.7057315,
+    "longitude": 139.9035501,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川コミュニティ会館": {
+    "name": "江戸川コミュニティ会館",
+    "address": "江戸川区江戸川2丁目8番地",
+    "latitude": 35.6867134,
+    "longitude": 139.9031859,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "篠崎文化プラザ": {
+    "name": "篠崎文化プラザ",
+    "address": "江戸川区篠崎町7丁目20番19号",
+    "latitude": 35.7054512,
+    "longitude": 139.9029206,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "中平井コミュニティ会館": {
+    "name": "中平井コミュニティ会館",
+    "address": "江戸川区平井7丁目1番6号",
+    "latitude": 35.7118265,
+    "longitude": 139.8394502,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "長島桑川コミュニティ会館": {
+    "name": "長島桑川コミュニティ会館",
+    "address": "江戸川区東葛西5丁目31番18号",
+    "latitude": 35.6659745,
+    "longitude": 139.8777496,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "ひらい圓藏亭": {
+    "name": "ひらい圓藏亭",
+    "address": "東京都江戸川区平井3丁目21番24号",
+    "latitude": 35.7032656,
+    "longitude": 139.8438209,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "八蔵橋交番": {
+    "name": "八蔵橋交番",
+    "address": "東京都江戸川区中央1丁目6-3",
+    "latitude": 35.705028,
+    "longitude": 139.870992,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "平井7丁目交番": {
+    "name": "平井7丁目交番",
+    "address": "東京都江戸川区平井7丁目27-16",
+    "latitude": 35.708862,
+    "longitude": 139.845258,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "松島4丁目交番": {
+    "name": "松島4丁目交番",
+    "address": "東京都江戸川区松島4丁目42-9",
+    "latitude": 35.708448,
+    "longitude": 139.862844,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "京葉通交番": {
+    "name": "京葉通交番",
+    "address": "東京都江戸川区中央2丁目27-15",
+    "latitude": 35.699963,
+    "longitude": 139.877151,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "篠崎駅前交番": {
+    "name": "篠崎駅前交番",
+    "address": "東京都江戸川区篠?町7丁目27-15",
+    "latitude": 35.702446,
+    "longitude": 139.907507,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "椿町駐在所": {
+    "name": "椿町駐在所",
+    "address": "東京都江戸川区春江町2丁目34-9",
+    "latitude": 35.695594,
+    "longitude": 139.893543,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "南篠崎交番": {
+    "name": "南篠崎交番",
+    "address": "東京都江戸川区南篠崎町5丁目12-7",
+    "latitude": 35.690291,
+    "longitude": 139.911927,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "一之江交番": {
+    "name": "一之江交番",
+    "address": "東京都江戸川区一之江4丁目6-18",
+    "latitude": 35.68638,
+    "longitude": 139.883045,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "松江交番": {
+    "name": "松江交番",
+    "address": "東京都江戸川区松江1丁目16-31",
+    "latitude": 35.693823,
+    "longitude": 139.8733,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小松川1丁目交番": {
+    "name": "小松川1丁目交番",
+    "address": "東京都江戸川区小松川1丁目4-3",
+    "latitude": 35.68614,
+    "longitude": 139.852969,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "東小松川交番": {
+    "name": "東小松川交番",
+    "address": "東京都江戸川区松江3丁目1-3",
+    "latitude": 35.688227,
+    "longitude": 139.870989,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "瑞江駅前交番": {
+    "name": "瑞江駅前交番",
+    "address": "東京都江戸川区瑞江2丁目2-1",
+    "latitude": 35.689453,
+    "longitude": 139.901018,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "東瑞江交番": {
+    "name": "東瑞江交番",
+    "address": "東京都江戸川区東瑞江2丁目39-3",
+    "latitude": 35.682876,
+    "longitude": 139.900878,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "今井交番": {
+    "name": "今井交番",
+    "address": "東京都江戸川区西瑞江4丁目5-3",
+    "latitude": 35.680685,
+    "longitude": 139.89021,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "北小岩駐在所": {
+    "name": "北小岩駐在所",
+    "address": "東京都江戸川区北小岩6丁目36-14",
+    "latitude": 35.738938,
+    "longitude": 139.891946,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "京成小岩駅前交番": {
+    "name": "京成小岩駅前交番",
+    "address": "東京都江戸川区北小岩2丁目7-1",
+    "latitude": 35.738166,
+    "longitude": 139.885907,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "西小岩交番": {
+    "name": "西小岩交番",
+    "address": "東京都江戸川区西小岩1丁目3-13",
+    "latitude": 35.728568,
+    "longitude": 139.878636,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "北小岩二丁目交番": {
+    "name": "北小岩二丁目交番",
+    "address": "東京都江戸川区北小岩2丁目1-17",
+    "latitude": 35.73312,
+    "longitude": 139.888061,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川交番": {
+    "name": "江戸川交番",
+    "address": "東京都江戸川区北小岩3丁目26-24",
+    "latitude": 35.732583,
+    "longitude": 139.898424,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "一里塚交番": {
+    "name": "一里塚交番",
+    "address": "東京都江戸川区東小岩5丁目33-25",
+    "latitude": 35.728886,
+    "longitude": 139.89414,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "平井駅前交番": {
+    "name": "平井駅前交番",
+    "address": "東京都江戸川区平井3丁目30-30",
+    "latitude": 35.703053,
+    "longitude": 139.846153,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小松川4丁目交番": {
+    "name": "小松川4丁目交番",
+    "address": "東京都江戸川区小松川4丁目52-5",
+    "latitude": 35.696467,
+    "longitude": 139.853607,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "船堀駅前交番": {
+    "name": "船堀駅前交番",
+    "address": "東京都江戸川区船堀3丁目6-1",
+    "latitude": 35.68044,
+    "longitude": 139.867099,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "宇喜田駐在所": {
+    "name": "宇喜田駐在所",
+    "address": "東京都江戸川区宇喜田町1035",
+    "latitude": 35.676687,
+    "longitude": 139.86524,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川六丁目交番": {
+    "name": "江戸川六丁目交番",
+    "address": "東京都江戸川区江戸川6丁目7",
+    "latitude": 35.674203,
+    "longitude": 139.882435,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "葛西橋東交番": {
+    "name": "葛西橋東交番",
+    "address": "東京都江戸川区西葛西1丁目15-14",
+    "latitude": 35.666998,
+    "longitude": 139.860787,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "共栄橋交番": {
+    "name": "共栄橋交番",
+    "address": "東京都江戸川区中葛西3丁目27-11",
+    "latitude": 35.664519,
+    "longitude": 139.875019,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "東葛西五丁目交番": {
+    "name": "東葛西五丁目交番",
+    "address": "東京都江戸川区東葛西4丁目19-7",
+    "latitude": 35.662666,
+    "longitude": 139.885928,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "西葛西駅前交番": {
+    "name": "西葛西駅前交番",
+    "address": "東京都江戸川区西葛西6丁目15-1",
+    "latitude": 35.660833,
+    "longitude": 139.862641,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "葛西駅前交番": {
+    "name": "葛西駅前交番",
+    "address": "東京都江戸川区中葛西5丁目43-21",
+    "latitude": 35.660209,
+    "longitude": 139.875667,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "上一色駐在所": {
+    "name": "上一色駐在所",
+    "address": "東京都江戸川区上一色2丁目1-2",
+    "latitude": 35.720293,
+    "longitude": 139.876953,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "菅原橋交番": {
+    "name": "菅原橋交番",
+    "address": "東京都江戸川区本一色2丁目22-15",
+    "latitude": 35.713,
+    "longitude": 139.877344,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "二枚橋交番": {
+    "name": "二枚橋交番",
+    "address": "東京都江戸川区東松本2丁目17-13",
+    "latitude": 35.719071,
+    "longitude": 139.884192,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "南小岩交番": {
+    "name": "南小岩交番",
+    "address": "東京都江戸川区南小岩2丁目15-19",
+    "latitude": 35.717683,
+    "longitude": 139.893569,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "上篠崎駐在所": {
+    "name": "上篠崎駐在所",
+    "address": "東京都江戸川区上篠崎1丁目22-28",
+    "latitude": 35.710979,
+    "longitude": 139.905443,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "鹿骨交番": {
+    "name": "鹿骨交番",
+    "address": "東京都江戸川区鹿骨1丁目59-3",
+    "latitude": 35.707081,
+    "longitude": 139.892546,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "清新町交番": {
+    "name": "清新町交番",
+    "address": "東京都江戸川区清新町2丁目8-6",
+    "latitude": 35.654151,
+    "longitude": 139.858611,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "東葛西九丁目駐在所": {
+    "name": "東葛西九丁目駐在所",
+    "address": "東京都江戸川区東葛西9丁目4-6",
+    "latitude": 35.653016,
+    "longitude": 139.885414,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "南葛西交番": {
+    "name": "南葛西交番",
+    "address": "東京都江戸川区南葛西3丁目16-9",
+    "latitude": 35.64519,
+    "longitude": 139.874933,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "臨海公園交番": {
+    "name": "臨海公園交番",
+    "address": "東京都江戸川区臨海町6丁目2-5",
+    "latitude": 35.640612,
+    "longitude": 139.864725,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩駅前交番": {
+    "name": "小岩駅前交番",
+    "address": "東京都江戸川区南小岩7丁目24-15",
+    "latitude": 35.729952,
+    "longitude": 139.885322,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "区役所本庁舎": {
+    "name": "区役所本庁舎",
+    "address": "江戸川区中央1丁目4番1号",
+    "latitude": 35.7068502,
+    "longitude": 139.8683379,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "区役所分庁舎": {
+    "name": "区役所分庁舎",
+    "address": "江戸川区中央1丁目3番17号",
+    "latitude": 35.7058694,
+    "longitude": 139.8683379,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小松川事務所": {
+    "name": "小松川事務所",
+    "address": "江戸川区平井4丁目1番1号(小松川区民館 1階)",
+    "latitude": 35.7027703,
+    "longitude": 139.8480663,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "鹿骨事務所": {
+    "name": "鹿骨事務所",
+    "address": "江戸川区鹿骨1丁目54番2号(鹿骨区民館内)",
+    "latitude": 35.7095241,
+    "longitude": 139.8896445,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "葛西事務所": {
+    "name": "葛西事務所",
+    "address": "江戸川区中葛西3丁目10番1号(葛西区民館 1階)",
+    "latitude": 35.6658653,
+    "longitude": 139.8697847,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩事務所": {
+    "name": "小岩事務所",
+    "address": "江戸川区東小岩6丁目9番14号(小岩区民館 1階)",
+    "latitude": 35.7337727,
+    "longitude": 139.8880031,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "東部区民館(東部事務所)": {
+    "name": "東部区民館(東部事務所)",
+    "address": "江戸川区東瑞江1丁目17番1号(東部区民館 1階)",
+    "latitude": 35.6898304,
+    "longitude": 139.8996738,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "区役所第二庁舎": {
+    "name": "区役所第二庁舎",
+    "address": "江戸川区中央1丁目10番5号",
+    "latitude": 35.7077139,
+    "longitude": 139.8691971,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "区役所第三庁舎(東京電力ビル1階)": {
+    "name": "区役所第三庁舎(東京電力ビル1階)",
+    "address": "江戸川区中央1丁目5番地3号",
+    "latitude": 35.707562,
+    "longitude": 139.8680449,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "福祉事務所(生活援護第二課)": {
+    "name": "福祉事務所(生活援護第二課)",
+    "address": "江戸川区東小岩6丁目9番14号",
+    "latitude": 35.7339523,
+    "longitude": 139.8879939,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "福祉事務所(生活援護第三課)": {
+    "name": "福祉事務所(生活援護第三課)",
+    "address": "江戸川区東葛西7丁目12番6号",
+    "latitude": 35.6588362,
+    "longitude": 139.8758564,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "北小岩小学校図書館サテライト": {
+    "name": "北小岩小学校図書館サテライト",
+    "address": "江戸川区北小岩2丁目15番1号",
+    "latitude": 35.7404747,
+    "longitude": 139.8856867,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "南小岩小学校図書館サテライト": {
+    "name": "南小岩小学校図書館サテライト",
+    "address": "江戸川区南小岩4丁目16番1号",
+    "latitude": 35.7229578,
+    "longitude": 139.8847804,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "上一色南小学校図書館サテライト": {
+    "name": "上一色南小学校図書館サテライト",
+    "address": "江戸川区本一色3丁目28番24号",
+    "latitude": 35.7220006,
+    "longitude": 139.8715616,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "平井小学校図書館サテライト": {
+    "name": "平井小学校図書館サテライト",
+    "address": "江戸川区平井6丁目35番1号",
+    "latitude": 35.7106625,
+    "longitude": 139.8417996,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "春江小学校図書館サテライト": {
+    "name": "春江小学校図書館サテライト",
+    "address": "江戸川区瑞江1丁目3番30号",
+    "latitude": 35.6991299,
+    "longitude": 139.8935455,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "松江第五中学校図書館サテライト": {
+    "name": "松江第五中学校図書館サテライト",
+    "address": "江戸川区一之江6丁目18番1号",
+    "latitude": 35.6888664,
+    "longitude": 139.8774423,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "船堀小学校図書館サテライト": {
+    "name": "船堀小学校図書館サテライト",
+    "address": "江戸川区船堀2丁目22番22号",
+    "latitude": 35.6825753,
+    "longitude": 139.8619598,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "第五葛西小学校図書館サテライト": {
+    "name": "第五葛西小学校図書館サテライト",
+    "address": "江戸川区北葛西2丁目13番33号",
+    "latitude": 35.6744751,
+    "longitude": 139.8560044,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "第二葛西小学校図書館サテライト": {
+    "name": "第二葛西小学校図書館サテライト",
+    "address": "江戸川区東葛西6丁目33番1号",
+    "latitude": 35.6623192,
+    "longitude": 139.8790208,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "南葛西小学校図書館サテライト": {
+    "name": "南葛西小学校図書館サテライト",
+    "address": "江戸川区南葛西5丁目10番1号",
+    "latitude": 35.6466369,
+    "longitude": 139.874938,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "オーエンススタジアム江戸川(江戸川区球場)": {
+    "name": "オーエンススタジアム江戸川(江戸川区球場)",
+    "address": "江戸川区西葛西7丁目2番1号",
+    "latitude": 35.6619331,
+    "longitude": 139.8577791,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "スピアーズえどりくフィールド(陸上競技場)": {
+    "name": "スピアーズえどりくフィールド(陸上競技場)",
+    "address": "江戸川区清新町2丁目1番1号",
+    "latitude": 35.6550761,
+    "longitude": 139.8525699,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川区文化スポーツプラザ": {
+    "name": "江戸川区文化スポーツプラザ",
+    "address": "東京都江戸川区松島2丁目16番20号",
+    "latitude": 35.7048475,
+    "longitude": 139.8611902,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "中割ひろば": {
+    "name": "中割ひろば",
+    "address": "江戸川区東葛西9丁目5番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "瑞穂の里公園": {
+    "name": "瑞穂の里公園",
+    "address": "江戸川区東瑞江3丁目43番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "仲町公園": {
+    "name": "仲町公園",
+    "address": "江戸川区東葛西6丁目12番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "中図師さくら公園": {
+    "name": "中図師さくら公園",
+    "address": "江戸川区篠崎町2丁目42番12号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江分教場の杜": {
+    "name": "一之江分教場の杜",
+    "address": "江戸川区一之江1丁目2番16号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "小松川境川親水公園": {
+    "name": "小松川境川親水公園",
+    "address": "江戸川区中央四丁目・本一色一丁目から西小松川町",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "谷河内みなみ公園": {
+    "name": "谷河内みなみ公園",
+    "address": "江戸川区瑞江1丁目30番3号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江もくれんひろば": {
+    "name": "一之江もくれんひろば",
+    "address": "江戸川区一之江3丁目2番24号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松島もみじひろば": {
+    "name": "松島もみじひろば",
+    "address": "江戸川区松島3丁目20番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松島こぶしひろば": {
+    "name": "松島こぶしひろば",
+    "address": "江戸川区松島3丁目26番9号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松島くろまつ公園": {
+    "name": "松島くろまつ公園",
+    "address": "江戸川区松島3丁目26番3号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "鹿骨あさがお公園": {
+    "name": "鹿骨あさがお公園",
+    "address": "江戸川区鹿骨6丁目8番4号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "篠田堀さくらひろば": {
+    "name": "篠田堀さくらひろば",
+    "address": "江戸川区下篠崎町15番地11号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "宿川はしどひろば": {
+    "name": "宿川はしどひろば",
+    "address": "江戸川区江戸川2丁目5番6号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "宿うめの木ひろば": {
+    "name": "宿うめの木ひろば",
+    "address": "江戸川区江戸川2丁目5番20号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "江戸川中央公園": {
+    "name": "江戸川中央公園",
+    "address": "江戸川区江戸川1丁目9番32号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "中央三丁目公園": {
+    "name": "中央三丁目公園",
+    "address": "江戸川区中央3丁目8番11号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松島ふじひろば": {
+    "name": "松島ふじひろば",
+    "address": "江戸川区松島3丁目45番7号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "長島東公園": {
+    "name": "長島東公園",
+    "address": "江戸川区東葛西5丁目47番16号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "篠崎なごみ公園": {
+    "name": "篠崎なごみ公園",
+    "address": "江戸川区篠崎町7丁目5番地",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "興宮いこいのひろば": {
+    "name": "興宮いこいのひろば",
+    "address": "江戸川区興宮町16番12号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "春江やまぼうしひろば": {
+    "name": "春江やまぼうしひろば",
+    "address": "江戸川区春江町3丁目7番5号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "春江おひさまひろば": {
+    "name": "春江おひさまひろば",
+    "address": "江戸川区春江町5丁目7番地8号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "鹿骨グリーンひろば": {
+    "name": "鹿骨グリーンひろば",
+    "address": "江戸川区鹿骨5丁目5番5号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "本一色さくら公園": {
+    "name": "本一色さくら公園",
+    "address": "江戸川区本一色3丁目25番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南小岩五丁目公園": {
+    "name": "南小岩五丁目公園",
+    "address": "江戸川区南小岩5丁目13番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "瑞江公園": {
+    "name": "瑞江公園",
+    "address": "江戸川区西瑞江3丁目1番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "五北さくら公園": {
+    "name": "五北さくら公園",
+    "address": "江戸川区大杉4丁目22番13号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "宇喜田町ひろば": {
+    "name": "宇喜田町ひろば",
+    "address": "江戸川区宇喜田町1320番地",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "左近川くろまつひろば": {
+    "name": "左近川くろまつひろば",
+    "address": "江戸川区東葛西8丁目31番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "江戸川二丁目そよかぜひろば": {
+    "name": "江戸川二丁目そよかぜひろば",
+    "address": "江戸川区江戸川2丁目25番8号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松島ふれあいひろば": {
+    "name": "松島ふれあいひろば",
+    "address": "江戸川区松島3丁目16番11号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江しいのき公園": {
+    "name": "一之江しいのき公園",
+    "address": "江戸川区一之江7丁目7番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "船堀中公園": {
+    "name": "船堀中公園",
+    "address": "江戸川区船堀2丁目8番6号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "船堀三丁目公園": {
+    "name": "船堀三丁目公園",
+    "address": "江戸川区船堀3丁目1番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "船堀南公園": {
+    "name": "船堀南公園",
+    "address": "江戸川区船堀3丁目3番7号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "宇喜田ひろば": {
+    "name": "宇喜田ひろば",
+    "address": "江戸川区北葛西2丁目3番23号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "総合レクリエーション公園(虹の広場)": {
+    "name": "総合レクリエーション公園(虹の広場)",
+    "address": "江戸川区西葛西7丁目2",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "清新町北緑地": {
+    "name": "清新町北緑地",
+    "address": "江戸川区清新町1丁目5番33号外2",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "下鎌田あじさい公園": {
+    "name": "下鎌田あじさい公園",
+    "address": "江戸川区東瑞江1丁目38番4号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "春江かおりひろば": {
+    "name": "春江かおりひろば",
+    "address": "江戸川区春江5丁目14番地",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "総合レクリエーション公園(富士公園・キャンプ場)": {
+    "name": "総合レクリエーション公園(富士公園・キャンプ場)",
+    "address": "江戸川区南葛西6丁目23",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "総合レクリエーション公園(なぎさ公園スポーツ広場)": {
+    "name": "総合レクリエーション公園(なぎさ公園スポーツ広場)",
+    "address": "江戸川区堀江町3",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "総合レクリエーション公園(ファミリースポーツ広場)": {
+    "name": "総合レクリエーション公園(ファミリースポーツ広場)",
+    "address": "江戸川区南葛西3丁目17",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "総合レクリエーション公園(南葛西少年野球広場)": {
+    "name": "総合レクリエーション公園(南葛西少年野球広場)",
+    "address": "江戸川区南葛西3丁目",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "総合レクリエーション公園(江戸川区球場)": {
+    "name": "総合レクリエーション公園(江戸川区球場)",
+    "address": "江戸川区西葛西7丁目2",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "総合レクリエーション公園(なぎさ公園・ポニーランド)": {
+    "name": "総合レクリエーション公園(なぎさ公園・ポニーランド)",
+    "address": "江戸川区堀江町3",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "総合レクリエーション公園(子供の広場)": {
+    "name": "総合レクリエーション公園(子供の広場)",
+    "address": "江戸川区西葛西6丁目11",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "総合レクリエーション公園(西葛西少年野球場)": {
+    "name": "総合レクリエーション公園(西葛西少年野球場)",
+    "address": "江戸川区西葛西7丁目2",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "総合レクリエーション公園(新田の森公園)": {
+    "name": "総合レクリエーション公園(新田の森公園)",
+    "address": "江戸川区西葛西8丁目14",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "新川千本桜": {
+    "name": "新川千本桜",
+    "address": "東京都江戸川区",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松本東公園": {
+    "name": "松本東公園",
+    "address": "江戸川区南小岩1丁目3番3号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "江戸川一丁目東公園": {
+    "name": "江戸川一丁目東公園",
+    "address": "江戸川区江戸川1丁目6番22号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "前野公園": {
+    "name": "前野公園",
+    "address": "江戸川区東篠崎2丁目1番3",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井三丁目南公園": {
+    "name": "平井三丁目南公園",
+    "address": "江戸川区平井3丁目4番60号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井二丁目公園": {
+    "name": "平井二丁目公園",
+    "address": "江戸川区平井2丁目9番19号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井六丁目西公園": {
+    "name": "平井六丁目西公園",
+    "address": "江戸川区平井6丁目1番22号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "葛西防災公園": {
+    "name": "葛西防災公園",
+    "address": "江戸川区西葛西8丁目17番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "くまの公園": {
+    "name": "くまの公園",
+    "address": "江戸川区江戸川5丁目12番4号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江なんぶひろば": {
+    "name": "一之江なんぶひろば",
+    "address": "江戸川区一之江3丁目6番17号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松江五丁目公園": {
+    "name": "松江五丁目公園",
+    "address": "江戸川区松江5丁目12番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "中葛西おひさま公園": {
+    "name": "中葛西おひさま公園",
+    "address": "江戸川区中葛西8丁目6番34号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "大島小松川公園(季節の広場)": {
+    "name": "大島小松川公園(季節の広場)",
+    "address": "江戸川区小松川一丁目",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "大島小松川公園(風の広場)": {
+    "name": "大島小松川公園(風の広場)",
+    "address": "江戸川区小松川一丁目",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "総合レクリエーション公園(新田はらっぱ公園)": {
+    "name": "総合レクリエーション公園(新田はらっぱ公園)",
+    "address": "江戸川区西葛西8丁目17番",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "みずえの森公園": {
+    "name": "みずえの森公園",
+    "address": "江戸川区瑞江4丁目29番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "江上しらさぎ公園": {
+    "name": "江上しらさぎ公園",
+    "address": "江戸川区西一之江2丁目1番5号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "北小岩四丁目公園": {
+    "name": "北小岩四丁目公園",
+    "address": "江戸川区北小岩4丁目20番4号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江三丁目南公園": {
+    "name": "一之江三丁目南公園",
+    "address": "江戸川区一之江3丁目9番8号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "二之江ひまわり公園": {
+    "name": "二之江ひまわり公園",
+    "address": "江戸川区春江町5丁目27番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松江五丁目第二ひろば": {
+    "name": "松江五丁目第二ひろば",
+    "address": "江戸川区松江5丁目13番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江六丁目ひろば": {
+    "name": "一之江六丁目ひろば",
+    "address": "江戸川区一之江6丁目9番33号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西小松川ひろば": {
+    "name": "西小松川ひろば",
+    "address": "江戸川区西小松川町25番地3号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井四丁目けやき公園": {
+    "name": "平井四丁目けやき公園",
+    "address": "江戸川区平井4丁目20番27号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "船堀七丁目ひろば": {
+    "name": "船堀七丁目ひろば",
+    "address": "江戸川区船堀7丁目2番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井わかばと公園": {
+    "name": "平井わかばと公園",
+    "address": "江戸川区平井6丁目5番20号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "中葛西あおぞら公園": {
+    "name": "中葛西あおぞら公園",
+    "address": "江戸川区中葛西8丁目17番6号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "篠崎仲町公園": {
+    "name": "篠崎仲町公園",
+    "address": "江戸川区篠崎町2丁目21番16号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "春江三丁目ひろば": {
+    "name": "春江三丁目ひろば",
+    "address": "江戸川区春江町3丁目10番12号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "春江五丁目南公園": {
+    "name": "春江五丁目南公園",
+    "address": "江戸川区春江町5丁目15番",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "瑞江すずかぜ公園": {
+    "name": "瑞江すずかぜ公園",
+    "address": "江戸川区春江町3丁目3番12号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "江戸川二丁目広場": {
+    "name": "江戸川二丁目広場",
+    "address": "江戸川区江戸川2丁目29番4号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西瑞江ふれあい広場": {
+    "name": "西瑞江ふれあい広場",
+    "address": "江戸川区西瑞江4丁目15番先",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東部交通公園": {
+    "name": "東部交通公園",
+    "address": "江戸川区江戸川2丁目28番地1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "江戸川一丁目東ひろば": {
+    "name": "江戸川一丁目東ひろば",
+    "address": "江戸川区江戸川1丁目24番30号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小岩あかまつ公園": {
+    "name": "東小岩あかまつ公園",
+    "address": "江戸川区東小岩1丁目23番17号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "片山公園": {
+    "name": "片山公園",
+    "address": "江戸川区南小岩8丁目8番25号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "江戸川一丁目南公園": {
+    "name": "江戸川一丁目南公園",
+    "address": "江戸川区江戸川1丁目8番5号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "二之江なのはな公園": {
+    "name": "二之江なのはな公園",
+    "address": "江戸川区春江町5丁目5番6号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小岩一丁目公園": {
+    "name": "東小岩一丁目公園",
+    "address": "江戸川区東小岩1丁目20番33号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "二之江ひまわりひろば": {
+    "name": "二之江ひまわりひろば",
+    "address": "江戸川区春江町5丁目30番18号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "片山こぶしひろば": {
+    "name": "片山こぶしひろば",
+    "address": "江戸川区南小岩8丁目3番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "下篠崎ふれあい公園": {
+    "name": "下篠崎ふれあい公園",
+    "address": "江戸川区篠崎町4丁目15番28号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松本二丁目なかよし公園": {
+    "name": "松本二丁目なかよし公園",
+    "address": "江戸川区松本2丁目21番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "春江ゆりのきひろば": {
+    "name": "春江ゆりのきひろば",
+    "address": "東京都江戸川区春江町5丁目15番",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "鹿骨四丁目ひろば": {
+    "name": "鹿骨四丁目ひろば",
+    "address": "東京都江戸川区鹿骨4丁目12番14号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "篠崎本郷公園": {
+    "name": "篠崎本郷公園",
+    "address": "東京都江戸川区篠崎町1丁目32番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東篠崎公園": {
+    "name": "東篠崎公園",
+    "address": "江戸川区東篠崎1丁目7番40号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "北篠崎二丁目公園": {
+    "name": "北篠崎二丁目公園",
+    "address": "江戸川区北篠崎2丁目28番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江馬場公園": {
+    "name": "一之江馬場公園",
+    "address": "東京都江戸川区一之江4丁目7番7号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "北小岩かえで公園": {
+    "name": "北小岩かえで公園",
+    "address": "江戸川区北小岩6丁目41番7号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "北小岩いこいのひろば": {
+    "name": "北小岩いこいのひろば",
+    "address": "江戸川区北小岩6丁目22番14号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南小岩かおり公園": {
+    "name": "南小岩かおり公園",
+    "address": "江戸川区南小岩1丁目12番8号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南小岩ふれあい公園": {
+    "name": "南小岩ふれあい公園",
+    "address": "江戸川区南小岩1丁目6番24号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江抹香亭(一之江境川親水公園)": {
+    "name": "一之江抹香亭(一之江境川親水公園)",
+    "address": "江戸川区一之江5丁目13番16号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "興宮なかよし公園": {
+    "name": "興宮なかよし公園",
+    "address": "江戸川区興宮町23丁目12番",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "小岩公園(甲和亭)": {
+    "name": "小岩公園(甲和亭)",
+    "address": "江戸川区北小岩6丁目43番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "北小岩七丁目公園": {
+    "name": "北小岩七丁目公園",
+    "address": "江戸川区北小岩7丁目16番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "篠崎緑地": {
+    "name": "篠崎緑地",
+    "address": "東京都江戸川区北篠崎1-9先から篠崎町3-12先(江戸川河川敷)",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西小岩公園": {
+    "name": "西小岩公園",
+    "address": "江戸川区西小岩4丁目13番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "小岩の森公園": {
+    "name": "小岩の森公園",
+    "address": "江戸川区北小岩3丁目20番3号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井七丁目北公園": {
+    "name": "平井七丁目北公園",
+    "address": "江戸川区平井7丁目8番6号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "なかよし公園": {
+    "name": "なかよし公園",
+    "address": "江戸川区南小岩8丁目19番7号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井さくら公園": {
+    "name": "平井さくら公園",
+    "address": "江戸川区平井7丁目18番29号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "うさぎのひろば": {
+    "name": "うさぎのひろば",
+    "address": "江戸川区南小岩8丁目22番5号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "かるがもひろば": {
+    "name": "かるがもひろば",
+    "address": "江戸川区南小岩7丁目16番6号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井七丁目公園": {
+    "name": "平井七丁目公園",
+    "address": "江戸川区平井7丁目17番19号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西小岩一丁目公園": {
+    "name": "西小岩一丁目公園",
+    "address": "江戸川区西小岩1丁目2番5号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "たつのこひろば": {
+    "name": "たつのこひろば",
+    "address": "江戸川区南小岩7丁目6番8号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小岩二丁目公園": {
+    "name": "東小岩二丁目公園",
+    "address": "江戸川区東小岩2丁目1番14号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松本公園": {
+    "name": "松本公園",
+    "address": "江戸川区東松本1丁目5番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南小岩二丁目公園": {
+    "name": "南小岩二丁目公園",
+    "address": "江戸川区南小岩2丁目4番35号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小岩かぶとむし公園": {
+    "name": "東小岩かぶとむし公園",
+    "address": "江戸川区東小岩1丁目20番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "鹿骨北公園": {
+    "name": "鹿骨北公園",
+    "address": "江戸川区鹿骨4丁目14番5号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "葛西臨海・海浜公園": {
+    "name": "葛西臨海・海浜公園",
+    "address": "江戸川区臨海町6丁目地内",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "宇喜田公園": {
+    "name": "宇喜田公園",
+    "address": "江戸川区北葛西3丁目・宇喜田町",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "小岩緑地": {
+    "name": "小岩緑地",
+    "address": "江戸川区北小岩8丁目23番先から北小岩4丁目37番地先(江戸川河川敷)",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "おさるのひろば": {
+    "name": "おさるのひろば",
+    "address": "江戸川区南小岩8丁目24番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "新中川左岸緑地": {
+    "name": "新中川左岸緑地",
+    "address": "江戸川区西小岩2丁目4番先から春江町2丁目1番先まで(新中川河川敷)",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "鹿骨四丁目公園": {
+    "name": "鹿骨四丁目公園",
+    "address": "江戸川区鹿骨4丁目8番19号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井運動公園": {
+    "name": "平井運動公園",
+    "address": "江戸川区平井7丁目34番先から平井5丁目56番先(荒川河川敷)",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "鹿骨花公園": {
+    "name": "鹿骨花公園",
+    "address": "江戸川区鹿骨5丁目12番7号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井四丁目公園": {
+    "name": "平井四丁目公園",
+    "address": "江戸川区平井4丁目32番17号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井七丁目北部緑地": {
+    "name": "平井七丁目北部緑地",
+    "address": "江戸川区平井7丁目34番37号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "逆井公園": {
+    "name": "逆井公園",
+    "address": "江戸川区平井1丁目24番6号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井公園": {
+    "name": "平井公園",
+    "address": "江戸川区平井2丁目16番8号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "春江の森公園": {
+    "name": "春江の森公園",
+    "address": "江戸川区瑞江1丁目15番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "小松川運動公園": {
+    "name": "小松川運動公園",
+    "address": "江戸川区平井4丁目32番先から小松川4丁目70番地先",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "小松川なかよし緑地": {
+    "name": "小松川なかよし緑地",
+    "address": "江戸川区小松川3丁目7番1先",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "小松川さくら公園": {
+    "name": "小松川さくら公園",
+    "address": "江戸川区小松川3丁目6番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "上篠崎四丁目公園": {
+    "name": "上篠崎四丁目公園",
+    "address": "江戸川区上篠崎4丁目28番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "篠崎二丁目公園": {
+    "name": "篠崎二丁目公園",
+    "address": "江戸川区篠崎町2丁目15番17号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "鹿骨さくら公園": {
+    "name": "鹿骨さくら公園",
+    "address": "江戸川区鹿骨1丁目45番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "高田公園": {
+    "name": "高田公園",
+    "address": "江戸川区新堀2丁目20番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "鹿骨一丁目公園": {
+    "name": "鹿骨一丁目公園",
+    "address": "江戸川区鹿骨1丁目6番4号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "中篠崎公園": {
+    "name": "中篠崎公園",
+    "address": "江戸川区篠崎町3丁目12番21号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "篠崎五丁目公園": {
+    "name": "篠崎五丁目公園",
+    "address": "江戸川区篠崎町5丁目13番23号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "春江公園": {
+    "name": "春江公園",
+    "address": "江戸川区春江町2丁目28番8号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "春江ツバキ公園": {
+    "name": "春江ツバキ公園",
+    "address": "江戸川区春江町2丁目14番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "春江二丁目公園": {
+    "name": "春江二丁目公園",
+    "address": "江戸川区春江町2丁目21番8号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "弥生公園": {
+    "name": "弥生公園",
+    "address": "江戸川区春江町2丁目42番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "篠崎六丁目公園": {
+    "name": "篠崎六丁目公園",
+    "address": "江戸川区篠崎町6丁目20番8号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井三丁目公園": {
+    "name": "平井三丁目公園",
+    "address": "江戸川区平井3丁目4番20号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "小松川たんぽぽ公園": {
+    "name": "小松川たんぽぽ公園",
+    "address": "江戸川区小松川3丁目10番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "小松川ゆきやなぎ公園": {
+    "name": "小松川ゆきやなぎ公園",
+    "address": "江戸川区小松川2丁目8番11号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "みずえ中央公園": {
+    "name": "みずえ中央公園",
+    "address": "江戸川区瑞江2丁目40番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "小松川千本桜": {
+    "name": "小松川千本桜",
+    "address": "江戸川区小松川3丁目13先から小松川1丁目1先",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南篠崎つつじ公園": {
+    "name": "南篠崎つつじ公園",
+    "address": "江戸川区南篠崎町3丁目30番8号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西船堀公園": {
+    "name": "西船堀公園",
+    "address": "江戸川区船堀2丁目7番14号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "椿ひがし公園": {
+    "name": "椿ひがし公園",
+    "address": "江戸川区瑞江3丁目22番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東部フレンド公園": {
+    "name": "東部フレンド公園",
+    "address": "江戸川区南篠崎町3丁目8番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "春江五丁目公園": {
+    "name": "春江五丁目公園",
+    "address": "江戸川区春江町5丁目4番3号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西瑞江公園": {
+    "name": "西瑞江公園",
+    "address": "江戸川区西瑞江4丁目26番8号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西瑞江五丁目公園": {
+    "name": "西瑞江五丁目公園",
+    "address": "江戸川区西瑞江5丁目12番8号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "古川けやき公園": {
+    "name": "古川けやき公園",
+    "address": "江戸川区江戸川6丁目7番13号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "江戸川五丁目公園": {
+    "name": "江戸川五丁目公園",
+    "address": "江戸川区江戸川5丁目40番4号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "宇喜田さくら公園": {
+    "name": "宇喜田さくら公園",
+    "address": "江戸川区北葛西5丁目20番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "宇喜田中央公園": {
+    "name": "宇喜田中央公園",
+    "address": "江戸川区北葛西4丁目15番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "宇喜田東公園": {
+    "name": "宇喜田東公園",
+    "address": "江戸川区中葛西1丁目25番1号外2",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南篠崎さくら公園": {
+    "name": "南篠崎さくら公園",
+    "address": "江戸川区南篠崎町2丁目47番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "ふれあいの森宇喜田公園": {
+    "name": "ふれあいの森宇喜田公園",
+    "address": "江戸川区北葛西3丁目5番15号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "小島公園": {
+    "name": "小島公園",
+    "address": "江戸川区西葛西2丁目7番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南篠崎第2公園": {
+    "name": "南篠崎第2公園",
+    "address": "江戸川区南篠崎町5丁目8番16号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "五之割公園": {
+    "name": "五之割公園",
+    "address": "江戸川区西葛西3丁目21番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南篠崎たいよう公園": {
+    "name": "南篠崎たいよう公園",
+    "address": "江戸川区南篠崎町2丁目27番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "馬頭公園": {
+    "name": "馬頭公園",
+    "address": "江戸川区中葛西4丁目17番1",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "滝野公園": {
+    "name": "滝野公園",
+    "address": "江戸川区中葛西3丁目22番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "長島一号公園": {
+    "name": "長島一号公園",
+    "address": "江戸川区中葛西3丁目21番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東部公園": {
+    "name": "東部公園",
+    "address": "江戸川区東瑞江1丁目18番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "新川休養公園": {
+    "name": "新川休養公園",
+    "address": "江戸川区北葛西1丁目21番4号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南篠崎たぶのき公園": {
+    "name": "南篠崎たぶのき公園",
+    "address": "江戸川区南篠崎町2丁目36番7号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "船堀スポーツ公園": {
+    "name": "船堀スポーツ公園",
+    "address": "江戸川区船堀6丁目6番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "二之江さくら公園": {
+    "name": "二之江さくら公園",
+    "address": "江戸川区二之江町1371番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "宇喜田第一公園": {
+    "name": "宇喜田第一公園",
+    "address": "江戸川区宇喜田町1433番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南篠崎公園": {
+    "name": "南篠崎公園",
+    "address": "江戸川区南篠崎町5丁目11番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "二反割公園": {
+    "name": "二反割公園",
+    "address": "江戸川区中葛西4丁目11番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "下鎌田へび土手公園": {
+    "name": "下鎌田へび土手公園",
+    "address": "江戸川区東瑞江1丁目38番23号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "葛西東公園": {
+    "name": "葛西東公園",
+    "address": "江戸川区東葛西5丁目26番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東葛西四丁目公園": {
+    "name": "東葛西四丁目公園",
+    "address": "江戸川区東葛西4丁目26番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "雷(いかづち)公園": {
+    "name": "雷(いかづち)公園",
+    "address": "江戸川区東葛西9丁目21番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東葛西コミュニティ公園": {
+    "name": "東葛西コミュニティ公園",
+    "address": "江戸川区東葛西8丁目22番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "なぎさ和楽公園": {
+    "name": "なぎさ和楽公園",
+    "address": "江戸川区西葛西8丁目1番11号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "瑞江緑地": {
+    "name": "瑞江緑地",
+    "address": "江戸川区春江町3丁目11先から春江町3丁目1先",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "下鎌田さくら公園": {
+    "name": "下鎌田さくら公園",
+    "address": "江戸川区東瑞江2丁目6番15号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "かもめ公園": {
+    "name": "かもめ公園",
+    "address": "江戸川区清新町2丁目5番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "さざなみ公園": {
+    "name": "さざなみ公園",
+    "address": "江戸川区清新町2丁目8番5号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "宿なかよし公園": {
+    "name": "宿なかよし公園",
+    "address": "江戸川区江戸川2丁目17番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東葛西さくら公園": {
+    "name": "東葛西さくら公園",
+    "address": "江戸川区東葛西4丁目10番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西瑞江みのり公園": {
+    "name": "西瑞江みのり公園",
+    "address": "江戸川区西瑞江3丁目10番12号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東葛西けやき公園": {
+    "name": "東葛西けやき公園",
+    "address": "江戸川区東葛西6丁目32番8号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "前津公園": {
+    "name": "前津公園",
+    "address": "江戸川区東葛西4丁目48番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東葛西どんぐり公園": {
+    "name": "東葛西どんぐり公園",
+    "address": "江戸川区東葛西9丁目7番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南葛西二丁目公園": {
+    "name": "南葛西二丁目公園",
+    "address": "江戸川区南葛西2丁目10番13号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "江戸川一丁目公園": {
+    "name": "江戸川一丁目公園",
+    "address": "江戸川区江戸川1丁目30番18号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "やまびこ公園": {
+    "name": "やまびこ公園",
+    "address": "江戸川区清新町1丁目1番39号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "くつろぎの家公園": {
+    "name": "くつろぎの家公園",
+    "address": "江戸川区江戸川2丁目38番11号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "興宮公園": {
+    "name": "興宮公園",
+    "address": "江戸川区興宮町14丁目15番地",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "わかくさ公園": {
+    "name": "わかくさ公園",
+    "address": "江戸川区清新町1丁目4番18号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "本一色公園": {
+    "name": "本一色公園",
+    "address": "江戸川区本一色3丁目30番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "清新町緑地": {
+    "name": "清新町緑地",
+    "address": "江戸川区清新町1丁目5番21号外2",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "本一色マロニエ公園": {
+    "name": "本一色マロニエ公園",
+    "address": "江戸川区本一色3丁目9番3号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "本一色三丁目公園": {
+    "name": "本一色三丁目公園",
+    "address": "江戸川区本一色3丁目17番20号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南葛西向辰公園": {
+    "name": "南葛西向辰公園",
+    "address": "江戸川区南葛西4丁目22番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "新田公園": {
+    "name": "新田公園",
+    "address": "江戸川区中葛西7丁目24番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "中央森林公園": {
+    "name": "中央森林公園",
+    "address": "江戸川区中央4丁目18番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "臨海町四丁目緑地": {
+    "name": "臨海町四丁目緑地",
+    "address": "江戸川区臨海町4丁目1番4号外3",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "新中川右岸緑地": {
+    "name": "新中川右岸緑地",
+    "address": "江戸川区上一色3丁目30番先から一之江1丁目19番先まで(新中川河川敷)",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南葛西六丁目公園": {
+    "name": "南葛西六丁目公園",
+    "address": "江戸川区南葛西6丁目13番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南葛西五丁目公園": {
+    "name": "南葛西五丁目公園",
+    "address": "江戸川区南葛西5丁目19番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東葛西スポーツ公園": {
+    "name": "東葛西スポーツ公園",
+    "address": "江戸川区東葛西9丁目2番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "総合レクリエーション公園(フラワーガーデン)": {
+    "name": "総合レクリエーション公園(フラワーガーデン)",
+    "address": "江戸川区南葛西4丁目15",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松本ふじの花公園": {
+    "name": "松本ふじの花公園",
+    "address": "江戸川区松本2丁目11番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松島四丁目公園": {
+    "name": "松島四丁目公園",
+    "address": "江戸川区松島4丁目26番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松島三丁目公園": {
+    "name": "松島三丁目公園",
+    "address": "江戸川区松島3丁目23番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松島二丁目公園": {
+    "name": "松島二丁目公園",
+    "address": "江戸川区松島2丁目30番20号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松島二丁目第二公園": {
+    "name": "松島二丁目第二公園",
+    "address": "江戸川区松島2丁目21番11号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "文化センター公園": {
+    "name": "文化センター公園",
+    "address": "江戸川区中央4丁目23番16号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "桑川公園": {
+    "name": "桑川公園",
+    "address": "江戸川区東葛西1丁目27番5号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "中央一丁目東公園": {
+    "name": "中央一丁目東公園",
+    "address": "江戸川区中央1丁目26番16号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "大杉公園": {
+    "name": "大杉公園",
+    "address": "江戸川区大杉1丁目22番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "大杉五丁目公園": {
+    "name": "大杉五丁目公園",
+    "address": "江戸川区大杉5丁目29番14号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "大杉一丁目公園": {
+    "name": "大杉一丁目公園",
+    "address": "江戸川区大杉1丁目11番9号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "中央一丁目公園": {
+    "name": "中央一丁目公園",
+    "address": "江戸川区中央1丁目13番17号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小松川公園": {
+    "name": "東小松川公園",
+    "address": "江戸川区松島1丁目37番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江フレンド公園": {
+    "name": "一之江フレンド公園",
+    "address": "江戸川区一之江7丁目42番6号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小松川東公園": {
+    "name": "東小松川東公園",
+    "address": "江戸川区東小松川2丁目11番5号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "中央二丁目公園": {
+    "name": "中央二丁目公園",
+    "address": "江戸川区中央2丁目17番16号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "宇喜田川公園": {
+    "name": "宇喜田川公園",
+    "address": "江戸川区北葛西1丁目5番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江一丁目公園": {
+    "name": "一之江一丁目公園",
+    "address": "江戸川区一之江1丁目6番18号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江さくら公園": {
+    "name": "一之江さくら公園",
+    "address": "江戸川区一之江1丁目4番24号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松江一丁目公園": {
+    "name": "松江一丁目公園",
+    "address": "江戸川区松江1丁目3番18号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江三丁目公園": {
+    "name": "一之江三丁目公園",
+    "address": "江戸川区一之江3丁目27番14号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江二丁目公園": {
+    "name": "一之江二丁目公園",
+    "address": "江戸川区一之江2丁目20番16号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "中央はなみずき公園": {
+    "name": "中央はなみずき公園",
+    "address": "江戸川区一之江4丁目6番18号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小松川二丁目公園": {
+    "name": "東小松川二丁目公園",
+    "address": "江戸川区東小松川2丁目29番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小松川南公園": {
+    "name": "東小松川南公園",
+    "address": "江戸川区東小松川4丁目31番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小松川スポーツ公園": {
+    "name": "東小松川スポーツ公園",
+    "address": "江戸川区東小松川4丁目48番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "船堀公園": {
+    "name": "船堀公園",
+    "address": "江戸川区船堀1丁目1番72号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松江公園": {
+    "name": "松江公園",
+    "address": "江戸川区松江7丁目24番9号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江ひだまり公園": {
+    "name": "一之江ひだまり公園",
+    "address": "江戸川区一之江7丁目69番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "八石公園": {
+    "name": "八石公園",
+    "address": "江戸川区春江町1丁目3番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南篠崎五丁目公園": {
+    "name": "南篠崎五丁目公園",
+    "address": "江戸川区南篠崎町5丁目13番40号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "新堀庭園": {
+    "name": "新堀庭園",
+    "address": "江戸川区新堀1丁目10番9号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "鹿骨二丁目公園": {
+    "name": "鹿骨二丁目公園",
+    "address": "江戸川区鹿骨2丁目32番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西一之江四丁目公園": {
+    "name": "西一之江四丁目公園",
+    "address": "江戸川区西一之江4丁目1番3号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "瀬戸口公園": {
+    "name": "瀬戸口公園",
+    "address": "江戸川区新堀1丁目5番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "新堀一丁目公園": {
+    "name": "新堀一丁目公園",
+    "address": "江戸川区新堀1丁目20番4号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "新堀しゃくやく公園": {
+    "name": "新堀しゃくやく公園",
+    "address": "江戸川区新堀2丁目29番8号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "今井児童交通公園": {
+    "name": "今井児童交通公園",
+    "address": "江戸川区江戸川4丁目10番5号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "穀倉公園": {
+    "name": "穀倉公園",
+    "address": "江戸川区新堀1丁目1番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江緑地": {
+    "name": "一之江緑地",
+    "address": "江戸川区一之江3-27先から一之江3-4先(新中川河川敷)",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "大杉三丁目公園": {
+    "name": "大杉三丁目公園",
+    "address": "江戸川区大杉3丁目22番8号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江ももこの郷": {
+    "name": "一之江ももこの郷",
+    "address": "江戸川区一之江5丁目7番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "まつしまガーデン": {
+    "name": "まつしまガーデン",
+    "address": "江戸川区松島4丁目25番7号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南小岩いろどり公園": {
+    "name": "南小岩いろどり公園",
+    "address": "江戸川区南小岩2丁目18番3号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "えどがわ金魚公園": {
+    "name": "えどがわ金魚公園",
+    "address": "江戸川区春江町5丁目26番",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "総合レクリエーション公園(よい子の広場)": {
+    "name": "総合レクリエーション公園(よい子の広場)",
+    "address": "江戸川区南葛西3丁目",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "総合レクリエーション公園(自由広場)": {
+    "name": "総合レクリエーション公園(自由広場)",
+    "address": "江戸川区西葛西八丁目",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "上一色もみじ公園": {
+    "name": "上一色もみじ公園",
+    "address": "東京都江戸川区上一色一丁目5-17",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "いちのえ四季の庭": {
+    "name": "いちのえ四季の庭",
+    "address": "東京都江戸川区一之江四丁目6-10",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "鹿本あじさい公園": {
+    "name": "鹿本あじさい公園",
+    "address": "東京都江戸川区東松本一丁目10-1",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "船堀四丁目暫定広場": {
+    "name": "船堀四丁目暫定広場",
+    "address": "東京都江戸川区船堀四丁目6-10",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江はこにわひろば": {
+    "name": "一之江はこにわひろば",
+    "address": "東京都江戸川区一之江4-4-7",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "北小岩八丁目北公園": {
+    "name": "北小岩八丁目北公園",
+    "address": "江戸川区北小岩8丁目13番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "うさぎ公園": {
+    "name": "うさぎ公園",
+    "address": "江戸川区東小岩6丁目3番7号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "鹿骨町公園": {
+    "name": "鹿骨町公園",
+    "address": "江戸川区鹿骨3丁目19番11号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "鹿骨三丁目公園": {
+    "name": "鹿骨三丁目公園",
+    "address": "江戸川区鹿骨3丁目13番3号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "鹿骨一丁目第二公園": {
+    "name": "鹿骨一丁目第二公園",
+    "address": "江戸川区鹿骨1丁目24番4号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "りんどう公園": {
+    "name": "りんどう公園",
+    "address": "江戸川区瑞江3丁目42番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "当代橋公園": {
+    "name": "当代橋公園",
+    "address": "江戸川区江戸川3丁目10番地先",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "江戸川三丁目第二公園": {
+    "name": "江戸川三丁目第二公園",
+    "address": "江戸川区江戸川3丁目28番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "江戸川三丁目公園": {
+    "name": "江戸川三丁目公園",
+    "address": "江戸川区江戸川3丁目24番地",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "今井北公園": {
+    "name": "今井北公園",
+    "address": "江戸川区江戸川3丁目49番地",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松島二丁目第三公園": {
+    "name": "松島二丁目第三公園",
+    "address": "江戸川区松島2丁目2番15号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松島一丁目公園": {
+    "name": "松島一丁目公園",
+    "address": "江戸川区松島1丁目34番20号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "五分一公園": {
+    "name": "五分一公園",
+    "address": "江戸川区松島1丁目9番22号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南松島公園": {
+    "name": "南松島公園",
+    "address": "江戸川区松島1丁目12番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "ちゅーりっぷ公園": {
+    "name": "ちゅーりっぷ公園",
+    "address": "江戸川区西一之江4丁目12番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "ろばさん公園": {
+    "name": "ろばさん公園",
+    "address": "江戸川区西一之江4丁目12番5号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "こぐま公園": {
+    "name": "こぐま公園",
+    "address": "江戸川区松江2丁目7番12号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "こすずめ公園": {
+    "name": "こすずめ公園",
+    "address": "江戸川区松江1丁目14番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "中葛西八丁目公園": {
+    "name": "中葛西八丁目公園",
+    "address": "江戸川区中葛西8丁目13番11号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "みしま児童遊園": {
+    "name": "みしま児童遊園",
+    "address": "江戸川区松江6丁目10番12号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "上小岩せせらぎ公園": {
+    "name": "上小岩せせらぎ公園",
+    "address": "江戸川区北小岩6丁目52番7号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "北小岩松の木児童遊園": {
+    "name": "北小岩松の木児童遊園",
+    "address": "江戸川区北小岩4丁目23番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "北小岩四丁目児童遊園": {
+    "name": "北小岩四丁目児童遊園",
+    "address": "江戸川区北小岩4丁目27番16号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "北小岩二丁目第二児童遊園": {
+    "name": "北小岩二丁目第二児童遊園",
+    "address": "江戸川区北小岩2丁目14番14号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西小岩五丁目児童遊園": {
+    "name": "西小岩五丁目児童遊園",
+    "address": "江戸川区西小岩5丁目1番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "北小岩五丁目児童遊園": {
+    "name": "北小岩五丁目児童遊園",
+    "address": "江戸川区北小岩5丁目36番13号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "北小岩一丁目児童遊園": {
+    "name": "北小岩一丁目児童遊園",
+    "address": "江戸川区北小岩1丁目14番12号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "くじら児童遊園": {
+    "name": "くじら児童遊園",
+    "address": "江戸川区東小岩6丁目22番7号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "ふくろう児童遊園": {
+    "name": "ふくろう児童遊園",
+    "address": "江戸川区東小岩6丁目14番4号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西小岩一丁目児童遊園": {
+    "name": "西小岩一丁目児童遊園",
+    "address": "江戸川区西小岩1丁目19番26号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西小岩二丁目児童遊園": {
+    "name": "西小岩二丁目児童遊園",
+    "address": "江戸川区西小岩2丁目19番23号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "こだぬき児童遊園": {
+    "name": "こだぬき児童遊園",
+    "address": "江戸川区南小岩6丁目5番6号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南小岩六丁目第二児童遊園": {
+    "name": "南小岩六丁目第二児童遊園",
+    "address": "江戸川区南小岩6丁目5番16号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南小岩六丁目児童遊園": {
+    "name": "南小岩六丁目児童遊園",
+    "address": "江戸川区南小岩6丁目16番27号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "駅みなみ児童遊園": {
+    "name": "駅みなみ児童遊園",
+    "address": "江戸川区南小岩7丁目15番17号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小岩五丁目児童遊園": {
+    "name": "東小岩五丁目児童遊園",
+    "address": "江戸川区東小岩5丁目25番7号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "北小岩六丁目第二児童遊園": {
+    "name": "北小岩六丁目第二児童遊園",
+    "address": "江戸川区北小岩6丁目35番7号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "北小岩七丁目児童遊園": {
+    "name": "北小岩七丁目児童遊園",
+    "address": "江戸川区北小岩7丁目28番19号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "北小岩コスモス児童遊園": {
+    "name": "北小岩コスモス児童遊園",
+    "address": "江戸川区北小岩2丁目4番15号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "北小岩二丁目第三児童遊園": {
+    "name": "北小岩二丁目第三児童遊園",
+    "address": "江戸川区北小岩2丁目14番24号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西小岩四丁目児童遊園": {
+    "name": "西小岩四丁目児童遊園",
+    "address": "江戸川区西小岩4丁目5番17号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西小岩三丁目児童遊園": {
+    "name": "西小岩三丁目児童遊園",
+    "address": "江戸川区西小岩3丁目36番19号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小岩滝児童遊園": {
+    "name": "東小岩滝児童遊園",
+    "address": "江戸川区東小岩5丁目8番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "下小岩花公園": {
+    "name": "下小岩花公園",
+    "address": "江戸川区南小岩7丁目38番11号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南小岩二丁目児童遊園": {
+    "name": "南小岩二丁目児童遊園",
+    "address": "江戸川区南小岩2丁目23番13号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南小岩二丁目南児童遊園": {
+    "name": "南小岩二丁目南児童遊園",
+    "address": "江戸川区南小岩2丁目19番8号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南小岩四丁目北公園": {
+    "name": "南小岩四丁目北公園",
+    "address": "江戸川区南小岩4丁目10番21号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南小岩二丁目第三児童遊園": {
+    "name": "南小岩二丁目第三児童遊園",
+    "address": "江戸川区南小岩2丁目6番14号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松本南児童遊園": {
+    "name": "松本南児童遊園",
+    "address": "江戸川区東松本1丁目12番9号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "鹿骨五丁目児童遊園": {
+    "name": "鹿骨五丁目児童遊園",
+    "address": "江戸川区鹿骨5丁目34番16号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小岩三丁目児童遊園": {
+    "name": "東小岩三丁目児童遊園",
+    "address": "江戸川区東小岩3丁目3番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小岩すぎの子児童遊園": {
+    "name": "東小岩すぎの子児童遊園",
+    "address": "江戸川区東小岩4丁目27番8号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小岩四丁目児童遊園": {
+    "name": "東小岩四丁目児童遊園",
+    "address": "江戸川区東小岩4丁目17番13号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南小岩七丁目南公園": {
+    "name": "南小岩七丁目南公園",
+    "address": "江戸川区南小岩7丁目1番26号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南小岩三丁目第二公園": {
+    "name": "南小岩三丁目第二公園",
+    "address": "江戸川区南小岩3丁目7番27号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南小岩三丁目公園": {
+    "name": "南小岩三丁目公園",
+    "address": "江戸川区南小岩3丁目15番3号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南小岩三丁目東児童遊園": {
+    "name": "南小岩三丁目東児童遊園",
+    "address": "江戸川区南小岩3丁目25番19号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南小岩二丁目第二児童遊園": {
+    "name": "南小岩二丁目第二児童遊園",
+    "address": "江戸川区南小岩2丁目4番37号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "鹿骨東児童遊園": {
+    "name": "鹿骨東児童遊園",
+    "address": "江戸川区西篠崎2丁目22番4号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "第二椿児童遊園": {
+    "name": "第二椿児童遊園",
+    "address": "江戸川区春江町2丁目4番3号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "下篠崎第二児童遊園": {
+    "name": "下篠崎第二児童遊園",
+    "address": "江戸川区下篠崎町18番地13号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "鹿骨二丁目第二児童遊園": {
+    "name": "鹿骨二丁目第二児童遊園",
+    "address": "江戸川区鹿骨2丁目15番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "どんぐり児童遊園": {
+    "name": "どんぐり児童遊園",
+    "address": "江戸川区春江町3丁目41番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "第八水上児童遊園": {
+    "name": "第八水上児童遊園",
+    "address": "江戸川区春江町3丁目33番6号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南篠崎一丁目児童遊園": {
+    "name": "南篠崎一丁目児童遊園",
+    "address": "江戸川区南篠崎町1丁目11番6号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "春江橋児童遊園": {
+    "name": "春江橋児童遊園",
+    "address": "江戸川区春江町3丁目17番5号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "明和橋児童遊園": {
+    "name": "明和橋児童遊園",
+    "address": "江戸川区春江町3丁目1番4号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東瑞江児童遊園": {
+    "name": "東瑞江児童遊園",
+    "address": "江戸川区東瑞江2丁目12番23号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "江戸川一丁目第二児童遊園": {
+    "name": "江戸川一丁目第二児童遊園",
+    "address": "江戸川区江戸川1丁目42番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "上一色児童遊園": {
+    "name": "上一色児童遊園",
+    "address": "江戸川区上一色3丁目13番11号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "環七高架下北児童遊園": {
+    "name": "環七高架下北児童遊園",
+    "address": "江戸川区上一色3丁目3番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "本一色北児童遊園": {
+    "name": "本一色北児童遊園",
+    "address": "江戸川区本一色3丁目34番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松本第一児童遊園": {
+    "name": "松本第一児童遊園",
+    "address": "江戸川区松本1丁目37番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松本第三児童遊園": {
+    "name": "松本第三児童遊園",
+    "address": "江戸川区松本1丁目39番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松島三丁目第二児童遊園": {
+    "name": "松島三丁目第二児童遊園",
+    "address": "江戸川区松島3丁目16番17号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "みなみ児童遊園": {
+    "name": "みなみ児童遊園",
+    "address": "江戸川区松島2丁目9番14号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "諏訪児童遊園": {
+    "name": "諏訪児童遊園",
+    "address": "江戸川区西小松川町15番地13号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松江東児童遊園": {
+    "name": "松江東児童遊園",
+    "address": "江戸川区松江7丁目18番9号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松江七丁目児童遊園": {
+    "name": "松江七丁目児童遊園",
+    "address": "江戸川区松江7丁目23番21号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松江七丁目第三児童遊園": {
+    "name": "松江七丁目第三児童遊園",
+    "address": "江戸川区松江7丁目26番15号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "下篠崎児童遊園": {
+    "name": "下篠崎児童遊園",
+    "address": "江戸川区下篠崎町12番地10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "みつばち児童遊園": {
+    "name": "みつばち児童遊園",
+    "address": "江戸川区春江町3丁目40番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東篠崎第二児童遊園": {
+    "name": "東篠崎第二児童遊園",
+    "address": "江戸川区東篠崎1丁目6番9号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南篠崎児童遊園": {
+    "name": "南篠崎児童遊園",
+    "address": "江戸川区南篠崎町5丁目5番7号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南篠崎第二児童遊園": {
+    "name": "南篠崎第二児童遊園",
+    "address": "江戸川区南篠崎町5丁目4番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "江戸川一丁目児童遊園": {
+    "name": "江戸川一丁目児童遊園",
+    "address": "江戸川区江戸川1丁目35番9号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西瑞江三丁目第三児童遊園": {
+    "name": "西瑞江三丁目第三児童遊園",
+    "address": "江戸川区西瑞江3丁目31番5号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "第二江戸川児童遊園": {
+    "name": "第二江戸川児童遊園",
+    "address": "江戸川区江戸川3丁目1番地",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東瑞江二丁目第二児童遊園": {
+    "name": "東瑞江二丁目第二児童遊園",
+    "address": "江戸川区東瑞江2丁目19番15号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "江戸川二丁目児童遊園": {
+    "name": "江戸川二丁目児童遊園",
+    "address": "江戸川区江戸川2丁目20番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "環七高架下南児童遊園": {
+    "name": "環七高架下南児童遊園",
+    "address": "江戸川区上一色1丁目16番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "本一色東児童遊園": {
+    "name": "本一色東児童遊園",
+    "address": "江戸川区本一色2丁目26番20号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松本第二児童遊園": {
+    "name": "松本第二児童遊園",
+    "address": "江戸川区松本1丁目38番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松本児童遊園": {
+    "name": "松本児童遊園",
+    "address": "江戸川区松本1丁目18番3号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松本西児童遊園": {
+    "name": "松本西児童遊園",
+    "address": "江戸川区松本1丁目24番7号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "本一色第六児童遊園": {
+    "name": "本一色第六児童遊園",
+    "address": "江戸川区本一色1丁目24番27号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "本一色第三児童遊園": {
+    "name": "本一色第三児童遊園",
+    "address": "江戸川区本一色1丁目12番17号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "本一色第二児童遊園": {
+    "name": "本一色第二児童遊園",
+    "address": "江戸川区本一色1丁目18番3号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "本一色児童遊園": {
+    "name": "本一色児童遊園",
+    "address": "江戸川区本一色2丁目9番5号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松本なかよし児童遊園": {
+    "name": "松本なかよし児童遊園",
+    "address": "江戸川区松本1丁目9番5号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "ひかり児童遊園": {
+    "name": "ひかり児童遊園",
+    "address": "江戸川区松島3丁目9番6号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "中央四丁目第二児童遊園": {
+    "name": "中央四丁目第二児童遊園",
+    "address": "江戸川区中央4丁目8番11号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "大杉五丁目児童遊園": {
+    "name": "大杉五丁目児童遊園",
+    "address": "江戸川区大杉5丁目12番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西小松川児童遊園": {
+    "name": "西小松川児童遊園",
+    "address": "江戸川区西小松川町35番地15号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松江一丁目児童遊園": {
+    "name": "松江一丁目児童遊園",
+    "address": "江戸川区松江1丁目11番16号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松江二丁目第二児童遊園": {
+    "name": "松江二丁目第二児童遊園",
+    "address": "江戸川区松江2丁目15番12号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江一丁目児童遊園": {
+    "name": "一之江一丁目児童遊園",
+    "address": "江戸川区一之江1丁目15番14号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松江二丁目児童遊園": {
+    "name": "松江二丁目児童遊園",
+    "address": "江戸川区松江2丁目26番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "かぶとむし児童遊園": {
+    "name": "かぶとむし児童遊園",
+    "address": "江戸川区西小松川町15丁目9番地先",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "なでしこ児童遊園": {
+    "name": "なでしこ児童遊園",
+    "address": "江戸川区西小松川町14番地11号先",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小松川二丁目西児童遊園": {
+    "name": "東小松川二丁目西児童遊園",
+    "address": "江戸川区東小松川2丁目10番19号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小松川二丁目児童遊園": {
+    "name": "東小松川二丁目児童遊園",
+    "address": "江戸川区東小松川2丁目12番13号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小松川三丁目児童遊園": {
+    "name": "東小松川三丁目児童遊園",
+    "address": "江戸川区東小松川3丁目21番4号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "船堀西児童遊園": {
+    "name": "船堀西児童遊園",
+    "address": "江戸川区船堀1丁目1番5号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "船堀一丁目児童遊園": {
+    "name": "船堀一丁目児童遊園",
+    "address": "江戸川区船堀1丁目1番14号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "しらさぎ児童遊園": {
+    "name": "しらさぎ児童遊園",
+    "address": "江戸川区船堀1丁目1番22号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "船堀五丁目児童遊園": {
+    "name": "船堀五丁目児童遊園",
+    "address": "江戸川区船堀5丁目7番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松江六丁目第二児童遊園": {
+    "name": "松江六丁目第二児童遊園",
+    "address": "江戸川区松江6丁目11番18号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "白髭児童遊園": {
+    "name": "白髭児童遊園",
+    "address": "江戸川区東小松川3丁目7番20号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小松川四丁目第二児童遊園": {
+    "name": "東小松川四丁目第二児童遊園",
+    "address": "江戸川区東小松川4丁目5番23号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小松川四丁目児童遊園": {
+    "name": "東小松川四丁目児童遊園",
+    "address": "江戸川区東小松川4丁目14番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松江七丁目第二児童遊園": {
+    "name": "松江七丁目第二児童遊園",
+    "address": "江戸川区松江7丁目27番16号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "貞明児童遊園": {
+    "name": "貞明児童遊園",
+    "address": "江戸川区松江7丁目12番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西一之江香取児童遊園": {
+    "name": "西一之江香取児童遊園",
+    "address": "江戸川区西一之江3丁目35番22号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西一之江三丁目児童遊園": {
+    "name": "西一之江三丁目児童遊園",
+    "address": "江戸川区西一之江3丁目17番12号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松江二丁目北児童遊園": {
+    "name": "松江二丁目北児童遊園",
+    "address": "江戸川区松江2丁目3番13号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松江三丁目児童遊園": {
+    "name": "松江三丁目児童遊園",
+    "address": "江戸川区松江3丁目8番6号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "船堀五丁目第二児童遊園": {
+    "name": "船堀五丁目第二児童遊園",
+    "address": "江戸川区船堀5丁目3番8号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "船堀六丁目児童遊園": {
+    "name": "船堀六丁目児童遊園",
+    "address": "江戸川区船堀6丁目5番5号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "北葛西一丁目児童遊園": {
+    "name": "北葛西一丁目児童遊園",
+    "address": "江戸川区北葛西1丁目23番32号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "船堀七丁目児童遊園": {
+    "name": "船堀七丁目児童遊園",
+    "address": "江戸川区船堀7丁目14番13号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西瑞江第二児童遊園": {
+    "name": "西瑞江第二児童遊園",
+    "address": "江戸川区西瑞江4丁目13番",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西瑞江四丁目第三児童遊園": {
+    "name": "西瑞江四丁目第三児童遊園",
+    "address": "江戸川区西瑞江4丁目25番地",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江六丁目児童遊園": {
+    "name": "一之江六丁目児童遊園",
+    "address": "江戸川区一之江6丁目8番19号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江中央児童遊園": {
+    "name": "一之江中央児童遊園",
+    "address": "江戸川区一之江7丁目20番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江天神児童遊園": {
+    "name": "一之江天神児童遊園",
+    "address": "江戸川区一之江5丁目12番30号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "にじのはし児童遊園": {
+    "name": "にじのはし児童遊園",
+    "address": "江戸川区一之江2丁目13番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江四丁目児童遊園": {
+    "name": "一之江四丁目児童遊園",
+    "address": "江戸川区一之江4丁目3番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "第四西瑞江児童遊園": {
+    "name": "第四西瑞江児童遊園",
+    "address": "江戸川区西瑞江4丁目17番地",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西瑞江四丁目第二児童遊園": {
+    "name": "西瑞江四丁目第二児童遊園",
+    "address": "江戸川区西瑞江4丁目18番地",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西瑞江四丁目児童遊園": {
+    "name": "西瑞江四丁目児童遊園",
+    "address": "江戸川区西瑞江4丁目18番地",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "下今井児童遊園": {
+    "name": "下今井児童遊園",
+    "address": "江戸川区江戸川5丁目28番地",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "新川口児童遊園": {
+    "name": "新川口児童遊園",
+    "address": "江戸川区江戸川5丁目36番地先",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "鎗前児童遊園": {
+    "name": "鎗前児童遊園",
+    "address": "江戸川区江戸川6丁目31番地",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "三角児童遊園": {
+    "name": "三角児童遊園",
+    "address": "江戸川区江戸川6丁目25番20号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "小島児童遊園": {
+    "name": "小島児童遊園",
+    "address": "江戸川区西葛西1丁目5番3号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "あすなろ児童遊園": {
+    "name": "あすなろ児童遊園",
+    "address": "江戸川区北葛西4丁目4番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "宇喜田南児童遊園": {
+    "name": "宇喜田南児童遊園",
+    "address": "江戸川区北葛西2丁目20番4号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "長島児童遊園": {
+    "name": "長島児童遊園",
+    "address": "江戸川区東葛西3丁目12番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "南葛西五丁目児童遊園": {
+    "name": "南葛西五丁目児童遊園",
+    "address": "江戸川区南葛西5丁目1番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "臨海町五丁目児童遊園": {
+    "name": "臨海町五丁目児童遊園",
+    "address": "江戸川区臨海町5丁目1番4号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "新葛西橋下児童遊園": {
+    "name": "新葛西橋下児童遊園",
+    "address": "江戸川区西葛西2丁目5番10号先",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井一丁目児童遊園": {
+    "name": "平井一丁目児童遊園",
+    "address": "江戸川区平井1丁目2番7号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井東児童遊園": {
+    "name": "平井東児童遊園",
+    "address": "江戸川区平井4丁目27番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井大橋下児童遊園": {
+    "name": "平井大橋下児童遊園",
+    "address": "江戸川区平井5丁目58番3号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "つばめ児童遊園": {
+    "name": "つばめ児童遊園",
+    "address": "江戸川区平井5丁目32番8号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井五丁目第二児童遊園": {
+    "name": "平井五丁目第二児童遊園",
+    "address": "江戸川区平井5丁目25番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "ちどり児童遊園": {
+    "name": "ちどり児童遊園",
+    "address": "江戸川区平井5丁目22番6号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "まつむし児童遊園": {
+    "name": "まつむし児童遊園",
+    "address": "江戸川区平井5丁目14番5号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井六丁目児童遊園": {
+    "name": "平井六丁目児童遊園",
+    "address": "江戸川区平井6丁目1番27号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井諏訪児童遊園": {
+    "name": "平井諏訪児童遊園",
+    "address": "江戸川区平井6丁目17番36号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "くじゃく児童遊園": {
+    "name": "くじゃく児童遊園",
+    "address": "江戸川区平井6丁目21番7号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井七丁目第二児童遊園": {
+    "name": "平井七丁目第二児童遊園",
+    "address": "江戸川区平井7丁目25番38号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "長島西児童遊園": {
+    "name": "長島西児童遊園",
+    "address": "江戸川区西葛西4丁目2番70号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西葛西四丁目児童遊園": {
+    "name": "西葛西四丁目児童遊園",
+    "address": "江戸川区西葛西4丁目1番15号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西葛西緑の丘児童遊園": {
+    "name": "西葛西緑の丘児童遊園",
+    "address": "江戸川区西葛西3丁目9番9号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "中葛西一丁目児童遊園": {
+    "name": "中葛西一丁目児童遊園",
+    "address": "江戸川区中葛西1丁目2番18号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "宇喜田第二児童遊園": {
+    "name": "宇喜田第二児童遊園",
+    "address": "江戸川区中葛西1丁目31番38号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "長島香取児童遊園": {
+    "name": "長島香取児童遊園",
+    "address": "江戸川区東葛西2丁目34番20号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "千種児童遊園": {
+    "name": "千種児童遊園",
+    "address": "江戸川区東葛西3丁目15番6号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "第二下今井児童遊園": {
+    "name": "第二下今井児童遊園",
+    "address": "江戸川区東葛西1丁目43番16号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "臨海町二丁目児童遊園": {
+    "name": "臨海町二丁目児童遊園",
+    "address": "江戸川区臨海町2丁目2番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "小松川一丁目第二児童遊園": {
+    "name": "小松川一丁目第二児童遊園",
+    "address": "江戸川区小松川1丁目7番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "小松川第二児童遊園": {
+    "name": "小松川第二児童遊園",
+    "address": "江戸川区平井1丁目11番27号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井三丁目児童遊園": {
+    "name": "平井三丁目児童遊園",
+    "address": "江戸川区平井3丁目5番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井三丁目第二児童遊園": {
+    "name": "平井三丁目第二児童遊園",
+    "address": "江戸川区平井3丁目5番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "りす児童遊園": {
+    "name": "りす児童遊園",
+    "address": "江戸川区平井6丁目59番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "中川児童遊園": {
+    "name": "中川児童遊園",
+    "address": "江戸川区平井6丁目77番6号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井七丁目児童遊園": {
+    "name": "平井七丁目児童遊園",
+    "address": "江戸川区平井7丁目18番16号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "平井七丁目第三児童遊園": {
+    "name": "平井七丁目第三児童遊園",
+    "address": "江戸川区平井7丁目3番3号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "馬頭橋児童遊園": {
+    "name": "馬頭橋児童遊園",
+    "address": "江戸川区中葛西4丁目1番21号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西葛西二丁目第二児童遊園": {
+    "name": "西葛西二丁目第二児童遊園",
+    "address": "江戸川区西葛西2丁目22番11号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西葛西二丁目児童遊園": {
+    "name": "西葛西二丁目児童遊園",
+    "address": "江戸川区西葛西2丁目15番22号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西葛西三丁目児童遊園": {
+    "name": "西葛西三丁目児童遊園",
+    "address": "江戸川区西葛西3丁目3番4号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西葛西五丁目児童遊園": {
+    "name": "西葛西五丁目児童遊園",
+    "address": "江戸川区西葛西5丁目10番26号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "清新町二丁目児童遊園": {
+    "name": "清新町二丁目児童遊園",
+    "address": "江戸川区清新町2丁目2番7号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "新田児童遊園": {
+    "name": "新田児童遊園",
+    "address": "江戸川区中葛西5丁目36番18号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "春江五丁目第二児童遊園": {
+    "name": "春江五丁目第二児童遊園",
+    "address": "江戸川区春江町5丁目9番15号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "原児童遊園": {
+    "name": "原児童遊園",
+    "address": "江戸川区松江4丁目15番19号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "桑川第二児童遊園": {
+    "name": "桑川第二児童遊園",
+    "address": "江戸川区東葛西1丁目5番3号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "中葛西五丁目第二児童遊園": {
+    "name": "中葛西五丁目第二児童遊園",
+    "address": "江戸川区中葛西5丁目11番10号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "中葛西五丁目児童遊園": {
+    "name": "中葛西五丁目児童遊園",
+    "address": "江戸川区中葛西5丁目2番11号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松島二丁目児童遊園": {
+    "name": "松島二丁目児童遊園",
+    "address": "江戸川区松島2丁目6番9号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "松江四丁目児童遊園": {
+    "name": "松江四丁目児童遊園",
+    "address": "江戸川区松江4丁目2番17号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江ゆりのき公園": {
+    "name": "一之江ゆりのき公園",
+    "address": "江戸川区一之江8丁目11番22号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西篠崎さくら公園": {
+    "name": "西篠崎さくら公園",
+    "address": "江戸川区西篠崎2丁目6番1号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "下鎌田東公園": {
+    "name": "下鎌田東公園",
+    "address": "江戸川区江戸川2丁目28番2号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "西一之江さくら公園": {
+    "name": "西一之江さくら公園",
+    "address": "江戸川区西一之江1丁目6番14号",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "一之江境川親水公園": {
+    "name": "一之江境川親水公園",
+    "address": "江戸川区一之江1丁目から船堀7丁目",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "新長島川親水公園": {
+    "name": "新長島川親水公園",
+    "address": "江戸川区清新町2丁目8番・9番・10番先",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "古川親水公園": {
+    "name": "古川親水公園",
+    "address": "江戸川区江戸川6丁目内",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "新左近川親水公園": {
+    "name": "新左近川親水公園",
+    "address": "江戸川区臨海町2丁目・3丁目地先",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_quality": "address_verified_no_coordinate"
+  },
+  "東小松川南公園じゃぶじゃぶ池": {
+    "name": "東小松川南公園じゃぶじゃぶ池",
+    "address": "江戸川区東小松川4丁目31番1号",
+    "latitude": 35.6915153,
+    "longitude": 139.8653043,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "逆井公園 じゃぶじゃぶ池": {
+    "name": "逆井公園 じゃぶじゃぶ池",
+    "address": "江戸川区平井1丁目24番6号",
+    "latitude": 35.7032248,
+    "longitude": 139.8502316,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "平井七丁目第三児童遊園 じゃぶじゃぶ池": {
+    "name": "平井七丁目第三児童遊園 じゃぶじゃぶ池",
+    "address": "江戸川区平井7丁目3番3号",
+    "latitude": 35.7148863,
+    "longitude": 139.8358651,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "フラワーガーデン じゃぶじゃぶ池": {
+    "name": "フラワーガーデン じゃぶじゃぶ池",
+    "address": "江戸川区西葛西6丁目11番から南葛西7丁目3番(総合レクリエーション公園内)",
+    "latitude": 35.6505269,
+    "longitude": 139.8731546,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "宇喜田中央公園 じゃぶじゃぶ池": {
+    "name": "宇喜田中央公園 じゃぶじゃぶ池",
+    "address": "江戸川区北葛西4丁目15番1号",
+    "latitude": 35.6707441,
+    "longitude": 139.8637887,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "葛西東公園 じゃぶじゃぶ池": {
+    "name": "葛西東公園 じゃぶじゃぶ池",
+    "address": "江戸川区東葛西5丁目26番1号",
+    "latitude": 35.6635554,
+    "longitude": 139.8766864,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "長島一号公園 じゃぶじゃぶ池": {
+    "name": "長島一号公園 じゃぶじゃぶ池",
+    "address": "江戸川区中葛西3丁目21番1号",
+    "latitude": 35.6658944,
+    "longitude": 139.8703211,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "さざなみ公園 じゃぶじゃぶ池": {
+    "name": "さざなみ公園 じゃぶじゃぶ池",
+    "address": "江戸川区清新町2丁目8番5号",
+    "latitude": 35.6580125,
+    "longitude": 139.8561658,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "西船堀公園 じゃぶじゃぶ池": {
+    "name": "西船堀公園 じゃぶじゃぶ池",
+    "address": "江戸川区船堀2丁目7番14号",
+    "latitude": 35.6829661,
+    "longitude": 139.8581365,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "北小岩六丁目第三児童遊園 じゃぶじゃぶ池": {
+    "name": "北小岩六丁目第三児童遊園 じゃぶじゃぶ池",
+    "address": "江戸川区北小岩6丁目52番7号",
+    "latitude": 35.7452897,
+    "longitude": 139.8883526,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩の森公園 じゃぶじゃぶ池": {
+    "name": "小岩の森公園 じゃぶじゃぶ池",
+    "address": "江戸川区北小岩3丁目20番3号",
+    "latitude": 35.7367626,
+    "longitude": 139.8938769,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "虹の広場": {
+    "name": "虹の広場",
+    "address": "江戸川区西葛西6丁目11番から南葛西7丁目3番(総合レクリエーション公園内)",
+    "latitude": 35.6608672,
+    "longitude": 139.8575948,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "船堀五丁目第二児童遊園 じゃぶじゃぶ池": {
+    "name": "船堀五丁目第二児童遊園 じゃぶじゃぶ池",
+    "address": "江戸川区船堀5丁目3番8号",
+    "latitude": 35.682338,
+    "longitude": 139.8692863,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "瀬戸口公園 じゃぶじゃぶ池": {
+    "name": "瀬戸口公園 じゃぶじゃぶ池",
+    "address": "江戸川区新堀1丁目5番1号",
+    "latitude": 35.7057297,
+    "longitude": 139.8853002,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩菖蒲園": {
+    "name": "小岩菖蒲園",
+    "address": "江戸川区北小岩4丁目先(江戸川河川敷内)",
+    "latitude": 35.7383449,
+    "longitude": 139.8983292,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "地下鉄博物館": {
+    "name": "地下鉄博物館",
+    "address": "江戸川区東葛西6丁目3番1号",
+    "latitude": 35.6635046,
+    "longitude": 139.874389,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "船堀シネパル": {
+    "name": "船堀シネパル",
+    "address": "江戸川区船堀4丁目1番1号(タワーホール船堀内)",
+    "latitude": 35.6841791,
+    "longitude": 139.865468,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "ダイヤと花の大観覧車": {
+    "name": "ダイヤと花の大観覧車",
+    "address": "東京都江戸川区葛西臨海・海浜公園",
+    "latitude": 35.6439758,
+    "longitude": 139.8570706,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "ポニーランドサービスセンター": {
+    "name": "ポニーランドサービスセンター",
+    "address": "江戸川区篠崎町3丁目12番17号",
+    "latitude": 35.7055992,
+    "longitude": 139.9131937,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小松川第二小学校": {
+    "name": "小松川第二小学校",
+    "address": "江戸川区小松川3丁目6番4号",
+    "latitude": 35.697159,
+    "longitude": 139.8495706,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "平井小学校": {
+    "name": "平井小学校",
+    "address": "江戸川区平井6丁目35番1号",
+    "latitude": 35.7103474,
+    "longitude": 139.842183,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "平井西小学校": {
+    "name": "平井西小学校",
+    "address": "江戸川区平井7丁目22番24号",
+    "latitude": 35.7143443,
+    "longitude": 139.8393852,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小松川小学校": {
+    "name": "小松川小学校",
+    "address": "江戸川区平井4丁目1番23号",
+    "latitude": 35.7033562,
+    "longitude": 139.847842,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "平井東小学校": {
+    "name": "平井東小学校",
+    "address": "江戸川区平井4丁目28番9号",
+    "latitude": 35.7082992,
+    "longitude": 139.8479492,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "第三松江小学校": {
+    "name": "第三松江小学校",
+    "address": "江戸川区中央4丁目13番1号",
+    "latitude": 35.7102526,
+    "longitude": 139.8674934,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "西一之江小学校": {
+    "name": "西一之江小学校",
+    "address": "江戸川区松江7丁目17番1号",
+    "latitude": 35.6896995,
+    "longitude": 139.8736655,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "西小松川小学校": {
+    "name": "西小松川小学校",
+    "address": "江戸川区松島3丁目30番6号",
+    "latitude": 35.7113938,
+    "longitude": 139.8627867,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "大杉小学校": {
+    "name": "大杉小学校",
+    "address": "江戸川区中央2丁目16番15号",
+    "latitude": 35.7057654,
+    "longitude": 139.873245,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "大杉第二小学校": {
+    "name": "大杉第二小学校",
+    "address": "江戸川区大杉3丁目11番1号",
+    "latitude": 35.7070719,
+    "longitude": 139.8816427,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "大杉東小学校": {
+    "name": "大杉東小学校",
+    "address": "江戸川区西一之江2丁目8番5号",
+    "latitude": 35.7005578,
+    "longitude": 139.8788746,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "船堀第二小学校": {
+    "name": "船堀第二小学校",
+    "address": "江戸川区船堀4丁目14番4号",
+    "latitude": 35.6832591,
+    "longitude": 139.8681292,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "葛西小学校": {
+    "name": "葛西小学校",
+    "address": "江戸川区中葛西2丁目4番3号",
+    "latitude": 35.6716052,
+    "longitude": 139.8731615,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "第二葛西小学校": {
+    "name": "第二葛西小学校",
+    "address": "江戸川区東葛西6丁目33番1号",
+    "latitude": 35.6625499,
+    "longitude": 139.8786711,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "南葛西小学校": {
+    "name": "南葛西小学校",
+    "address": "江戸川区南葛西5丁目10番1号",
+    "latitude": 35.6467096,
+    "longitude": 139.8744631,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "西葛西小学校": {
+    "name": "西葛西小学校",
+    "address": "江戸川区西葛西3丁目9番44号",
+    "latitude": 35.6681824,
+    "longitude": 139.8573543,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "臨海小学校": {
+    "name": "臨海小学校",
+    "address": "江戸川区臨海町2丁目2番11号",
+    "latitude": 35.6516132,
+    "longitude": 139.8600891,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "瑞江小学校": {
+    "name": "瑞江小学校",
+    "address": "江戸川区西瑞江3丁目39番地",
+    "latitude": 35.6854035,
+    "longitude": 139.8874487,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "春江小学校": {
+    "name": "春江小学校",
+    "address": "江戸川区瑞江1丁目3番30号",
+    "latitude": 35.6992042,
+    "longitude": 139.8940687,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "松江小学校": {
+    "name": "松江小学校",
+    "address": "江戸川区松江1丁目16番5号",
+    "latitude": 35.697689,
+    "longitude": 139.8699204,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "東小松川小学校": {
+    "name": "東小松川小学校",
+    "address": "江戸川区東小松川3丁目27番1号",
+    "latitude": 35.6927589,
+    "longitude": 139.8658341,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "船堀小学校": {
+    "name": "船堀小学校",
+    "address": "江戸川区船堀2丁目22番22号",
+    "latitude": 35.6828207,
+    "longitude": 139.8623582,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "二之江小学校": {
+    "name": "二之江小学校",
+    "address": "江戸川区江戸川6丁目44番地",
+    "latitude": 35.6758731,
+    "longitude": 139.8793346,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "二之江第二小学校": {
+    "name": "二之江第二小学校",
+    "address": "江戸川区春江町5丁目13番地",
+    "latitude": 35.6799134,
+    "longitude": 139.8767321,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "第三葛西小学校": {
+    "name": "第三葛西小学校",
+    "address": "江戸川区北葛西4丁目2番19号",
+    "latitude": 35.670717,
+    "longitude": 139.8617191,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "第四葛西小学校": {
+    "name": "第四葛西小学校",
+    "address": "江戸川区中葛西8丁目8番1号",
+    "latitude": 35.658913,
+    "longitude": 139.8708399,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "第五葛西小学校": {
+    "name": "第五葛西小学校",
+    "address": "江戸川区北葛西2丁目13番33号",
+    "latitude": 35.674883,
+    "longitude": 139.8557429,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "第六葛西小学校": {
+    "name": "第六葛西小学校",
+    "address": "江戸川区西葛西4丁目5番1号",
+    "latitude": 35.6677747,
+    "longitude": 139.8648732,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "第七葛西小学校": {
+    "name": "第七葛西小学校",
+    "address": "江戸川区西葛西7丁目8番1号",
+    "latitude": 35.6599629,
+    "longitude": 139.8595908,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "南葛西第二小学校": {
+    "name": "南葛西第二小学校",
+    "address": "江戸川区南葛西7丁目5番9号",
+    "latitude": 35.6498518,
+    "longitude": 139.8802047,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "南葛西第三小学校": {
+    "name": "南葛西第三小学校",
+    "address": "江戸川区南葛西5丁目2番1号",
+    "latitude": 35.643689,
+    "longitude": 139.8704499,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "新田小学校": {
+    "name": "新田小学校",
+    "address": "江戸川区西葛西8丁目16番1号",
+    "latitude": 35.6545383,
+    "longitude": 139.8630868,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "宇喜田小学校": {
+    "name": "宇喜田小学校",
+    "address": "江戸川区北葛西5丁目13番1号",
+    "latitude": 35.6744753,
+    "longitude": 139.8651366,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "清新第一小学校": {
+    "name": "清新第一小学校",
+    "address": "江戸川区清新町1丁目4番19号",
+    "latitude": 35.6618505,
+    "longitude": 139.8528384,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "東葛西小学校": {
+    "name": "東葛西小学校",
+    "address": "江戸川区東葛西8丁目23番1号",
+    "latitude": 35.6541655,
+    "longitude": 139.8795405,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "下鎌田小学校": {
+    "name": "下鎌田小学校",
+    "address": "江戸川区東瑞江4丁目19番10号",
+    "latitude": 35.6924326,
+    "longitude": 139.8930966,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "下鎌田東小学校": {
+    "name": "下鎌田東小学校",
+    "address": "江戸川区江戸川2丁目21番地",
+    "latitude": 35.6867926,
+    "longitude": 139.901217,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川小学校": {
+    "name": "江戸川小学校",
+    "address": "江戸川区江戸川1丁目37番地",
+    "latitude": 35.6864195,
+    "longitude": 139.9070759,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "一之江第二小学校": {
+    "name": "一之江第二小学校",
+    "address": "江戸川区春江町4丁目16番地",
+    "latitude": 35.6823133,
+    "longitude": 139.8782992,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "鹿本小学校": {
+    "name": "鹿本小学校",
+    "address": "江戸川区松本2丁目35番7号",
+    "latitude": 35.7185853,
+    "longitude": 139.8786102,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "鹿骨松本小学校": {
+    "name": "鹿骨松本小学校",
+    "address": "江戸川区鹿骨6丁目3番5号",
+    "latitude": 35.7126573,
+    "longitude": 139.8841569,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "鹿骨東小学校": {
+    "name": "鹿骨東小学校",
+    "address": "江戸川区鹿骨3丁目7番1号",
+    "latitude": 35.7114597,
+    "longitude": 139.8924277,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "新堀小学校": {
+    "name": "新堀小学校",
+    "address": "江戸川区新堀1丁目32番1号",
+    "latitude": 35.7044205,
+    "longitude": 139.8882584,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "篠崎第二小学校": {
+    "name": "篠崎第二小学校",
+    "address": "江戸川区上篠崎1丁目3番1号",
+    "latitude": 35.7144284,
+    "longitude": 139.9001516,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "篠崎第三小学校": {
+    "name": "篠崎第三小学校",
+    "address": "江戸川区東篠崎1丁目1番16号",
+    "latitude": 35.6976164,
+    "longitude": 139.9141843,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "篠崎第五小学校": {
+    "name": "篠崎第五小学校",
+    "address": "江戸川区北篠崎2丁目5番1号",
+    "latitude": 35.7184381,
+    "longitude": 139.8931989,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "南篠崎小学校": {
+    "name": "南篠崎小学校",
+    "address": "江戸川区南篠崎町4丁目27番5号",
+    "latitude": 35.6982063,
+    "longitude": 139.9040679,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "鎌田小学校": {
+    "name": "鎌田小学校",
+    "address": "江戸川区南篠崎町2丁目45番18号",
+    "latitude": 35.6914015,
+    "longitude": 139.9040584,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "東小岩小学校": {
+    "name": "東小岩小学校",
+    "address": "江戸川区東小岩4丁目12番1号",
+    "latitude": 35.7295653,
+    "longitude": 139.8889507,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "上一色南小学校": {
+    "name": "上一色南小学校",
+    "address": "江戸川区本一色3丁目28番24号",
+    "latitude": 35.722083,
+    "longitude": 139.8709643,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "北小岩小学校": {
+    "name": "北小岩小学校",
+    "address": "江戸川区北小岩2丁目15番1号",
+    "latitude": 35.7405362,
+    "longitude": 139.8854838,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "本一色小学校": {
+    "name": "本一色小学校",
+    "address": "江戸川区本一色2丁目10番1号",
+    "latitude": 35.7182727,
+    "longitude": 139.8721753,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "篠崎小学校": {
+    "name": "篠崎小学校",
+    "address": "江戸川区篠崎町3丁目2番18号",
+    "latitude": 35.7048377,
+    "longitude": 139.9093309,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "篠崎第四小学校": {
+    "name": "篠崎第四小学校",
+    "address": "江戸川区篠崎町8丁目12番8号",
+    "latitude": 35.7047766,
+    "longitude": 139.8985408,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩小学校": {
+    "name": "小岩小学校",
+    "address": "江戸川区東小岩3丁目20番10号",
+    "latitude": 35.7329851,
+    "longitude": 139.8922413,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "上小岩小学校": {
+    "name": "上小岩小学校",
+    "address": "江戸川区北小岩7丁目2番1号",
+    "latitude": 35.7434352,
+    "longitude": 139.8893115,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "上小岩第二小学校": {
+    "name": "上小岩第二小学校",
+    "address": "江戸川区北小岩8丁目28番11号",
+    "latitude": 35.74761,
+    "longitude": 139.8868994,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "西小岩小学校": {
+    "name": "西小岩小学校",
+    "address": "江戸川区西小岩3丁目19番12号",
+    "latitude": 35.7358837,
+    "longitude": 139.8771448,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "南小岩小学校": {
+    "name": "南小岩小学校",
+    "address": "江戸川区南小岩4丁目16番1号",
+    "latitude": 35.7229513,
+    "longitude": 139.8853087,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "南小岩第二小学校": {
+    "name": "南小岩第二小学校",
+    "address": "江戸川区南小岩2丁目16番1号",
+    "latitude": 35.7220054,
+    "longitude": 139.8896346,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "中小岩小学校": {
+    "name": "中小岩小学校",
+    "address": "江戸川区北小岩3丁目12番22号",
+    "latitude": 35.7376287,
+    "longitude": 139.8922802,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "清新ふたば小学校": {
+    "name": "清新ふたば小学校",
+    "address": "江戸川区清新町1丁目1番38号",
+    "latitude": 35.657489,
+    "longitude": 139.8526969,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "一之江小学校": {
+    "name": "一之江小学校",
+    "address": "江戸川区江戸川5丁目18番3号",
+    "latitude": 35.674684,
+    "longitude": 139.8794175,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "下小岩小学校": {
+    "name": "下小岩小学校",
+    "address": "江戸川区南小岩5丁目5番1号",
+    "latitude": 35.725654,
+    "longitude": 139.8786852,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "平井南小学校": {
+    "name": "平井南小学校",
+    "address": "江戸川区平井5丁目3番11号",
+    "latitude": 35.7041449,
+    "longitude": 139.8387855,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "松江第一中学校": {
+    "name": "松江第一中学校",
+    "address": "江戸川区松江5丁目5番1号",
+    "latitude": 35.6888835,
+    "longitude": 139.8670402,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "松江第三中学校": {
+    "name": "松江第三中学校",
+    "address": "江戸川区中央1丁目20番1号",
+    "latitude": 35.7087077,
+    "longitude": 139.8702227,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "西葛西中学校": {
+    "name": "西葛西中学校",
+    "address": "江戸川区西葛西5丁目10番18号",
+    "latitude": 35.6661429,
+    "longitude": 139.8630863,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "清新第一中学校": {
+    "name": "清新第一中学校",
+    "address": "江戸川区清新町1丁目5番14号",
+    "latitude": 35.6632262,
+    "longitude": 139.8516421,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小松川第二中学校": {
+    "name": "小松川第二中学校",
+    "address": "江戸川区小松川2丁目10番2号",
+    "latitude": 35.6974905,
+    "longitude": 139.8531305,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "松江第二中学校": {
+    "name": "松江第二中学校",
+    "address": "江戸川区松島2丁目3番1号",
+    "latitude": 35.706199,
+    "longitude": 139.8599795,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "松江第四中学校": {
+    "name": "松江第四中学校",
+    "address": "江戸川区西一之江1丁目16番1号",
+    "latitude": 35.6990909,
+    "longitude": 139.8768827,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "松江第五中学校": {
+    "name": "松江第五中学校",
+    "address": "江戸川区一之江6丁目18番1号",
+    "latitude": 35.6890486,
+    "longitude": 139.8769319,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "松江第六中学校": {
+    "name": "松江第六中学校",
+    "address": "江戸川区松江7丁目16番18号",
+    "latitude": 35.6910796,
+    "longitude": 139.8742758,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "二之江中学校": {
+    "name": "二之江中学校",
+    "address": "江戸川区春江町5丁目3番1号",
+    "latitude": 35.6821831,
+    "longitude": 139.8773618,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "葛西中学校": {
+    "name": "葛西中学校",
+    "address": "江戸川区中葛西2丁目4番3号",
+    "latitude": 35.6716286,
+    "longitude": 139.8728704,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "葛西第二中学校": {
+    "name": "葛西第二中学校",
+    "address": "江戸川区宇喜田町1085番地",
+    "latitude": 35.6791275,
+    "longitude": 139.8618555,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "葛西第三中学校": {
+    "name": "葛西第三中学校",
+    "address": "江戸川区中葛西6丁目6番13号",
+    "latitude": 35.6596853,
+    "longitude": 139.8652446,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "南葛西中学校": {
+    "name": "南葛西中学校",
+    "address": "江戸川区南葛西5丁目12番1号",
+    "latitude": 35.6456854,
+    "longitude": 139.8750979,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "南葛西第二中学校": {
+    "name": "南葛西第二中学校",
+    "address": "江戸川区南葛西5丁目3番1号",
+    "latitude": 35.6447826,
+    "longitude": 139.8711236,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "東葛西中学校": {
+    "name": "東葛西中学校",
+    "address": "江戸川区東葛西6丁目40番1号",
+    "latitude": 35.660979,
+    "longitude": 139.879384,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "清新第二中学校": {
+    "name": "清新第二中学校",
+    "address": "江戸川区清新町2丁目1番2号",
+    "latitude": 35.6567252,
+    "longitude": 139.8521697,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "瑞江中学校": {
+    "name": "瑞江中学校",
+    "address": "江戸川区江戸川4丁目16番地",
+    "latitude": 35.6797877,
+    "longitude": 139.884168,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "瑞江第二中学校": {
+    "name": "瑞江第二中学校",
+    "address": "江戸川区瑞江4丁目54番1号",
+    "latitude": 35.6944305,
+    "longitude": 139.8947134,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "瑞江第三中学校": {
+    "name": "瑞江第三中学校",
+    "address": "江戸川区東瑞江1丁目38番33号",
+    "latitude": 35.6915056,
+    "longitude": 139.9000451,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "春江中学校": {
+    "name": "春江中学校",
+    "address": "江戸川区春江町2丁目47番1号",
+    "latitude": 35.701105,
+    "longitude": 139.8914321,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "鹿骨中学校": {
+    "name": "鹿骨中学校",
+    "address": "江戸川区鹿骨2丁目12番1号",
+    "latitude": 35.7075626,
+    "longitude": 139.8935997,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "鹿本中学校": {
+    "name": "鹿本中学校",
+    "address": "江戸川区松本1丁目36番1号",
+    "latitude": 35.7180124,
+    "longitude": 139.8768428,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "篠崎中学校": {
+    "name": "篠崎中学校",
+    "address": "江戸川区篠崎町5丁目12番19号",
+    "latitude": 35.7030584,
+    "longitude": 139.9089013,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "篠崎第二中学校": {
+    "name": "篠崎第二中学校",
+    "address": "江戸川区下篠崎町14番1号",
+    "latitude": 35.6996387,
+    "longitude": 139.9130124,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩第一中学校": {
+    "name": "小岩第一中学校",
+    "address": "江戸川区東小岩3丁目10番8号",
+    "latitude": 35.7305548,
+    "longitude": 139.8920559,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩第二中学校": {
+    "name": "小岩第二中学校",
+    "address": "江戸川区東小岩1丁目6番10号",
+    "latitude": 35.7212155,
+    "longitude": 139.8906208,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩第三中学校": {
+    "name": "小岩第三中学校",
+    "address": "江戸川区北小岩8丁目19番1号",
+    "latitude": 35.7470459,
+    "longitude": 139.8866943,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩第四中学校": {
+    "name": "小岩第四中学校",
+    "address": "江戸川区西小岩3丁目9番18号",
+    "latitude": 35.7368037,
+    "longitude": 139.8751137,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小岩第五中学校": {
+    "name": "小岩第五中学校",
+    "address": "江戸川区鹿骨5丁目27番1号",
+    "latitude": 35.7174919,
+    "longitude": 139.8858265,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "上一色中学校": {
+    "name": "上一色中学校",
+    "address": "江戸川区上一色1丁目8番11号",
+    "latitude": 35.7234283,
+    "longitude": 139.872468,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小松川中学校(夜間)": {
+    "name": "小松川中学校(夜間)",
+    "address": "東京都江戸川区平井3丁目20番1号",
+    "latitude": 35.702425,
+    "longitude": 139.8432332,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小松川中学校": {
+    "name": "小松川中学校",
+    "address": "東京都江戸川区平井3丁目20番1号",
+    "latitude": 35.702425,
+    "longitude": 139.8432331,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "都立鹿本学園": {
+    "name": "都立鹿本学園",
+    "address": "江戸川区本一色2丁目24番11号",
+    "latitude": 35.7184116,
+    "longitude": 139.8757102,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "都立葛西工科高校": {
+    "name": "都立葛西工科高校",
+    "address": "江戸川区一之江7丁目68番1号",
+    "latitude": 35.6835111,
+    "longitude": 139.8788364,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "愛国学園": {
+    "name": "愛国学園",
+    "address": "江戸川区西小岩5丁目7番1号",
+    "latitude": 35.7405881,
+    "longitude": 139.8817537,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "都立白鷺特別支援学校": {
+    "name": "都立白鷺特別支援学校",
+    "address": "江戸川区東小松川4丁目50番1号",
+    "latitude": 35.6893695,
+    "longitude": 139.8648236,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "関東第一高校": {
+    "name": "関東第一高校",
+    "address": "江戸川区松島2丁目10番11号",
+    "latitude": 35.7084123,
+    "longitude": 139.8601748,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "江戸川女子中学校・高等学校": {
+    "name": "江戸川女子中学校・高等学校",
+    "address": "江戸川区東小岩5丁目22番1号",
+    "latitude": 35.7325771,
+    "longitude": 139.8887945,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "つるの湯(船堀)": {
+    "name": "つるの湯(船堀)",
+    "address": "江戸川区船堀二丁目11番16号",
+    "latitude": 35.6834069,
+    "longitude": 139.8597039,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "乙女湯": {
+    "name": "乙女湯",
+    "address": "江戸川区船堀七丁目3番13号",
+    "latitude": 35.6784235,
+    "longitude": 139.8690108,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "第二寿湯": {
+    "name": "第二寿湯",
+    "address": "江戸川区江戸川1丁目10番23号",
+    "latitude": 35.688082,
+    "longitude": 139.9035073,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "庄楽の湯": {
+    "name": "庄楽の湯",
+    "address": "江戸川区上篠崎2丁目12番16号",
+    "latitude": 35.7122457,
+    "longitude": 139.9033349,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "宝来湯": {
+    "name": "宝来湯",
+    "address": "江戸川区江戸川6丁目12番16号",
+    "latitude": 35.6752379,
+    "longitude": 139.8770504,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "小島湯": {
+    "name": "小島湯",
+    "address": "江戸川区西葛西1丁目7番3号",
+    "latitude": 35.6734306,
+    "longitude": 139.8527899,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "竹の湯": {
+    "name": "竹の湯",
+    "address": "江戸川区篠崎町4丁目21番15号",
+    "latitude": 35.6994629,
+    "longitude": 139.9121476,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "イーストランド": {
+    "name": "イーストランド",
+    "address": "江戸川区西篠崎2丁目23番1号",
+    "latitude": 35.7113247,
+    "longitude": 139.8970018,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "鶴の湯(小岩)": {
+    "name": "鶴の湯(小岩)",
+    "address": "江戸川区北小岩7丁目4番16号",
+    "latitude": 35.7444628,
+    "longitude": 139.8895798,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "地蔵湯": {
+    "name": "地蔵湯",
+    "address": "江戸川区北小岩2丁目12番11号",
+    "latitude": 35.74129,
+    "longitude": 139.8839112,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "友の湯": {
+    "name": "友の湯",
+    "address": "江戸川区東小岩5丁目1番3号",
+    "latitude": 35.7293152,
+    "longitude": 139.887523,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "島田浴場": {
+    "name": "島田浴場",
+    "address": "江戸川区南小岩4丁目6番5号",
+    "latitude": 35.7213376,
+    "longitude": 139.8843032,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "みどり湯": {
+    "name": "みどり湯",
+    "address": "江戸川区東小岩1丁目17番18号",
+    "latitude": 35.7217044,
+    "longitude": 139.89234,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "仁岸湯": {
+    "name": "仁岸湯",
+    "address": "江戸川区中央2丁目7番2号",
+    "latitude": 35.707931,
+    "longitude": 139.872302,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "亀の湯": {
+    "name": "亀の湯",
+    "address": "江戸川区東小岩4丁目33番16号",
+    "latitude": 35.7307161,
+    "longitude": 139.8900036,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "吉野湯(小岩)": {
+    "name": "吉野湯(小岩)",
+    "address": "江戸川区西小岩3丁目36番20号",
+    "latitude": 35.7379252,
+    "longitude": 139.8789446,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "武蔵湯": {
+    "name": "武蔵湯",
+    "address": "江戸川区西小岩1丁目6番16号",
+    "latitude": 35.7304102,
+    "longitude": 139.8767106,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "菅原湯": {
+    "name": "菅原湯",
+    "address": "江戸川区中央4丁目19番24号",
+    "latitude": 35.7152669,
+    "longitude": 139.873084,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "あづま浴泉": {
+    "name": "あづま浴泉",
+    "address": "江戸川区中央2丁目34番2号",
+    "latitude": 35.7087471,
+    "longitude": 139.8756507,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "吉野湯(平井)": {
+    "name": "吉野湯(平井)",
+    "address": "江戸川区平井4丁目23番2号",
+    "latitude": 35.7071535,
+    "longitude": 139.8462733,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "辰巳湯": {
+    "name": "辰巳湯",
+    "address": "江戸川区平井1丁目14番1号",
+    "latitude": 35.7023793,
+    "longitude": 139.8492739,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "一心湯": {
+    "name": "一心湯",
+    "address": "江戸川区松島4丁目9番8号",
+    "latitude": 35.713822,
+    "longitude": 139.8564798,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "金泉湯": {
+    "name": "金泉湯",
+    "address": "江戸川区平井7丁目17番36号",
+    "latitude": 35.7144019,
+    "longitude": 139.8387773,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "中の湯(平井)": {
+    "name": "中の湯(平井)",
+    "address": "江戸川区平井6丁目42番6号",
+    "latitude": 35.7105792,
+    "longitude": 139.843696,
+    "coordinate_quality": "tokyo_open_data"
+  },
+  "千代の湯": {
+    "name": "千代の湯",
+    "address": "江戸川区平井4丁目19番7号",
+    "latitude": 35.7051155,
+    "longitude": 139.8486041,
+    "coordinate_quality": "tokyo_open_data"
+  }
+}
