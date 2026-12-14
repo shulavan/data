@@ -1042,36 +1042,6 @@
    }
   ]
  },
- "c9f8e26dfb86b2e880a57e7f378017f8925fc4eea031f88d93121960a5a2b42d": {
-  "events": [
-   {
-    "date": "2024-12-08",
-    "title": "篠崎公園ふれあいフェスティバル",
-    "start_time": "10:00",
-    "end_time": "15:30",
-    "venue": "篠崎公園",
-    "address": "",
-    "kind": "event",
-    "notes": "相撲体験、ちゃんこ無料配布、ストリートバスケット大会、ふれあい動物園、寄せ植え講座、ハーブリース、消防コーナー、キッチンカー等",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "令和6年12月8日(日) 10時00分~15時30分"
-   },
-   {
-    "date": "2024-12-15",
-    "title": "篠崎公園ふれあいフェスティバル（雨天延期日）",
-    "start_time": "",
-    "end_time": "",
-    "venue": "篠崎公園",
-    "address": "",
-    "kind": "event",
-    "notes": "雨天延期の場合の予備日",
-    "weekday": "日",
-    "confidence": 0.9,
-    "evidence": "雨天延期:延期日12月15 日(日)"
-   }
-  ]
- },
  "6c4186832f58358ea7f36b58a3f48b31c9bd6068a04d06fb791f1caa0fdef29b": {
   "events": [
    {
@@ -3696,30 +3666,6 @@
    }
   ]
  },
- "680cd5d129b1f46d0afb85caf95405286ae2d1b5070883ddccf35bc97624d759": {
-  "events": [
-   {
-    "title": "綾瀬車両基地 5000系見学会",
-    "date": "2027-02-13",
-    "end_date": "",
-    "time": "",
-    "weekday": "",
-    "venue": "地下鉄博物館",
-    "address": "東京都江戸川区東葛西六丁目3番1号東京メトロ東西線葛西駅高架下",
-    "target": "",
-    "cost": "",
-    "capacity": "",
-    "how_to_apply": "",
-    "deadline": "",
-    "kind": "event",
-    "confidence": 1.0,
-    "evidence": "2027/2/13 イベント綾瀬車両基地 5000系見学会"
-   }
-  ]
- },
- "52bee6d9bbe8b4b7bd13ea335f56bf83ca878860f96eef6d29bbf32da96513fa": {
-  "events": []
- },
  "0957f3be23c039e590e58b9ef9b5d14912f3d2d9339340cb711e591971e5828a": {
   "events": []
  },
@@ -3816,12 +3762,6 @@
     "evidence": "2026年11月22日(日)"
    }
   ]
- },
- "f95094b7e658564fb22b7786854413b6b90f2d3407e26ca4bdea848d00290448": {
-  "events": []
- },
- "7a600f9ae369f9f35d6726a000660919185051c405f6f1179272074b3cafa1cb": {
-  "events": []
  },
  "251b11e9c8437c19c5d66326b381b2fc68144773170f21158ed3de0369cd5cf4": {
   "events": [
@@ -4006,112 +3946,6 @@
     "weekday": "火",
     "confidence": 1.0,
     "evidence": "2026年12月29日(火)"
-   }
-  ]
- },
- "5cb9b01c7ea5d0137060a42502e7b6d73e7ca24ab495f6e8206f71f544a75748": {
-  "events": [
-   {
-    "date": "2026-11-07",
-    "end_date": "",
-    "title": "小松川署 二輪車実技教室(サタデーバイクスクール)",
-    "start_time": "10:00",
-    "end_time": "12:00",
-    "venue": "江戸川河川敷(二輪車訓練場)",
-    "address": "東京都江戸川区東小岩3番24",
-    "kind": "event",
-    "notes": "定員30名 電話予約制 参加費無料(傷害保険料200円)",
-    "weekday": "土",
-    "confidence": 0.95,
-    "evidence": "令和8年11月7日(土曜)"
-   }
-  ]
- },
- "5206d272c3d0bd538d2d4e376f148b7e30eb0a84017ba611b169a7f51586ac45": {
-  "events": [
-   {
-    "date": "2026-04-11",
-    "end_date": "",
-    "title": "東京23FC vs東邦チタニウム（関東サッカーリーグ1部）",
-    "start_time": "13:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "有料試合",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "4月11日(土) 13:00KO vs東邦チタニウム"
-   },
-   {
-    "date": "2026-05-16",
-    "end_date": "",
-    "title": "東京23FC vs東京ユナイテッドFC（関東サッカーリーグ1部）",
-    "start_time": "13:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "有料試合",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "5月16日(土) 13:00KO vs東京ユナイテッドFC"
-   },
-   {
-    "date": "2026-07-26",
-    "end_date": "",
-    "title": "東京23FC vsSHIBUYA CITY FC（関東サッカーリーグ1部）",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "有料試合",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "7月26日(日) 17:00KOvsSHIBUYA CITY FC"
-   },
-   {
-    "date": "2026-08-22",
-    "end_date": "",
-    "title": "東京23FC vsエリース豊島FC（関東サッカーリーグ1部）",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "有料試合",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "8月22日(土) 17:00KO vsエリース豊島FC"
-   },
-   {
-    "date": "2026-09-05",
-    "end_date": "",
-    "title": "東京23FC vs流通経済大学ドラゴンズ龍ヶ崎（関東サッカーリーグ1部）",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "有料試合",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "9月5日(土) 17:00KO vs流通経済大学ドラゴンズ龍ヶ崎"
-   },
-   {
-    "date": "2026-09-13",
-    "end_date": "",
-    "title": "東京23FC vs南葛SC（関東サッカーリーグ1部）",
-    "start_time": "17:30",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "有料試合",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "9月13日(日) 17:30KO vs南葛SC"
    }
   ]
  },
@@ -4315,7 +4149,25 @@
    }
   ]
  },
- "d90991907dbced5c75b22c846afffd48b70d048f4ef54ab4e6ef08aa7ffa80ba": {
+ "65773a94d2935ff5254104ad6e3d447ccffdfcb59dcc87518bba3db5b9d3c47e": {
+  "events": [
+   {
+    "date": "2026-12-13",
+    "end_date": "",
+    "title": "篠崎公園ふれあいフェスティバル",
+    "start_time": "10:00",
+    "end_time": "15:00",
+    "venue": "篠崎公園",
+    "address": "",
+    "kind": "event",
+    "notes": "相撲体験、ちゃんこ無料配布、3×3ストリートバスケット大会、工作講座ほか",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "開催日時:令和8年12月13日(日) 10時00分~15時00分"
+   }
+  ]
+ },
+ "38e8f75daec0bd37b3f9ae1e2de6c94be514aae67e51230692d37bbb2aba5fef": {
   "events": [
    {
     "date": "2026-11-14",
@@ -4326,14 +4178,38 @@
     "venue": "アリオ葛西店ウエストコート",
     "address": "東京都江戸川区東葛西9丁目3番3号",
     "kind": "event",
-    "notes": "事前申し込み不要。ステージ発表や警察車両展示、キャラクターふれあい等",
+    "notes": "事前申し込み不要。ステージ発表、警察車両展示など。",
     "weekday": "土",
     "confidence": 1.0,
     "evidence": "令和8年11月14日(土曜)"
    }
   ]
  },
- "b4eb4560e11085a84c8837d2db8f9e67221d4837ff2795f04ca57518f2bc80ad": {
+ "7f1635f54c940e4f6ff23107a88afccb6bc851abee5ec7cc44ab501bfc7e79b7": {
+  "events": [
+   {
+    "date": "2026-11-07",
+    "end_date": "",
+    "title": "小松川署 二輪車実技教室(サタデーバイクスクール)",
+    "start_time": "10:00",
+    "end_time": "12:00",
+    "venue": "江戸川河川敷(二輪車訓練場)",
+    "address": "東京都江戸川区東小岩3番24",
+    "kind": "event",
+    "notes": "定員30名、電話予約制、参加費無料(傷害保険料200円)",
+    "weekday": "土",
+    "confidence": 0.95,
+    "evidence": "令和8年11月7日(土曜)"
+   }
+  ]
+ },
+ "fe9ca6f0f7eefeb4e7c9adead7d57e470e1996697b57dfdad0badab9c0e72f6c": {
+  "events": []
+ },
+ "942eea84275b26d0c0be57116712fddcf10e28b4fcbf20d5359437c51a4f6222": {
+  "events": []
+ },
+ "d047d28ac4c178a2f75971b4e02496615c7f23590b8202dbd0e94934e6dfa580": {
   "events": [
    {
     "date": "2026-04-11",
@@ -4406,5 +4282,118 @@
     "evidence": "9月13日(日)\n5:30 PM\n東京23FC\n2\n0\n南葛SC\nスピアーズえどりくフィールド"
    }
   ]
+ },
+ "f95a0e53b743ae7e45a67313dc426c823f9c586d436108e1ea01fc96f5237e02": {
+  "events": [
+   {
+    "date": "2026-04-11",
+    "end_date": "",
+    "title": "東京23FC vs東邦チタニウム (関東サッカーリーグ1部)",
+    "start_time": "13:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "4月11日(土) 13:00KO vs東邦チタニウム"
+   },
+   {
+    "date": "2026-05-16",
+    "end_date": "",
+    "title": "東京23FC vs東京ユナイテッドFC (関東サッカーリーグ1部)",
+    "start_time": "13:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "5月16日(土) 13:00KO vs東京ユナイテッドFC"
+   },
+   {
+    "date": "2026-07-26",
+    "end_date": "",
+    "title": "東京23FC vsSHIBUYA CITY FC (関東サッカーリーグ1部)",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "7月26日(日) 17:00KOvsSHIBUYA CITY FC"
+   },
+   {
+    "date": "2026-08-22",
+    "end_date": "",
+    "title": "東京23FC vsエリース豊島FC (関東サッカーリーグ1部)",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "8月22日(土) 17:00KO vsエリース豊島FC"
+   },
+   {
+    "date": "2026-09-05",
+    "end_date": "",
+    "title": "東京23FC vs流通経済大学ドラゴンズ龍ヶ崎 (関東サッカーリーグ1部)",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "9月5日(土) 17:00KO vs流通経済大学ドラゴンズ龍ヶ崎"
+   },
+   {
+    "date": "2026-09-13",
+    "end_date": "",
+    "title": "東京23FC vs南葛SC (関東サッカーリーグ1部)",
+    "start_time": "17:30",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "9月13日(日) 17:30KO vs南葛SC"
+   }
+  ]
+ },
+ "f9411499c8d5291d23de9a30a533dec27bc7b4211f1afd88f38c052aef6fce52": {
+  "events": [
+   {
+    "title": "綾瀬車両基地 5000系見学会",
+    "date": "2027-02-13",
+    "end_date": "",
+    "start_time": "",
+    "end_time": "",
+    "weekday": "",
+    "venue": "地下鉄博物館",
+    "address": "東京都江戸川区東葛西六丁目3番1号東京メトロ東西線葛西駅高架下",
+    "target": "",
+    "cost": "",
+    "capacity": "",
+    "apply_method": "",
+    "url": "https://www.chikahaku.jp/event/",
+    "kind": "event",
+    "confidence": 1.0,
+    "evidence": "2027/2/13 イベント綾瀬車両基地 5000系見学会"
+   }
+  ]
+ },
+ "090fdaf9b3bc70590faa500e6d0e9f826f11eb0c307fdc627f2893c37fa89736": {
+  "events": []
  }
 }

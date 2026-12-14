@@ -682,5 +682,11 @@
     "lon": 139.899429,
     "municipality": "江戸川区",
     "provider": "GSI"
+  },
+  "東京都江戸川区北葛西4-3-13": {
+    "lat": 35.672249,
+    "lon": 139.862488,
+    "municipality": "江戸川区",
+    "provider": "GSI"
   }
 }
