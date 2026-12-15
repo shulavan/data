@@ -3666,103 +3666,6 @@
    }
   ]
  },
- "0957f3be23c039e590e58b9ef9b5d14912f3d2d9339340cb711e591971e5828a": {
-  "events": []
- },
- "d4dd179cf1c9c3502d5a33d7b80b0e869e8ceb7e11c4352524352cfdd107b8b5": {
-  "events": []
- },
- "9af80eea6fd734c46be0234ed235c86535480cff961ebf05fc3b5ef28ad7c13e": {
-  "events": []
- },
- "531c4975947fa8e7dcc9fd5dcfc83504ee0e9e6498ea2076dd15ad2c313780f2": {
-  "events": []
- },
- "238ddeb795c31ab1466e99bcc1104b7c695ac98c24631867a9a5428b7e590fce": {
-  "events": []
- },
- "9333ab9c05a69e1b2765f2bbf3c248671690854d64b83ddae9e9a4c0077f8dbe": {
-  "events": [
-   {
-    "date": "2026-12-06",
-    "end_date": "",
-    "title": "第12回新川みどりとごちそう市&ミニミニ動物園",
-    "start_time": "10:00",
-    "end_time": "15:00",
-    "venue": "新川さくら館",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "雨天実施(和船のみ荒天中止)",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "日時:2026年12月6日(日)10:00~15:00"
-   },
-   {
-    "date": "2026-12-06",
-    "end_date": "",
-    "title": "新川名物「和船」の運航",
-    "start_time": "11:00",
-    "end_time": "",
-    "venue": "新川さくら館",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "乗船料:600円 乗船条件:身長110cm以上",
-    "weekday": "日",
-    "confidence": 0.9,
-    "evidence": "運航時間:11:00~/12:00~"
-   },
-   {
-    "date": "2026-12-06",
-    "end_date": "",
-    "title": "新川名物「和船」の運航",
-    "start_time": "12:00",
-    "end_time": "",
-    "venue": "新川さくら館",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "乗船料:600円 乗船条件:身長110cm以上",
-    "weekday": "日",
-    "confidence": 0.9,
-    "evidence": "運航時間:11:00~/12:00~"
-   }
-  ]
- },
- "0c52de2de4aa26b02701040aa61aabb82b2b379b1a5f6912697e97b9a5f2d910": {
-  "events": [
-   {
-    "date": "2026-11-21",
-    "end_date": "2026-12-25",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "[開催期間]11月21(土)~12月25日(金)"
-   }
-  ]
- },
- "d2dbe483dbbf5983a2d9c40de5c4ca3adbe1916523497227c10ec1452eb8b8d3": {
-  "events": [
-   {
-    "date": "2026-11-22",
-    "end_date": "",
-    "title": "新川百鬼夜行",
-    "start_time": "10:00",
-    "end_time": "16:30",
-    "venue": "新川さくら館および新川周辺",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "妖怪和船や怪談、百鬼夜行行列を予定",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "2026年11月22日(日)"
-   }
-  ]
- },
  "251b11e9c8437c19c5d66326b381b2fc68144773170f21158ed3de0369cd5cf4": {
   "events": [
    {
@@ -4167,210 +4070,6 @@
    }
   ]
  },
- "38e8f75daec0bd37b3f9ae1e2de6c94be514aae67e51230692d37bbb2aba5fef": {
-  "events": [
-   {
-    "date": "2026-11-14",
-    "end_date": "",
-    "title": "葛西署 かさいやさしいまちづくりふぇすた",
-    "start_time": "10:00",
-    "end_time": "15:00",
-    "venue": "アリオ葛西店ウエストコート",
-    "address": "東京都江戸川区東葛西9丁目3番3号",
-    "kind": "event",
-    "notes": "事前申し込み不要。ステージ発表、警察車両展示など。",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "令和8年11月14日(土曜)"
-   }
-  ]
- },
- "7f1635f54c940e4f6ff23107a88afccb6bc851abee5ec7cc44ab501bfc7e79b7": {
-  "events": [
-   {
-    "date": "2026-11-07",
-    "end_date": "",
-    "title": "小松川署 二輪車実技教室(サタデーバイクスクール)",
-    "start_time": "10:00",
-    "end_time": "12:00",
-    "venue": "江戸川河川敷(二輪車訓練場)",
-    "address": "東京都江戸川区東小岩3番24",
-    "kind": "event",
-    "notes": "定員30名、電話予約制、参加費無料(傷害保険料200円)",
-    "weekday": "土",
-    "confidence": 0.95,
-    "evidence": "令和8年11月7日(土曜)"
-   }
-  ]
- },
- "fe9ca6f0f7eefeb4e7c9adead7d57e470e1996697b57dfdad0badab9c0e72f6c": {
-  "events": []
- },
- "942eea84275b26d0c0be57116712fddcf10e28b4fcbf20d5359437c51a4f6222": {
-  "events": []
- },
- "d047d28ac4c178a2f75971b4e02496615c7f23590b8202dbd0e94934e6dfa580": {
-  "events": [
-   {
-    "date": "2026-04-11",
-    "end_date": "",
-    "title": "東京23FC vs 東邦チタニウム（第60回関東サッカーリーグ1部）",
-    "start_time": "13:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "4月11日(土)\n1:00 PM\n東京23FC\n0\n0\n東邦チタニウム\nスピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-05-16",
-    "end_date": "",
-    "title": "東京23FC vs 東京ユナイテッドFC（第60回関東サッカーリーグ1部）",
-    "start_time": "13:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "5月16日(土)\n1:00 PM\n東京23FC\n1\n1\n東京ユナイテッドFC\nスピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-07-26",
-    "end_date": "",
-    "title": "東京23FC vs SHIBUYA CITY FC（第60回関東サッカーリーグ1部）",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "7月26日(日)\n5:00 PM\n東京23FC\n1\n4\nSHIBUYA CITY FC\nスピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-09-05",
-    "end_date": "",
-    "title": "東京23FC vs 流通経済大学ドラゴンズ龍ヶ崎（第60回関東サッカーリーグ1部）",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "9月5日(土)\n5:00 PM\n東京23FC\n4\n1\n流通経済大学ドラゴンズ龍ヶ崎\nスピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-09-13",
-    "end_date": "",
-    "title": "東京23FC vs 南葛SC（第60回関東サッカーリーグ1部）",
-    "start_time": "17:30",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "9月13日(日)\n5:30 PM\n東京23FC\n2\n0\n南葛SC\nスピアーズえどりくフィールド"
-   }
-  ]
- },
- "f95a0e53b743ae7e45a67313dc426c823f9c586d436108e1ea01fc96f5237e02": {
-  "events": [
-   {
-    "date": "2026-04-11",
-    "end_date": "",
-    "title": "東京23FC vs東邦チタニウム (関東サッカーリーグ1部)",
-    "start_time": "13:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "有料試合",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "4月11日(土) 13:00KO vs東邦チタニウム"
-   },
-   {
-    "date": "2026-05-16",
-    "end_date": "",
-    "title": "東京23FC vs東京ユナイテッドFC (関東サッカーリーグ1部)",
-    "start_time": "13:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "有料試合",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "5月16日(土) 13:00KO vs東京ユナイテッドFC"
-   },
-   {
-    "date": "2026-07-26",
-    "end_date": "",
-    "title": "東京23FC vsSHIBUYA CITY FC (関東サッカーリーグ1部)",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "有料試合",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "7月26日(日) 17:00KOvsSHIBUYA CITY FC"
-   },
-   {
-    "date": "2026-08-22",
-    "end_date": "",
-    "title": "東京23FC vsエリース豊島FC (関東サッカーリーグ1部)",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "有料試合",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "8月22日(土) 17:00KO vsエリース豊島FC"
-   },
-   {
-    "date": "2026-09-05",
-    "end_date": "",
-    "title": "東京23FC vs流通経済大学ドラゴンズ龍ヶ崎 (関東サッカーリーグ1部)",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "有料試合",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "9月5日(土) 17:00KO vs流通経済大学ドラゴンズ龍ヶ崎"
-   },
-   {
-    "date": "2026-09-13",
-    "end_date": "",
-    "title": "東京23FC vs南葛SC (関東サッカーリーグ1部)",
-    "start_time": "17:30",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "有料試合",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "9月13日(日) 17:30KO vs南葛SC"
-   }
-  ]
- },
  "f9411499c8d5291d23de9a30a533dec27bc7b4211f1afd88f38c052aef6fce52": {
   "events": [
    {
@@ -4395,5 +4094,213 @@
  },
  "090fdaf9b3bc70590faa500e6d0e9f826f11eb0c307fdc627f2893c37fa89736": {
   "events": []
+ },
+ "fb6916c9038af93bbbf9dd73bc4ed191c0af00112f573a4d50ab434c13a64fc0": {
+  "events": []
+ },
+ "1d5c6b3a8e5ce9ab2a70763f306ff409354f82d2f2563b88100d8a462c49faba": {
+  "events": []
+ },
+ "6b490fb58fddb32f829bcd1d98ff686f0ecddab98aa3001471b97fa3d5d44ba1": {
+  "events": [
+   {
+    "date": "2026-12-06",
+    "end_date": "",
+    "title": "第12回新川みどりとごちそう市&ミニミニ動物園",
+    "start_time": "10:00",
+    "end_time": "15:00",
+    "venue": "新川さくら館",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "雨天実施(和船のみ荒天中止)",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "日時:2026年12月6日(日)10:00~15:00"
+   }
+  ]
+ },
+ "5053c58fd54731782fb29151f32a7c105d0c0dcd9e475cfa44bae5103496d776": {
+  "events": [
+   {
+    "date": "2026-11-21",
+    "end_date": "2026-12-25",
+    "title": "冬ざくらイルミネーション",
+    "start_time": "16:30",
+    "end_time": "21:30",
+    "venue": "新川さくら館 広場",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "[開催期間]11月21(土)~12月25(金)"
+   }
+  ]
+ },
+ "2f53999d49c1dbbb9ed66700719987122deea45274f1450df94f1d6b9b5ee18b": {
+  "events": [
+   {
+    "date": "2026-10-15",
+    "end_date": "2026-11-22",
+    "title": "「新川百鬼夜行」限定メニュー販売",
+    "start_time": "10:00",
+    "end_time": "17:00",
+    "venue": "新川さくら館のお休み処(売店)",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "regular_service",
+    "notes": "百目ソフト、雪女ドリンク、封印サワーを販売",
+    "weekday": "木",
+    "confidence": 1.0,
+    "evidence": "販売期間:2026年10月15日(木)~11月22日(日)"
+   }
+  ]
+ },
+ "7d4d623dfd431f4356eda202af8ea41446bf4e3de72e33b3aeedd6f2a1f0c500": {
+  "events": [
+   {
+    "date": "2026-11-22",
+    "end_date": "",
+    "title": "新川百鬼夜行",
+    "start_time": "10:00",
+    "end_time": "16:30",
+    "venue": "新川さくら館および新川周辺",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "妖怪和船や怪談、百鬼夜行行列を予定",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "2026年11月22日(日)"
+   }
+  ]
+ },
+ "d90991907dbced5c75b22c846afffd48b70d048f4ef54ab4e6ef08aa7ffa80ba": {
+  "events": [
+   {
+    "date": "2026-11-14",
+    "end_date": "",
+    "title": "葛西署 かさいやさしいまちづくりふぇすた",
+    "start_time": "10:00",
+    "end_time": "15:00",
+    "venue": "アリオ葛西店ウエストコート",
+    "address": "東京都江戸川区東葛西9丁目3番3号",
+    "kind": "event",
+    "notes": "事前申し込みは不要です。直接会場へお越しください。",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "令和8年11月14日(土曜)"
+   }
+  ]
+ },
+ "5cb9b01c7ea5d0137060a42502e7b6d73e7ca24ab495f6e8206f71f544a75748": {
+  "events": [
+   {
+    "date": "2026-11-07",
+    "end_date": "",
+    "title": "小松川署 二輪車実技教室(サタデーバイクスクール)",
+    "start_time": "10:00",
+    "end_time": "12:00",
+    "venue": "江戸川河川敷(二輪車訓練場)",
+    "address": "東京都江戸川区東小岩3番24",
+    "kind": "event",
+    "notes": "定員30名。電話予約制。参加費無料、傷害保険加入料200円",
+    "weekday": "土",
+    "confidence": 0.95,
+    "evidence": "令和8年11月7日(土曜)"
+   }
+  ]
+ },
+ "7253c05d423d5e2927e5b8e91a185fe41db3248acf355989862c64fa30e5d4c7": {
+  "events": []
+ },
+ "b649cd2233f4a387cffd6477c2a761d90fd8ec71d76c7c0c2e44f47cece2e671": {
+  "events": []
+ },
+ "2c31b907d5bb6e65cec2c33ca7eb73c5cc0c8abb054e0a521ce408a3b600d637": {
+  "events": [
+   {
+    "date": "2026-04-11",
+    "end_date": "",
+    "title": "東京23FC vs東邦チタニウム（関東サッカーリーグ1部）",
+    "start_time": "13:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "4月11日(土) 13:00KO vs東邦チタニウム"
+   },
+   {
+    "date": "2026-05-16",
+    "end_date": "",
+    "title": "東京23FC vs東京ユナイテッドFC（関東サッカーリーグ1部）",
+    "start_time": "13:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "5月16日(土) 13:00KO vs東京ユナイテッドFC"
+   },
+   {
+    "date": "2026-07-26",
+    "end_date": "",
+    "title": "東京23FC vsSHIBUYA CITY FC（関東サッカーリーグ1部）",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "7月26日(日) 17:00KOvsSHIBUYA CITY FC"
+   },
+   {
+    "date": "2026-08-22",
+    "end_date": "",
+    "title": "東京23FC vsエリース豊島FC（関東サッカーリーグ1部）",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "8月22日(土) 17:00KO vsエリース豊島FC"
+   },
+   {
+    "date": "2026-09-05",
+    "end_date": "",
+    "title": "東京23FC vs流通経済大学ドラゴンズ龍ヶ崎（関東サッカーリーグ1部）",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "9月5日(土) 17:00KO vs流通経済大学ドラゴンズ龍ヶ崎"
+   },
+   {
+    "date": "2026-09-13",
+    "end_date": "",
+    "title": "東京23FC vs南葛SC（関東サッカーリーグ1部）",
+    "start_time": "17:30",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "有料試合",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "9月13日(日) 17:30KO vs南葛SC"
+   }
+  ]
  }
 }

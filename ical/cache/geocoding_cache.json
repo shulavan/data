@@ -688,5 +688,35 @@
     "lon": 139.862488,
     "municipality": "江戸川区",
     "provider": "GSI"
+  },
+  "東京都江戸川区中葛西2丁目8番1号": {
+    "lat": 35.672966,
+    "lon": 139.872055,
+    "municipality": "江戸川区",
+    "provider": "GSI"
+  },
+  "江戸川区瑞江2丁目9番5号": {
+    "lat": 35.695156,
+    "lon": 139.895264,
+    "municipality": "江戸川区",
+    "provider": "GSI"
+  },
+  "東京都江戸川区中央4-14-1": {
+    "lat": 35.710968,
+    "lon": 139.867538,
+    "municipality": "江戸川区",
+    "provider": "GSI"
+  },
+  "東京都江戸川区東小松川4-50-1": {
+    "lat": 35.689163,
+    "lon": 139.864517,
+    "municipality": "江戸川区",
+    "provider": "GSI"
+  },
+  "東京都江戸川区瑞江2-9-5": {
+    "lat": 35.695156,
+    "lon": 139.895264,
+    "municipality": "江戸川区",
+    "provider": "GSI"
   }
 }
