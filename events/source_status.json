@@ -2,7 +2,7 @@
   "app_version": "3.2.39",
   "mode": "live",
   "coverage_complete": false,
-  "generated_at": "2026-12-16T00:19:07.892914+09:00",
+  "generated_at": "2026-12-16T18:30:15.514260+09:00",
   "timezone": "Asia/Tokyo",
   "months_requested": 12,
   "scope": "江戸川区内の開催場所を確認できたイベントのみ",
@@ -1424,13 +1424,13 @@
           "error": null
         }
       ],
-      "candidate_urls": 206,
-      "detail_success": 205,
+      "candidate_urls": 207,
+      "detail_success": 206,
       "accepted": 228,
       "rejected": {
         "location_unverified": 19,
         "outside_address": 1,
-        "address_conflicts_or_incomplete": 3
+        "address_conflicts_or_incomplete": 4
       },
       "calendar_view_links": 0,
       "list_view_links": 923,
@@ -1438,7 +1438,7 @@
       "calendar_months_requested": 12,
       "day_detail_pages_requested": 213,
       "day_detail_pages_success": 213,
-      "day_detail_event_links": 1027,
+      "day_detail_event_links": 1028,
       "day_detail_page_failures": 0,
       "day_detail_coverage_ratio": 1.0,
       "site_coverage": {
@@ -1470,7 +1470,7 @@
           ],
           [
             "address_conflicts_or_incomplete",
-            3
+            4
           ],
           [
             "outside_address",
@@ -1630,7 +1630,7 @@
           "えどさと里親説明会"
         ]
       },
-      "previous_accepted": 16,
+      "previous_accepted": 30,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
@@ -1858,8 +1858,8 @@
       "rejected_samples": {
         "no_event_date": [
           "駐車場工事のおしらせ【日程変更 12/9更新】",
-          "エドリク短距離記録会",
-          "edogawa長距離トライアル"
+          "edogawa長距離トライアル",
+          "【江戸川区】当面取り組むスポーツ施設整備事業"
         ],
         "date_without_year": [
           "スピアーズえどりくフィールド",
@@ -2110,7 +2110,7 @@
           "健康enjoyフラダンス教室"
         ]
       },
-      "previous_accepted": 13,
+      "previous_accepted": 15,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
@@ -2467,7 +2467,7 @@
       "name": "タワーホール船堀",
       "url": "https://www.towerhall.jp/events/list/",
       "http_status": 200,
-      "bytes": 96719,
+      "bytes": 96718,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
@@ -2488,7 +2488,7 @@
         {
           "url": "https://www.towerhall.jp/events/feed/",
           "http_status": 200,
-          "bytes": 9423,
+          "bytes": 9551,
           "error": null,
           "attempts": 1,
           "cache_hit": false
@@ -2518,7 +2518,7 @@
       "name": "葛西臨海水族園",
       "url": "https://www.tokyo-zoo.net/zoo/kasai/",
       "http_status": 200,
-      "bytes": 553701,
+      "bytes": 849889,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
@@ -2701,7 +2701,7 @@
           "「新川百鬼夜行」開催報告"
         ]
       },
-      "previous_accepted": 0,
+      "previous_accepted": 1,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
@@ -2717,23 +2717,23 @@
       "name": "江戸川まいぷれ",
       "url": "https://edogawa.mypl.net/event/",
       "http_status": 200,
-      "bytes": 67660,
+      "bytes": 68051,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
       "status": "ok",
-      "total_links": 229,
+      "total_links": 231,
       "same_site_links": 0,
-      "candidate_links": 22,
+      "candidate_links": 23,
       "detail_success": 8,
       "accepted": 8,
       "rejected": {
-        "no_event_date": 16,
+        "no_event_date": 17,
         "date_without_year": 1
       },
       "feed_urls": [],
       "feed_candidates": 0,
-      "skipped_without_event_word": 157,
+      "skipped_without_event_word": 158,
       "skipped_samples": [
         "居酒屋・ダイニングバー",
         "アジア・エスニック料理",
@@ -2745,7 +2745,7 @@
         "寿司(鮨)"
       ],
       "truncated_candidates": 0,
-      "detail_failed": 14,
+      "detail_failed": 15,
       "rejected_samples": {
         "no_event_date": [
           "パソコン関連・パソコン教室",
@@ -2763,7 +2763,7 @@
         "top_rejections": [
           [
             "no_event_date",
-            16
+            17
           ],
           [
             "date_without_year",
@@ -2902,19 +2902,19 @@
       "name": "都立小松川高校",
       "url": "https://www.metro.ed.jp/komatsugawa-h/news/index.html",
       "http_status": 200,
-      "bytes": 109075,
+      "bytes": 109614,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
       "status": "ok",
-      "total_links": 454,
+      "total_links": 456,
       "same_site_links": 0,
-      "candidate_links": 400,
+      "candidate_links": 402,
       "detail_success": 250,
       "accepted": 2,
       "rejected": {
-        "date_without_year": 154,
-        "no_event_date": 89,
+        "date_without_year": 155,
+        "no_event_date": 88,
         "outside_facility_mention:国立科学博物館": 2,
         "outside_facility_mention:日本科学未来館": 1,
         "outside_facility_mention:東京ビッグサイト": 1,
@@ -2933,12 +2933,12 @@
         "在校生・保護者の方へ",
         "卒業生の方へ"
       ],
-      "truncated_candidates": 150,
+      "truncated_candidates": 152,
       "rejected_samples": {
         "date_without_year": [
-          "第4回 小松川サイエンス・プログラムを開催しました。",
-          "12月9日 1学年 理数探究 講演会",
-          "1学年 国際理解探究 ポスター発表"
+          "令和9年度小松川高等学校入学者選抜におけるインターネット出願について",
+          "令和8年度 防災訓練を実施しました!",
+          "第4回 小松川サイエンス・プログラムを開催しました。"
         ],
         "no_event_date": [
           "110期通信 2026年11月 修学旅行特大号 アップロードしました。",
@@ -2966,11 +2966,11 @@
         "top_rejections": [
           [
             "date_without_year",
-            154
+            155
           ],
           [
             "no_event_date",
-            89
+            88
           ],
           [
             "outside_facility_mention:国立科学博物館",
@@ -3299,7 +3299,7 @@
         "特製「来福朱印」をお授け 熊本県山鹿市 彦嶽宮コラボ神社ご祈祷済みの「来福朱印」",
         "福を招く!絵馬くじチャレンジ"
       ],
-      "previous_accepted": 4,
+      "previous_accepted": 5,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
@@ -3360,7 +3360,7 @@
       "name": "船堀シネパル（映画）",
       "url": "https://www.towerhall.jp/movie/",
       "http_status": 200,
-      "bytes": 82152,
+      "bytes": 82151,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
@@ -3403,19 +3403,20 @@
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "tier": "free_only",
-      "accepted": 59,
+      "accepted": 98,
       "rejected": {
-        "past_event": 213,
+        "past_event": 218,
+        "regular_service": 2,
         "weekday_mismatch": 1,
         "date_too_far": 15,
         "multi_venue_rejected": 1,
-        "evidence_not_in_text": 5,
+        "evidence_not_in_text": 7,
         "location_unverified:location_unverified": 1,
         "geocode_failed_or_out_of_bounds": 1,
         "duplicate": 1
       },
-      "calls": 15,
-      "cache_hits": 58,
+      "calls": 8,
+      "cache_hits": 65,
       "skipped_budget": 0,
       "documents": [
         {
@@ -3559,10 +3560,13 @@
         {
           "source": "江戸川区立図書館 イベント情報",
           "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
-          "accepted": 0,
-          "rejected": {},
+          "accepted": 41,
+          "rejected": {
+            "regular_service": 1
+          },
           "fetch": "ok",
-          "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+          "cache": "miss",
+          "extracted": 42
         },
         {
           "source": "江戸川区立図書館 イベント情報",
@@ -3644,21 +3648,8 @@
         },
         {
           "source": "江戸川陸上競技場",
-          "title": "スピアーズえどりくフィールド",
-          "url": "https://www.edogawa-3field.jp/athletics/",
-          "accepted": 2,
-          "rejected": {
-            "past_event": 1,
-            "evidence_not_in_text": 4,
-            "date_too_far": 7
-          },
-          "cache": "hit",
-          "extracted": 14
-        },
-        {
-          "source": "江戸川陸上競技場",
-          "title": "アクセス・周辺多目的トイレ情報",
-          "url": "http://www.edogawa-3field.jp/athletics/access/",
+          "title": "利用案内",
+          "url": "http://www.edogawa-3field.jp/athletics/guidance/",
           "accepted": 0,
           "rejected": {},
           "cache": "hit",
@@ -3666,8 +3657,20 @@
         },
         {
           "source": "江戸川陸上競技場",
-          "title": "利用案内",
-          "url": "http://www.edogawa-3field.jp/athletics/guidance/",
+          "title": "スピアーズえどりくフィールド",
+          "url": "https://www.edogawa-3field.jp/athletics/",
+          "accepted": 0,
+          "rejected": {
+            "evidence_not_in_text": 6,
+            "date_too_far": 7
+          },
+          "cache": "miss",
+          "extracted": 13
+        },
+        {
+          "source": "江戸川陸上競技場",
+          "title": "アクセス・周辺多目的トイレ情報",
+          "url": "http://www.edogawa-3field.jp/athletics/access/",
           "accepted": 0,
           "rejected": {},
           "cache": "hit",
@@ -4069,7 +4072,7 @@
           "url": "https://www.sakurakan-edogawa.jp/topics/contents_type=46#ttl",
           "accepted": 0,
           "rejected": {},
-          "cache": "miss",
+          "cache": "hit",
           "extracted": 0
         },
         {
@@ -4077,8 +4080,11 @@
           "title": "年末年始休館のお知らせ",
           "url": "https://www.sakurakan-edogawa.jp/topics/detail/id=282",
           "accepted": 0,
-          "rejected": {},
-          "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+          "rejected": {
+            "regular_service": 1
+          },
+          "cache": "miss",
+          "extracted": 1
         },
         {
           "source": "新川さくら館",
@@ -4086,7 +4092,7 @@
           "url": "https://www.sakurakan-edogawa.jp/topics/detail/id=285",
           "accepted": 0,
           "rejected": {},
-          "cache": "miss",
+          "cache": "hit",
           "extracted": 0
         },
         {
@@ -4097,7 +4103,7 @@
           "rejected": {
             "past_event": 1
           },
-          "cache": "miss",
+          "cache": "hit",
           "extracted": 1
         },
         {
@@ -4105,8 +4111,11 @@
           "title": "新川百鬼夜行",
           "url": "https://www.sakurakan-edogawa.jp/topics/detail/id=278",
           "accepted": 0,
-          "rejected": {},
-          "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+          "rejected": {
+            "past_event": 1
+          },
+          "cache": "miss",
+          "extracted": 1
         },
         {
           "source": "新川さくら館",
@@ -4116,7 +4125,7 @@
           "rejected": {
             "evidence_not_in_text": 1
           },
-          "cache": "miss",
+          "cache": "hit",
           "extracted": 1
         },
         {
@@ -4127,7 +4136,7 @@
           "rejected": {
             "past_event": 1
           },
-          "cache": "miss",
+          "cache": "hit",
           "extracted": 1
         },
         {
@@ -4138,7 +4147,7 @@
           "rejected": {
             "past_event": 1
           },
-          "cache": "miss",
+          "cache": "hit",
           "extracted": 1
         },
         {
@@ -4200,7 +4209,7 @@
           "url": "https://www.tfd.metro.tokyo.lg.jp/fs/kasai/index.html",
           "accepted": 0,
           "rejected": {},
-          "cache": "miss",
+          "cache": "hit",
           "extracted": 0
         },
         {
@@ -4209,7 +4218,7 @@
           "url": "https://www.tfd.metro.tokyo.lg.jp/fs/koiwa/index.html",
           "accepted": 0,
           "rejected": {},
-          "cache": "miss",
+          "cache": "hit",
           "extracted": 0
         },
         {
@@ -4239,8 +4248,11 @@
           "title": "トップチーム試合日程&結果",
           "url": "https://tokyo23fc.jp/result/",
           "accepted": 0,
-          "rejected": {},
-          "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+          "rejected": {
+            "past_event": 5
+          },
+          "cache": "miss",
+          "extracted": 5
         },
         {
           "source": "東京23FC（えどりく開催）",
@@ -4363,9 +4375,9 @@
           "pages": 0,
           "candidates": 0,
           "page_errors": [
-            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x750adcdde510>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
-            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2026/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x750adcddf1d0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
-            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x750add4008f0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))"
+            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x74644e469d30>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
+            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2026/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x74644e469f40>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
+            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x74644e469ac0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))"
           ],
           "url_context": 1
         },
@@ -4389,14 +4401,14 @@
       "unresolved_venues": [
         "葛西小学校・小岩小学校ほか"
       ],
-      "previous_accepted": 62,
+      "previous_accepted": 59,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
         "top_rejections": [
           [
             "past_event",
-            213
+            218
           ],
           [
             "date_too_far",
@@ -4404,7 +4416,7 @@
           ],
           [
             "evidence_not_in_text",
-            5
+            7
           ]
         ]
       }
@@ -4413,7 +4425,7 @@
   "warnings": [
     "60日超先のイベントを118件除外しました（開始日が2027-02-14より後）。",
     "住所と座標が0.8km以上ずれていたイベント5件の座標を住所から補正しました（詳細: coordinate_validation.samples）。台帳の概算座標の見直しを推奨します。",
-    "UID衝突14件を検出し、終了時刻・会場・タイトルで区別して一意化しました（詳細: quality_audit.uid_collision_details）。",
+    "UID衝突33件を検出し、終了時刻・会場・タイトルで区別して一意化しました（詳細: quality_audit.uid_collision_details）。",
     "えどがわ朝日創業塾（朝日信用金庫公開日程）: communication_failed — HTTPError: 404 Client Error: Not Found for url: https://www.shinkin-sogyo.net/search_seminar/list/detail/id=1454",
     "江戸川区立図書館: communication_failed — SSLError: HTTPSConnectionPool(host='www.library.city.edogawa.tokyo.jp', port=443): Max retries exceeded with url: /toshow/event/ (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
     "江戸川陸上競技場: 候補28件が除外ルールで0件（最多: no_event_date x26）。列対応/フィルター/会場抽出を要確認",
@@ -4431,7 +4443,7 @@
   ],
   "places_master": {
     "added": 0,
-    "alias_added": 1,
+    "alias_added": 0,
     "coords_filled": 0
   },
   "titles_with_leading_label_moved": 10,
@@ -4441,7 +4453,7 @@
     "samples": []
   },
   "place_links": {
-    "linked": 301,
+    "linked": 352,
     "not_linked": 6,
     "moved_to_master_coordinates": 14,
     "multi_venue_skipped": 2
@@ -4454,7 +4466,7 @@
     "policy": "開始日が生成日+60日を超えるイベントを除外。期間イベントの終了日は変更しない。"
   },
   "coordinate_validation": {
-    "events_checked": 280,
+    "events_checked": 331,
     "addresses_queried": 65,
     "unverifiable_addresses": 1,
     "corrected": 5,
@@ -4527,32 +4539,32 @@
     ]
   },
   "geocoding": {
-    "cache_hits": 90,
-    "gsi_queries": 7,
+    "cache_hits": 95,
+    "gsi_queries": 2,
     "nominatim_queries": 1,
-    "success": 5,
+    "success": 0,
     "failed": 2,
     "outside": 0
   },
   "totals": {
-    "raw_records": 454,
-    "unique_events_before_date_window": 427,
+    "raw_records": 493,
+    "unique_events_before_date_window": 478,
     "image_backfill": {
       "attempted": 19,
       "pages_with_image": 14,
       "events_filled": 15
     },
     "removed_beyond_60_days": 118,
-    "unique_events": 309,
-    "deduplicated_records": 145,
-    "with_coordinates": 307,
+    "unique_events": 360,
+    "deduplicated_records": 133,
+    "with_coordinates": 358,
     "without_coordinates": 2,
     "strict_edogawa_only": true
   },
   "quality_audit": {
-    "unique_uid_count": 309,
+    "unique_uid_count": 360,
     "duplicate_uid_count": 0,
-    "uid_collisions_resolved": 14,
+    "uid_collisions_resolved": 33,
     "uid_collision_details": [
       {
         "base_uid": "04587e212b0d8db00ce2dd5b03839d17@edogawa-events.local",
@@ -4709,13 +4721,219 @@
             "source": "AI資料: 清新町 子育てひろば"
           }
         ]
+      },
+      {
+        "base_uid": "0536ce5991f885d65a48fa59bca0c1ec@edogawa-events.local",
+        "events": [
+          {
+            "title": "オリジナルのたこを作ろう!",
+            "start_date": "2027-01-10",
+            "start_time": "14:00",
+            "end_time": "15:00",
+            "venue": "小松川図書館 3階視聴覚室",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
+            "source": "AI資料: 江戸川区立図書館 イベント情報"
+          },
+          {
+            "title": "圓藏亭落語会in東部図書館",
+            "start_date": "2027-01-10",
+            "start_time": "14:00",
+            "end_time": "16:00",
+            "venue": "東部図書館 2階視聴覚室",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
+            "source": "AI資料: 江戸川区立図書館 イベント情報"
+          },
+          {
+            "title": "百人一首かるた大会",
+            "start_date": "2027-01-10",
+            "start_time": "14:00",
+            "end_time": "16:30",
+            "venue": "西葛西図書館 3階ギャラリー",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
+            "source": "AI資料: 江戸川区立図書館 イベント情報"
+          }
+        ]
+      },
+      {
+        "base_uid": "ab3ed31d3535e58f8fdce8b70aaae2f3@edogawa-events.local",
+        "events": [
+          {
+            "title": "TOBU シネマズ 映画上映会『すばらしき世界』",
+            "start_date": "2027-01-11",
+            "start_time": "14:00",
+            "end_time": "16:10",
+            "venue": "東部図書館 2階視聴覚室",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
+            "source": "AI資料: 江戸川区立図書館 イベント情報"
+          },
+          {
+            "title": "みんなでシネマ上映会",
+            "start_date": "2027-01-11",
+            "start_time": "14:00",
+            "end_time": "15:45",
+            "venue": "中央図書館 4階視聴覚ホール",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
+            "source": "AI資料: 江戸川区立図書館 イベント情報"
+          }
+        ]
+      },
+      {
+        "base_uid": "b2b6cf5fa1cf6bdff1abb1aaaee9afd6@edogawa-events.local",
+        "events": [
+          {
+            "title": "としょかんしょくいんの乳児向けおはなし会",
+            "start_date": "2027-01-13",
+            "start_time": "10:30",
+            "end_time": "10:50",
+            "venue": "東部図書館 2階視聴覚室",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
+            "source": "AI資料: 江戸川区立図書館 イベント情報"
+          },
+          {
+            "title": "ボランティアさんのおはなし会(赤ちゃん向け)",
+            "start_date": "2027-01-13",
+            "start_time": "10:30",
+            "end_time": "10:50",
+            "venue": "小松川図書館 3階視聴覚室",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
+            "source": "AI資料: 江戸川区立図書館 イベント情報"
+          },
+          {
+            "title": "乳幼児向けおはなし会",
+            "start_date": "2027-01-13",
+            "start_time": "10:30",
+            "end_time": "10:45",
+            "venue": "松江区民プラザ 2階集会室第3",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
+            "source": "AI資料: 江戸川区立図書館 イベント情報"
+          }
+        ]
+      },
+      {
+        "base_uid": "3162ab0d2dd16b439fdb7fa422150246@edogawa-events.local",
+        "events": [
+          {
+            "title": "知っておきたい お金のはなし2 一般向け",
+            "start_date": "2027-01-16",
+            "start_time": "14:00",
+            "end_time": "15:50",
+            "venue": "東葛西コミュニティ会館 2階集会室1・2",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
+            "source": "AI資料: 江戸川区立図書館 イベント情報"
+          },
+          {
+            "title": "葛西図書館朗読会",
+            "start_date": "2027-01-16",
+            "start_time": "14:00",
+            "end_time": "15:30",
+            "venue": "葛西図書館 3階視聴覚室",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
+            "source": "AI資料: 江戸川区立図書館 イベント情報"
+          }
+        ]
+      },
+      {
+        "base_uid": "cd533f9ecd5d8751acbb451d1dfbc235@edogawa-events.local",
+        "events": [
+          {
+            "title": "中央図書館寄席 新春大笑い",
+            "start_date": "2027-01-17",
+            "start_time": "14:00",
+            "end_time": "15:30",
+            "venue": "中央図書館 4階講習室",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
+            "source": "AI資料: 江戸川区立図書館 イベント情報"
+          },
+          {
+            "title": "日本翻訳大賞スペシャルトークセッション~翻訳家たちが今、話したいこと~",
+            "start_date": "2027-01-17",
+            "start_time": "14:00",
+            "end_time": "15:30",
+            "venue": "篠崎文化プラザ 3階講義室",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
+            "source": "AI資料: 江戸川区立図書館 イベント情報"
+          },
+          {
+            "title": "英語多読くらぶ “E-TadoClub”",
+            "start_date": "2027-01-17",
+            "start_time": "14:00",
+            "end_time": "15:30",
+            "venue": "西葛西図書館 3階視聴覚室",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
+            "source": "AI資料: 江戸川区立図書館 イベント情報"
+          }
+        ]
+      },
+      {
+        "base_uid": "fb970b64645f49316c5515078f5d9c72@edogawa-events.local",
+        "events": [
+          {
+            "title": "おはなし会合同スペシャル1",
+            "start_date": "2027-01-23",
+            "start_time": "14:00",
+            "end_time": "14:20",
+            "venue": "小岩図書館 4階視聴覚室",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
+            "source": "AI資料: 江戸川区立図書館 イベント情報"
+          },
+          {
+            "title": "プロから学ぶ! お金のきほん~はじめての資産づくりと人生設計のポイント!~",
+            "start_date": "2027-01-23",
+            "start_time": "14:00",
+            "end_time": "15:30",
+            "venue": "葛西図書館 3階視聴覚室",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
+            "source": "AI資料: 江戸川区立図書館 イベント情報"
+          }
+        ]
+      },
+      {
+        "base_uid": "cd0cbbe3feef3cdfa85f23ee6cb4a1f3@edogawa-events.local",
+        "events": [
+          {
+            "title": "みんなでシネマ上映会",
+            "start_date": "2027-01-30",
+            "start_time": "14:00",
+            "end_time": "16:00",
+            "venue": "中央図書館 4階視聴覚ホール",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
+            "source": "AI資料: 江戸川区立図書館 イベント情報"
+          },
+          {
+            "title": "新春のクラシックコンサート",
+            "start_date": "2027-01-30",
+            "start_time": "14:00",
+            "end_time": "15:30",
+            "venue": "西葛西図書館 3階ギャラリー",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
+            "source": "AI資料: 江戸川区立図書館 イベント情報"
+          },
+          {
+            "title": "新春を寿ぐ 葛西の里神楽",
+            "start_date": "2027-01-30",
+            "start_time": "14:00",
+            "end_time": "15:00",
+            "venue": "小松川図書館 3階視聴覚室",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
+            "source": "AI資料: 江戸川区立図書館 イベント情報"
+          },
+          {
+            "title": "麻生子八咫の活弁で映画を楽しもう!~ペルシャの音色、サントゥールの生演奏で~",
+            "start_date": "2027-01-30",
+            "start_time": "14:00",
+            "end_time": "15:30",
+            "venue": "葛西図書館 3階視聴覚室",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
+            "source": "AI資料: 江戸川区立図書館 イベント情報"
+          }
+        ]
       }
     ],
     "missing_coordinates": 0,
     "multi_venue_without_single_point": 2,
     "invalid_date_ranges": 0,
     "outside_or_unverified_locations": 0,
-    "events_checked": 309
+    "events_checked": 360
   },
   "primary_source_health": {
     "event_csv_schema_recognized": true,
@@ -4757,7 +4975,7 @@
           ],
           [
             "address_conflicts_or_incomplete",
-            3
+            4
           ],
           [
             "outside_address",
@@ -4767,5 +4985,5 @@
       }
     }
   },
-  "execution_id": "1478d7541961bc6e"
+  "execution_id": "10354e2a35e4bc58"
 }
