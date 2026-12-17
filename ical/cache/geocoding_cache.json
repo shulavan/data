@@ -718,5 +718,11 @@
     "lon": 139.895264,
     "municipality": "江戸川区",
     "provider": "GSI"
+  },
+  "江戸川区南葛西三丁目17番1号": {
+    "lat": 35.650875,
+    "lon": 139.869965,
+    "municipality": "江戸川区",
+    "provider": "GSI"
   }
 }

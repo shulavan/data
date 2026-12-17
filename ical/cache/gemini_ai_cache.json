@@ -3973,12 +3973,6 @@
    }
   ]
  },
- "7253c05d423d5e2927e5b8e91a185fe41db3248acf355989862c64fa30e5d4c7": {
-  "events": []
- },
- "b649cd2233f4a387cffd6477c2a761d90fd8ec71d76c7c0c2e44f47cece2e671": {
-  "events": []
- },
  "a31378984f15f6ad047aa66f425519585417650385734112318445e606319c8f": {
   "events": [
    {
@@ -4571,192 +4565,6 @@
    }
   ]
  },
- "e130cc04e5c59649c814343e6fe878fe813ac34af97d400892a2869ff0b499fa": {
-  "events": [
-   {
-    "date": "2026-12-18",
-    "end_date": "",
-    "title": "駐車場工事",
-    "start_time": "",
-    "end_time": "",
-    "venue": "",
-    "address": "",
-    "kind": "event",
-    "notes": "駐車場奥側のみ駐車可能",
-    "weekday": "金",
-    "confidence": 0.9,
-    "evidence": "日程:令和8年12月11(金).18(金)"
-   },
-   {
-    "date": "2027-01-23",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:1月23日・30日 ... 開始時間:10時~"
-   },
-   {
-    "date": "2027-01-30",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:1月23日・30日 ... 開始時間:10時~"
-   },
-   {
-    "date": "2027-02-13",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:2月13日・27日 ... 開始時間:10時~"
-   },
-   {
-    "date": "2027-02-27",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:2月13日・27日 ... 開始時間:10時~"
-   },
-   {
-    "date": "2027-03-06",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:3月6日・20日 ... 開始時間:10時~"
-   },
-   {
-    "date": "2027-03-20",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:3月6日・20日 ... 開始時間:10時~"
-   },
-   {
-    "date": "2027-01-13",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん 水曜日開催",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 1月13日・27日 ... 水曜日開催"
-   },
-   {
-    "date": "2027-01-27",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん 水曜日開催",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 1月13日・27日 ... 水曜日開催"
-   },
-   {
-    "date": "2027-02-17",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん 水曜日開催",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 2月17日・24日 ... 水曜日開催"
-   },
-   {
-    "date": "2027-02-24",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん 水曜日開催",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 2月17日・24日 ... 水曜日開催"
-   },
-   {
-    "date": "2027-03-17",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん 水曜日開催",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 3月17日・24日 ... 水曜日開催"
-   },
-   {
-    "date": "2027-03-24",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん 水曜日開催",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 3月17日・24日 ... 水曜日開催"
-   }
-  ]
- },
  "db640f553c3a21027074f4d6e1c72bf9b12ddbab22b8ac7baac52ed75d16f402": {
   "events": [
    {
@@ -4811,7 +4619,7 @@
    }
   ]
  },
- "b6ab347f0cad8f9b505ee8d8472f3d36a9ee752a868f610cff71c69de6a4b720": {
+ "5cb9b01c7ea5d0137060a42502e7b6d73e7ca24ab495f6e8206f71f544a75748": {
   "events": [
    {
     "date": "2026-11-07",
@@ -4822,14 +4630,20 @@
     "venue": "江戸川河川敷(二輪車訓練場)",
     "address": "東京都江戸川区東小岩3番24",
     "kind": "event",
-    "notes": "定員30名、電話予約制、参加費無料（傷害保険加入料200円必要）、各自の二輪車持ち込み",
+    "notes": "定員30名・電話予約制・参加費200円(保険料)",
     "weekday": "土",
-    "confidence": 1.0,
+    "confidence": 0.95,
     "evidence": "令和8年11月7日(土曜)"
    }
   ]
  },
- "72d774e3d00455368d33ac4ae43b4617741d1403bf56d4a27b8fed9c06b545da": {
+ "96d4cabcfc2f8c4991973b16c5f09be51547680278e430e396fe8a27b7e51301": {
+  "events": []
+ },
+ "956a3ee055a22b0d6acd42d3dc3c934a0dad0ddc54cbf436baf4d5c715ac00db": {
+  "events": []
+ },
+ "0984910f48c5e3da9d9e02a1ae9d4f62596c9b36edd0cfbd414fc94188a2245a": {
   "events": [
    {
     "date": "2026-04-11",
@@ -4840,7 +4654,7 @@
     "venue": "スピアーズえどりくフィールド",
     "address": "",
     "kind": "event",
-    "notes": "第60回関東サッカーリーグ1部",
+    "notes": "",
     "weekday": "土",
     "confidence": 1.0,
     "evidence": "4月11日(土) 1:00 PM 東京23FC 0 0 東邦チタニウム スピアーズえどりくフィールド"
@@ -4854,7 +4668,7 @@
     "venue": "スピアーズえどりくフィールド",
     "address": "",
     "kind": "event",
-    "notes": "第60回関東サッカーリーグ1部",
+    "notes": "",
     "weekday": "土",
     "confidence": 1.0,
     "evidence": "5月16日(土) 1:00 PM 東京23FC 1 1 東京ユナイテッドFC スピアーズえどりくフィールド"
@@ -4868,7 +4682,7 @@
     "venue": "スピアーズえどりくフィールド",
     "address": "",
     "kind": "event",
-    "notes": "第60回関東サッカーリーグ1部",
+    "notes": "",
     "weekday": "日",
     "confidence": 1.0,
     "evidence": "7月26日(日) 5:00 PM 東京23FC 1 4 SHIBUYA CITY FC スピアーズえどりくフィールド"
@@ -4882,7 +4696,7 @@
     "venue": "スピアーズえどりくフィールド",
     "address": "",
     "kind": "event",
-    "notes": "第60回関東サッカーリーグ1部",
+    "notes": "",
     "weekday": "土",
     "confidence": 1.0,
     "evidence": "9月5日(土) 5:00 PM 東京23FC 4 1 流通経済大学ドラゴンズ龍ヶ崎 スピアーズえどりくフィールド"
@@ -4896,14 +4710,14 @@
     "venue": "スピアーズえどりくフィールド",
     "address": "",
     "kind": "event",
-    "notes": "第60回関東サッカーリーグ1部",
+    "notes": "",
     "weekday": "日",
     "confidence": 1.0,
     "evidence": "9月13日(日) 5:30 PM 東京23FC 2 0 南葛SC スピアーズえどりくフィールド"
    }
   ]
  },
- "24e3a7b5c87131a50dfd735bcf94ab7ac3a94354b0b8ff8057cc38286ca1d7bd": {
+ "79da8aa4e7fb99a9947ac249ab07403551d72d3d8cb584c701db94f361602c38": {
   "events": [
    {
     "date": "2026-04-11",
