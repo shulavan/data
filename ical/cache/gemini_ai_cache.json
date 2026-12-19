@@ -1042,229 +1042,6 @@
    }
   ]
  },
- "6c4186832f58358ea7f36b58a3f48b31c9bd6068a04d06fb791f1caa0fdef29b": {
-  "events": [
-   {
-    "date": "2026-11-03",
-    "title": "第7回 企画展「栄子さんのおめかし展」",
-    "start_time": "",
-    "end_time": "",
-    "venue": "魔法の文学館（江戸川区角野栄子児童文学館）",
-    "address": "東京都江戸川区",
-    "kind": "event",
-    "notes": "第7回 企画展「栄子さんのおめかし展」開幕",
-    "weekday": "火",
-    "confidence": 1.0,
-    "evidence": "2026年11月3日(火・祝)から、第7回目となる 企画展「栄子さんのおめかし展」 を開催します。"
-   },
-   {
-    "date": "2026-10-24",
-    "title": "魔法の文学館 こども秋まつり2026",
-    "start_time": "",
-    "end_time": "",
-    "venue": "魔法の文学館（江戸川区角野栄子児童文学館）",
-    "address": "東京都江戸川区",
-    "kind": "event",
-    "notes": "こどもが主役の秋まつり",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "また、10月24日(土)から、こどもが主役の秋まつり 「魔法の文学館 こども秋まつり2026」 を開催します。"
-   }
-  ]
- },
- "84a9afa03aa3d657836efcc8e9b4f49a6560e3b09c447c21e1a256915706be1a": {
-  "events": [
-   {
-    "date": "2026-10-24",
-    "title": "魔法の文学館 こども秋まつり 2026",
-    "start_time": "10:00",
-    "end_time": "16:00",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "未就学児~中学生対象、入館料のみ",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "2026年10月24日(土)"
-   },
-   {
-    "date": "2026-10-25",
-    "title": "魔法の文学館 こども秋まつり 2026",
-    "start_time": "10:00",
-    "end_time": "16:00",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "未就学児~中学生対象、入館料のみ",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "25日(日)"
-   },
-   {
-    "date": "2026-10-31",
-    "title": "魔法の文学館 こども秋まつり 2026",
-    "start_time": "10:00",
-    "end_time": "16:00",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "未就学児~中学生対象、入館料のみ",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "31日(土)"
-   },
-   {
-    "date": "2026-11-01",
-    "title": "魔法の文学館 こども秋まつり 2026",
-    "start_time": "10:00",
-    "end_time": "16:00",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "未就学児~中学生対象、入館料のみ",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "11月1日(日)"
-   },
-   {
-    "date": "2026-11-03",
-    "title": "魔法の文学館 こども秋まつり 2026",
-    "start_time": "10:00",
-    "end_time": "16:00",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "未就学児~中学生対象、入館料のみ",
-    "weekday": "火",
-    "confidence": 1.0,
-    "evidence": "3日(火・祝)"
-   },
-   {
-    "date": "2026-11-07",
-    "title": "魔法の文学館 こども秋まつり 2026",
-    "start_time": "10:00",
-    "end_time": "16:00",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "未就学児~中学生対象、入館料のみ",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "7日(土)"
-   },
-   {
-    "date": "2026-11-08",
-    "title": "魔法の文学館 こども秋まつり 2026",
-    "start_time": "10:00",
-    "end_time": "16:00",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "未就学児~中学生対象、入館料のみ",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "8日(日)"
-   },
-   {
-    "date": "2026-11-14",
-    "title": "魔法の文学館 こども秋まつり 2026",
-    "start_time": "10:00",
-    "end_time": "16:00",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "未就学児~中学生対象、入館料のみ",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "14日(土)"
-   },
-   {
-    "date": "2026-11-15",
-    "title": "魔法の文学館 こども秋まつり 2026",
-    "start_time": "10:00",
-    "end_time": "16:00",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "未就学児~中学生対象、入館料のみ",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "15日(日)"
-   },
-   {
-    "date": "2026-11-21",
-    "title": "魔法の文学館 こども秋まつり 2026",
-    "start_time": "10:00",
-    "end_time": "16:00",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "未就学児~中学生対象、入館料のみ",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "21日(土)"
-   },
-   {
-    "date": "2026-11-22",
-    "title": "魔法の文学館 こども秋まつり 2026",
-    "start_time": "10:00",
-    "end_time": "16:00",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "未就学児~中学生対象、入館料のみ",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "22日(日)"
-   },
-   {
-    "date": "2026-11-23",
-    "title": "魔法の文学館 こども秋まつり 2026",
-    "start_time": "10:00",
-    "end_time": "16:00",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "未就学児~中学生対象、入館料のみ",
-    "weekday": "月",
-    "confidence": 1.0,
-    "evidence": "23日(月・祝)"
-   }
-  ]
- },
- "fcc655861cdd0332c25806c1b2de703504d74fc3d4a3bace679ddfda90ce2da8": {
-  "events": []
- },
- "83230139f6f610f9507ec62cc80ce21caa8419adebcd4d669bac0d3e36e4251d": {
-  "events": [
-   {
-    "date": "2026-11-03",
-    "title": "ギャラリー第7回 企画展「栄子さんのおめかし展」",
-    "start_time": "",
-    "end_time": "",
-    "venue": "魔法の文学館(江戸川区角野栄子児童文学館)2階ギャラリー",
-    "address": "江戸川区",
-    "kind": "event",
-    "notes": "会期 2026年11月3日(火)~2027年4月5日(月)",
-    "weekday": "火",
-    "confidence": 0.9,
-    "evidence": "会期 2026年11月3日(火)~2027年4月5日(月)"
-   },
-   {
-    "date": "2027-04-05",
-    "title": "ギャラリー第7回 企画展「栄子さんのおめかし展」",
-    "start_time": "",
-    "end_time": "",
-    "venue": "魔法の文学館(江戸川区角野栄子児童文学館)2階ギャラリー",
-    "address": "江戸川区",
-    "kind": "event",
-    "notes": "会期 2026年11月3日(火)~2027年4月5日(月)",
-    "weekday": "月",
-    "confidence": 0.9,
-    "evidence": "会期 2026年11月3日(火)~2027年4月5日(月)"
-   }
-  ]
- },
  "26a28a39515adb544b4b4936fcd68b47925ea2fb491f92e4574d25109e945060": {
   "events": [
    {
@@ -1279,189 +1056,6 @@
     "weekday": "土",
     "confidence": 1.0,
     "evidence": "2026年7月11日(土)10:00~16:00"
-   }
-  ]
- },
- "dc784399bc8dabd26d86f4643d5b30c94eb670d244483a40a191d519fb4f9a35": {
-  "events": []
- },
- "be58c1c9bb4651b5054b788c3993bd7762ef4626e660a915cafc425bd238267a": {
-  "events": []
- },
- "3589192d8fe6007ff24e57da9d9101c7c04559788acc7ab98a42987a080eb0ee": {
-  "events": [
-   {
-    "date": "2026-07-27",
-    "title": "小学生おしごと体験デー",
-    "start_time": "10:00",
-    "end_time": "12:00",
-    "venue": "魔法の文学館",
-    "address": "東京都江戸川区南葛西7-3-1 なぎさ公園内",
-    "kind": "event",
-    "notes": "対象: 小学生 / 定員: 各日6名 / 料金: 入館料のみ",
-    "weekday": "月",
-    "confidence": 0.9,
-    "evidence": "2026年7月27日(月)"
-   },
-   {
-    "date": "2026-08-05",
-    "title": "小学生おしごと体験デー",
-    "start_time": "10:00",
-    "end_time": "12:00",
-    "venue": "魔法の文学館",
-    "address": "東京都江戸川区南葛西7-3-1 なぎさ公園内",
-    "kind": "event",
-    "notes": "対象: 小学生 / 定員: 各日6名 / 料金: 入館料のみ",
-    "weekday": "水",
-    "confidence": 0.8,
-    "evidence": "8月5日(水)"
-   },
-   {
-    "date": "2026-08-10",
-    "title": "小学生おしごと体験デー",
-    "start_time": "10:00",
-    "end_time": "12:00",
-    "venue": "魔法の文学館",
-    "address": "東京都江戸川区南葛西7-3-1 なぎさ公園内",
-    "kind": "event",
-    "notes": "対象: 小学生 / 定員: 各日6名 / 料金: 入館料のみ",
-    "weekday": "月",
-    "confidence": 0.8,
-    "evidence": "8月10日(月)"
-   },
-   {
-    "date": "2026-08-21",
-    "title": "小学生おしごと体験デー",
-    "start_time": "10:00",
-    "end_time": "12:00",
-    "venue": "魔法の文学館",
-    "address": "東京都江戸川区南葛西7-3-1 なぎさ公園内",
-    "kind": "event",
-    "notes": "対象: 小学生 / 定員: 各日6名 / 料金: 入館料のみ",
-    "weekday": "金",
-    "confidence": 0.8,
-    "evidence": "8月21日(金)"
-   },
-   {
-    "date": "2026-08-29",
-    "title": "小学生おしごと体験デー",
-    "start_time": "10:00",
-    "end_time": "12:00",
-    "venue": "魔法の文学館",
-    "address": "東京都江戸川区南葛西7-3-1 なぎさ公園内",
-    "kind": "event",
-    "notes": "対象: 小学生 / 定員: 各日6名 / 料金: 入館料のみ",
-    "weekday": "土",
-    "confidence": 0.8,
-    "evidence": "8月29日(土)"
-   }
-  ]
- },
- "ff861b3b934547260e3fabfc106b5b49b1372a50c70b59d1b946e1d3b695b5cc": {
-  "events": [
-   {
-    "date": "2026-07-23",
-    "title": "アッチに会える 「おばけのアッチ わくわくグリーティング!」",
-    "start_time": "",
-    "end_time": "",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "2ショット撮影可能",
-    "weekday": "木",
-    "confidence": 1.0,
-    "evidence": "2026年7月23日(木)~26日(日)"
-   },
-   {
-    "date": "2026-07-24",
-    "title": "アッチに会える 「おばけのアッチ わくわくグリーティング!」",
-    "start_time": "",
-    "end_time": "",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "2ショット撮影可能",
-    "weekday": "金",
-    "confidence": 1.0,
-    "evidence": "2026年7月23日(木)~26日(日)"
-   },
-   {
-    "date": "2026-07-25",
-    "title": "アッチに会える 「おばけのアッチ わくわくグリーティング!」",
-    "start_time": "",
-    "end_time": "",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "2ショット撮影可能",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "2026年7月23日(木)~26日(日)"
-   },
-   {
-    "date": "2026-07-26",
-    "title": "アッチに会える 「おばけのアッチ わくわくグリーティング!」",
-    "start_time": "",
-    "end_time": "",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "2ショット撮影可能",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "2026年7月23日(木)~26日(日)"
-   },
-   {
-    "date": "2026-08-27",
-    "title": "アッチに会える 「おばけのアッチ わくわくグリーティング!」",
-    "start_time": "",
-    "end_time": "",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "2ショット撮影可能",
-    "weekday": "木",
-    "confidence": 1.0,
-    "evidence": "8月27日(木)~30日(日)"
-   },
-   {
-    "date": "2026-08-28",
-    "title": "アッチに会える 「おばけのアッチ わくわくグリーティング!」",
-    "start_time": "",
-    "end_time": "",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "2ショット撮影可能",
-    "weekday": "金",
-    "confidence": 1.0,
-    "evidence": "8月27日(木)~30日(日)"
-   },
-   {
-    "date": "2026-08-29",
-    "title": "アッチに会える 「おばけのアッチ わくわくグリーティング!」",
-    "start_time": "",
-    "end_time": "",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "2ショット撮影可能",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "8月27日(木)~30日(日)"
-   },
-   {
-    "date": "2026-08-30",
-    "title": "アッチに会える 「おばけのアッチ わくわくグリーティング!」",
-    "start_time": "",
-    "end_time": "",
-    "venue": "魔法の文学館",
-    "address": "",
-    "kind": "event",
-    "notes": "2ショット撮影可能",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "8月27日(木)~30日(日)"
    }
   ]
  },
@@ -2609,192 +2203,6 @@
    }
   ]
  },
- "6af25ff8ad7e9e9a05bd9910a9003efeee2abf27617a6149ab9cef573fd203a9": {
-  "events": [
-   {
-    "date": "2026-11-29",
-    "end_date": "",
-    "title": "パークヨガ in なぎさ公園",
-    "start_time": "09:00",
-    "end_time": "10:00",
-    "venue": "総合レクリエーション公園 なぎさ公園展望の丘",
-    "address": "東京都江戸川区南葛西7丁目3番1号",
-    "kind": "event",
-    "notes": "定員8名、参加費1500円、要予約",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "11月29日(日) 9:00~10:00"
-   }
-  ]
- },
- "8ef8df1ef4b364a6a363bc2c882dc5c1a3e0a153f4d440295190bd87f3802687": {
-  "events": [
-   {
-    "date": "2026-11-29",
-    "end_date": "",
-    "title": "愛犬との暮らし方教室",
-    "start_time": "10:00",
-    "end_time": "11:30",
-    "venue": "新左近川親水公園ドッグラン",
-    "address": "東京都江戸川区臨海町2丁目 二丁目団地前",
-    "kind": "event",
-    "notes": "定員:20組 参加費:500円 雨天中止",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "日 時:2026年11月29日(日)10:00~11:30"
-   }
-  ]
- },
- "c526892046b758a8fba061ba29d6168dc345acfc4c14cd9bf8caf43c315a083a": {
-  "events": [
-   {
-    "date": "2026-12-06",
-    "end_date": "",
-    "title": "みんなでわくわく!クリスマス",
-    "start_time": "13:30",
-    "end_time": "15:00",
-    "venue": "総合レクリエーション公園サービスセンター前集合 (ファミリースポーツ広場)",
-    "address": "",
-    "kind": "event",
-    "notes": "定員:20名 料金:500円 雨天決行",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "日付:2026年12月6日(日)"
-   }
-  ]
- },
- "88f8726569c32cbb37bb0ebcfbe0c621e40ace1f1e2ebc611f0cc489d2b48064": {
-  "events": [
-   {
-    "date": "2026-12-12",
-    "end_date": "",
-    "title": "クリスマス飾りを作ろう!",
-    "start_time": "10:30",
-    "end_time": "12:00",
-    "venue": "総合レクリエーション公園ファミリースポーツ広場 サービスセンター内屋内ひろば",
-    "address": "東京都江戸川区南葛西3-17-1",
-    "kind": "event",
-    "notes": "定員各回15名、料金1,000円(作品1つにつき)、要申込",
-    "weekday": "土",
-    "confidence": 0.95,
-    "evidence": "日付:2026年12月12日(土) 場所:総合レクリエーション公園"
-   },
-   {
-    "date": "2026-12-12",
-    "end_date": "",
-    "title": "クリスマス飾りを作ろう!",
-    "start_time": "13:30",
-    "end_time": "15:00",
-    "venue": "総合レクリエーション公園ファミリースポーツ広場 サービスセンター内屋内ひろば",
-    "address": "東京都江戸川区南葛西3-17-1",
-    "kind": "event",
-    "notes": "定員各回15名、料金1,000円(作品1つにつき)、要申込",
-    "weekday": "土",
-    "confidence": 0.95,
-    "evidence": "日付:2026年12月12日(土) 時間:110時30分~12時00分 ➁13時30分~15時00分"
-   }
-  ]
- },
- "673b9102fb4009f075349a02420681a023ffb33bf1d3ad3e91249035f028a625": {
-  "events": [
-   {
-    "date": "2026-12-20",
-    "end_date": "",
-    "title": "かけっこ教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "ファミリースポーツ広場トラックレーンエリア",
-    "address": "",
-    "kind": "event",
-    "notes": "テーマは「走って、つないで、競争しよう! 」2部制で実施",
-    "weekday": "日",
-    "confidence": 0.95,
-    "evidence": "12月20日(日)の開催となります。"
-   }
-  ]
- },
- "d15019a353a99439a5bc7fec5f687380772c3fce1ded1883a02db96e58c8952d": {
-  "events": [
-   {
-    "date": "2026-12-26",
-    "end_date": "",
-    "title": "ミニ門松を作ろう! (①)",
-    "start_time": "10:00",
-    "end_time": "11:30",
-    "venue": "総合レクリエーション公園サービスセンター前",
-    "address": "",
-    "kind": "event",
-    "notes": "ペットボトル持参1,000円 / 土台使用1,500円 定員各回16名 事前予約制",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "2026年12月26日(土) 110:00~11:30"
-   },
-   {
-    "date": "2026-12-26",
-    "end_date": "",
-    "title": "ミニ門松を作ろう! (②)",
-    "start_time": "13:30",
-    "end_time": "15:00",
-    "venue": "総合レクリエーション公園サービスセンター前",
-    "address": "",
-    "kind": "event",
-    "notes": "ペットボトル持参1,000円 / 土台使用1,500円 定員各回16名 事前予約制",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "➁13:30~15:00"
-   }
-  ]
- },
- "4c380a8c74f2328af67711d063dc4cd0537de96755e6b5a37138301df0b155fc": {
-  "events": [
-   {
-    "date": "2026-12-16",
-    "end_date": "",
-    "title": "クリスマス特別企画!英語でベビー&ママヨガ",
-    "start_time": "09:30",
-    "end_time": "10:15",
-    "venue": "総合レクリエーション公園ファミリースポーツ広場 サービスセンター内屋内ひろば",
-    "address": "東京都江戸川区南葛西3-17-1",
-    "kind": "event",
-    "notes": "対象:首が座った赤ちゃん~1人で自由に歩けるお子様、定員:各回親子8組、参加費:1,500円",
-    "weekday": "水",
-    "confidence": 0.95,
-    "evidence": "日 付:2026年12月16日(水)"
-   },
-   {
-    "date": "2026-12-16",
-    "end_date": "",
-    "title": "クリスマス特別企画!英語でベビー&ママヨガ",
-    "start_time": "10:30",
-    "end_time": "11:15",
-    "venue": "総合レクリエーション公園ファミリースポーツ広場 サービスセンター内屋内ひろば",
-    "address": "東京都江戸川区南葛西3-17-1",
-    "kind": "event",
-    "notes": "対象:1人で自由に歩ける・未就学児までのお子様、定員:各回親子8組、参加費:1,500円",
-    "weekday": "水",
-    "confidence": 0.95,
-    "evidence": "日 付:2026年12月16日(水)"
-   }
-  ]
- },
- "2d0f5454541112162ba95cc2ceb461d184dfeea55c2c91dd264c6ac4baf41f15": {
-  "events": [
-   {
-    "date": "2026-11-28",
-    "end_date": "",
-    "title": "ノルディックスローウォーキング",
-    "start_time": "10:00",
-    "end_time": "12:00",
-    "venue": "ファミリースポーツ広場 総合レクリエーション公園サービスセンター前",
-    "address": "東京都江戸川区南葛西3丁目17番1号",
-    "kind": "event",
-    "notes": "対象: 60歳以上 男女、定員: 15名、参加費: 1,000円",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "2026年11月28日(土)に「ノルディックスローウォーキング」を開催いたします。"
-   }
-  ]
- },
  "4d2f27c201456c43e5b36504d77f9e66994bfc7a2003a37a16505502ff11e0d0": {
   "events": [
    {
@@ -3571,192 +2979,6 @@
     "weekday": "土",
     "confidence": 1.0,
     "evidence": "日時:2026年2月14日(土)10:00~15:00"
-   }
-  ]
- },
- "251b11e9c8437c19c5d66326b381b2fc68144773170f21158ed3de0369cd5cf4": {
-  "events": [
-   {
-    "date": "2026-12-04",
-    "end_date": "",
-    "title": "eyelet (eyelet / FIXED / SESTEAR)",
-    "start_time": "20:30",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:¥1500 (+1Drink order)",
-    "weekday": "金",
-    "confidence": 1.0,
-    "evidence": "2026年12月04日(金)"
-   },
-   {
-    "date": "2026-12-05",
-    "end_date": "",
-    "title": "133-individuals (133-individuals / ue 魚田二月 O’tiempoman iraniran SCGT)",
-    "start_time": "18:00",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:2500yen (+1Drink order)",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "2026年12月05日(土)"
-   },
-   {
-    "date": "2026-12-10",
-    "end_date": "",
-    "title": "BAR LOUNGE (BAR / 居酒屋 営業)",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:charge free (要Drink order)",
-    "weekday": "木",
-    "confidence": 1.0,
-    "evidence": "2026年12月10日(木)"
-   },
-   {
-    "date": "2026-12-11",
-    "end_date": "",
-    "title": "POP DEM DOORS (J.COLUMBUS x BLAH-MUZIK / Kiu / UMBRO / MTBOOK / SKI7 / IC5L4VE / bl00dR4y / KN)",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:¥1500 (+1Drink order)",
-    "weekday": "金",
-    "confidence": 1.0,
-    "evidence": "2026年12月11日(金)"
-   },
-   {
-    "date": "2026-12-12",
-    "end_date": "",
-    "title": "The Battle of Armageddon vol.9 (ZONE(静岡) / SAIGAN TERROR / FEROCIOUS X / SECOND TO NONE)",
-    "start_time": "18:30",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:3000yen (+1Drink order)",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "2026年12月12日(土)"
-   },
-   {
-    "date": "2026-12-13",
-    "end_date": "",
-    "title": "BUSHBASH ZINE MEETING #2 (J.COLUMBUS(WDsounds) Conteksts distribution 憲法と日常 MSR TOKYO SEASON OFF 宮崎希沙 KN(BUSHBASH) vegan snack/sweets: miss-o)",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:1000yen (+1Drink order)",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "2026年12月13日(日)"
-   },
-   {
-    "date": "2026-12-16",
-    "end_date": "",
-    "title": "NEXT FAVS (music: knd medium fish Petit Angel(死体カセット) シュク KRS(ZENOISE) ebatee &many more)",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:¥1000 (w/1d)",
-    "weekday": "水",
-    "confidence": 1.0,
-    "evidence": "2026年12月16日(水)"
-   },
-   {
-    "date": "2026-12-17",
-    "end_date": "",
-    "title": "KOIWA EXTREME 15 (PSUDOKU (Norway) / ABC BUTCHER / SHINDA SAIBO NO KATAMARI / SEEPING PROTOPLASM)",
-    "start_time": "19:00",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:3000yen (+1Drink order)",
-    "weekday": "木",
-    "confidence": 1.0,
-    "evidence": "2026年12月17日(木)"
-   },
-   {
-    "date": "2026-12-18",
-    "end_date": "",
-    "title": "DISCONTENT japan tour (DISCONTENT(northeast/us) MENOS OF MAJORITY SYNDIKATE)",
-    "start_time": "19:30",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:presale ¥4500 (+1Drink order)",
-    "weekday": "金",
-    "confidence": 1.0,
-    "evidence": "2026年12月18日(金)"
-   },
-   {
-    "date": "2026-12-19",
-    "end_date": "",
-    "title": "EXPLOSION GUT presents (AFTERDISMANTLING ANALSKULLFUCK BOTTON BENJO geji GUT EXPLOSION 蜜糖豚汁 / HONEY SLOPPY PIGGY (中国) SUICIDE SOLUTION , -DISTRO- SNAKE DOG RECORDINGS Happy Despatch Productions)",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:3000 / 3500yen (+1Drink order)",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "2026年12月19日(土)"
-   },
-   {
-    "date": "2026-12-26",
-    "end_date": "",
-    "title": "DJ HOLIDAY presents (tba)",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:tba (+1Drink order)",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "2026年12月26日(土)"
-   },
-   {
-    "date": "2026-12-27",
-    "end_date": "",
-    "title": "LFQ”大東の塔” release party (tba)",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:tba (+1Drink order)",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "2026年12月27日(日)"
-   },
-   {
-    "date": "2026-12-29",
-    "end_date": "",
-    "title": "DISTRO DAY year end special 2026 (tba)",
-    "start_time": "",
-    "end_time": "",
-    "venue": "BUSHBASH",
-    "address": "",
-    "kind": "event",
-    "notes": "ADV/DOOR:tba (+1Drink order)",
-    "weekday": "火",
-    "confidence": 1.0,
-    "evidence": "2026年12月29日(火)"
    }
   ]
  },
@@ -4545,45 +3767,6 @@
    }
   ]
  },
- "d90991907dbced5c75b22c846afffd48b70d048f4ef54ab4e6ef08aa7ffa80ba": {
-  "events": [
-   {
-    "date": "2026-11-14",
-    "end_date": "",
-    "title": "葛西署 かさいやさしいまちづくりふぇすた",
-    "start_time": "10:00",
-    "end_time": "15:00",
-    "venue": "アリオ葛西店ウエストコート",
-    "address": "東京都江戸川区東葛西9丁目3番3号",
-    "kind": "event",
-    "notes": "事前申し込み不要。ステージ発表、警察車両展示など。",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "令和8年11月14日(土曜)"
-   }
-  ]
- },
- "30abcf9533af6250de880f67a1647b49550250634f7739b5979ec4ced1134553": {
-  "events": [
-   {
-    "date": "2027-01-24",
-    "end_date": "",
-    "title": "地下鉄博物館で広報活動",
-    "start_time": "",
-    "end_time": "",
-    "venue": "地下鉄博物館",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "日",
-    "confidence": 0.9,
-    "evidence": "令和9年1月24日(日)に地下鉄博物館で広報活動"
-   }
-  ]
- },
- "51c8df93ca481d5baef1ae59d5ce249fb48d7ea78a8481ad9bc909e6cbd194d7": {
-  "events": []
- },
  "84b4d70f7171d99fa10ce2432477c693f3c6e51e4a5abc85f679a0d80288c982": {
   "events": [
    {
@@ -4658,7 +3841,82 @@
    }
   ]
  },
- "0947e28a838b9fe21c4d56d9769bcd59602bdcbb7ebb5a3b3c988acae2d7c427": {
+ "2dee59618e688f142ea0ef473887ca8b2fbe33dc23910dc480d0983f8ea376e5": {
+  "events": [
+   {
+    "date": "2026-11-14",
+    "end_date": "2027-03-14",
+    "title": "印象派の夜明け前 バルビゾン派 Barbizon",
+    "start_time": "",
+    "end_time": "",
+    "venue": "関口美術館 東館",
+    "address": "東京都江戸川区中葛西6-15-7",
+    "kind": "event",
+    "notes": "東館 一般1500円 学生800円",
+    "weekday": "",
+    "confidence": 1.0,
+    "evidence": "2026年11月14日~2027年03月14日"
+   }
+  ]
+ },
+ "9c9807208baad3d5a0fec527b443f19555df941b762daaff8960f4a55b9e5048": {
+  "events": [
+   {
+    "date": "2026-10-31",
+    "end_date": "2027-03-14",
+    "title": "戦後日本を代表する彫刻家「柳原義達の世界・人体」",
+    "start_time": "",
+    "end_time": "",
+    "venue": "関口美術館 本館",
+    "address": "東京都江戸川区中葛西6-7-12 アルトジャルダン1F",
+    "kind": "event",
+    "notes": "一般1500円 学生800円",
+    "weekday": "",
+    "confidence": 1.0,
+    "evidence": "2026年10月31日~2027年03月14日"
+   }
+  ]
+ },
+ "38e8f75daec0bd37b3f9ae1e2de6c94be514aae67e51230692d37bbb2aba5fef": {
+  "events": [
+   {
+    "date": "2026-11-14",
+    "end_date": "",
+    "title": "葛西署 かさいやさしいまちづくりふぇすた",
+    "start_time": "10:00",
+    "end_time": "15:00",
+    "venue": "アリオ葛西店ウエストコート",
+    "address": "東京都江戸川区東葛西9丁目3番3号",
+    "kind": "event",
+    "notes": "事前申し込み不要。ステージ発表、パトカー展示、キャラクターふれあいなど。",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "令和8年11月14日(土曜)"
+   }
+  ]
+ },
+ "160ca6d1be369cd4ad54388462d1d732d33732877aa25806c29fe7ad568a23af": {
+  "events": [
+   {
+    "date": "2027-01-24",
+    "end_date": "",
+    "title": "地下鉄博物館での広報活動",
+    "start_time": "",
+    "end_time": "",
+    "venue": "地下鉄博物館",
+    "address": "",
+    "kind": "event",
+    "notes": "広報活動の実施",
+    "weekday": "日",
+    "confidence": 0.9,
+    "evidence": "令和9年1月24日(日)に地下鉄博物館で広報活動を実施します!"
+   }
+  ]
+ },
+ "beb1ce58abe08d039d8e7c7ac1c8efc72f8bbb4e751418def328516cc26abed4": {
+  "events": []
+ },
+ "89c7144b1be837a6a4618d2135349077dd2fd2934fb743df4b7571d49860fe51": {
   "events": [
    {
     "date": "2026-04-11",
@@ -4743,42 +4001,6 @@
     "weekday": "日",
     "confidence": 1.0,
     "evidence": "9月13日(日) 17:30KO vs南葛SC"
-   }
-  ]
- },
- "2dee59618e688f142ea0ef473887ca8b2fbe33dc23910dc480d0983f8ea376e5": {
-  "events": [
-   {
-    "date": "2026-11-14",
-    "end_date": "2027-03-14",
-    "title": "印象派の夜明け前 バルビゾン派 Barbizon",
-    "start_time": "",
-    "end_time": "",
-    "venue": "関口美術館 東館",
-    "address": "東京都江戸川区中葛西6-15-7",
-    "kind": "event",
-    "notes": "東館 一般1500円 学生800円",
-    "weekday": "",
-    "confidence": 1.0,
-    "evidence": "2026年11月14日~2027年03月14日"
-   }
-  ]
- },
- "9c9807208baad3d5a0fec527b443f19555df941b762daaff8960f4a55b9e5048": {
-  "events": [
-   {
-    "date": "2026-10-31",
-    "end_date": "2027-03-14",
-    "title": "戦後日本を代表する彫刻家「柳原義達の世界・人体」",
-    "start_time": "",
-    "end_time": "",
-    "venue": "関口美術館 本館",
-    "address": "東京都江戸川区中葛西6-7-12 アルトジャルダン1F",
-    "kind": "event",
-    "notes": "一般1500円 学生800円",
-    "weekday": "",
-    "confidence": 1.0,
-    "evidence": "2026年10月31日~2027年03月14日"
    }
   ]
  }

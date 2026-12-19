@@ -6,11 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:江戸川区内イベントカレンダー
 X-WR-TIMEZONE:Asia/Tokyo
 X-WR-CALDESC:開催場所が江戸川区内と確認できたイベントのみを収録した非公式カレンダー
-X-EDOGAWA-EXECUTION-ID:221f57f41b7a713c
-X-EDOGAWA-GENERATED-AT:2026-12-19T09:06:15.035311+09:00
+X-EDOGAWA-EXECUTION-ID:5c7da1db38c7fbdc
+X-EDOGAWA-GENERATED-AT:2026-12-20T08:50:09.075629+09:00
 BEGIN:VEVENT
 UID:440bb524162767a59d4da1a7496eeb7c@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20261031
@@ -29,36 +29,8 @@ PRIORITY:4
 CATEGORIES:博物館-美術館
 END:VEVENT
 BEGIN:VEVENT
-UID:e99beccbe6a7eea61771f42d468e7921@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261225
-SUMMARY:ゴジラ-0.0 [映画]
-DESCRIPTION:詳細: https://www.towerhall.jp/movie/\n会場: 船堀シネ
- パル(タワーホール船堀)\n住所: 東京都江戸川区タワー
- ホール船堀(東京都江戸川区船堀4-1-1)\n情報元: 船堀シ
- ネパル（映画）\n画像: https://www.towerhall.jp/tower/wp-content
- /uploads/2024/12/WEB用_ゴジラ-0.0_メインカット.jpg\n上映時
- 刻: 10:00 / 12:50 / 15:40 / 18:30(上映時間 135分)\n上映時刻・
- 期間は変更になる場合があります。タワーホール船堀
- の休館日(年末年始など)は上映がありません。\n作品
- 公式サイト: https://godzilla-minuszero.toho-movie.jp/\n参照元: h
- ttps://www.towerhall.jp/movie/
-URL:https://www.towerhall.jp/movie/
-LOCATION:船堀シネパル(タワーホール船堀) 東京都江戸川
- 区タワーホール船堀(東京都江戸川区船堀4-1-1)
-GEO:35.684179;139.865468
-X-EDOGAWA-PLACE-ID:ep_35f57ffa
-PRIORITY:5
-CATEGORIES:映画
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.towerhall.jp/tower/wp-content/u
- ploads/2024/12/WEB用_ゴジラ-0.0_メインカット.jpg
-END:VEVENT
-BEGIN:VEVENT
 UID:5bde4329ba1be0dc4884a9b7c11c7952@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20261114
@@ -78,7 +50,7 @@ CATEGORIES:博物館-美術館
 END:VEVENT
 BEGIN:VEVENT
 UID:3f0dc8bdc8af545879d514e0096c1528@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20261121
@@ -111,62 +83,8 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
  153/img_2440.jpg
 END:VEVENT
 BEGIN:VEVENT
-UID:b0df6c6f98bfd20525dfcbabb2d12a08@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261225
-SUMMARY:わたしの知らない子どもたち [映画]
-DESCRIPTION:詳細: https://www.towerhall.jp/movie/\n会場: 船堀シネ
- パル(タワーホール船堀)\n住所: 東京都江戸川区タワー
- ホール船堀(東京都江戸川区船堀4-1-1)\n情報元: 船堀シ
- ネパル（映画）\n画像: https://www.towerhall.jp/tower/wp-content
- /uploads/2024/02/メイン-1.jpg\n上映時刻: 10:30(上映時間 150
- 分)\n上映時刻・期間は変更になる場合があります。タ
- ワーホール船堀の休館日(年末年始など)は上映があり
- ません。\n参照元: https://www.towerhall.jp/movie/
-URL:https://www.towerhall.jp/movie/
-LOCATION:船堀シネパル(タワーホール船堀) 東京都江戸川
- 区タワーホール船堀(東京都江戸川区船堀4-1-1)
-GEO:35.684179;139.865468
-X-EDOGAWA-PLACE-ID:ep_35f57ffa
-PRIORITY:5
-CATEGORIES:映画
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.towerhall.jp/tower/wp-content/u
- ploads/2024/02/メイン-1.jpg
-END:VEVENT
-BEGIN:VEVENT
-UID:a432712a134274eefbf8dfd1809974bf@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261225
-SUMMARY:太陽を盗んだ男/4Kデジタルリマスター [映画]
-DESCRIPTION:詳細: https://www.towerhall.jp/movie/\n会場: 船堀シネ
- パル(タワーホール船堀)\n住所: 東京都江戸川区タワー
- ホール船堀(東京都江戸川区船堀4-1-1)\n情報元: 船堀シ
- ネパル（映画）\n画像: https://www.towerhall.jp/tower/wp-content
- /uploads/2024/02/TN_pos_260918_RGB（Webほか画面表示向け）-scal
- ed.jpg\n上映時刻: 13:40 / 18:00(上映時間 147分)\n上映時刻
- ・期間は変更になる場合があります。タワーホール船
- 堀の休館日(年末年始など)は上映がありません。\n参
- 照元: https://www.towerhall.jp/movie/
-URL:https://www.towerhall.jp/movie/
-LOCATION:船堀シネパル(タワーホール船堀) 東京都江戸川
- 区タワーホール船堀(東京都江戸川区船堀4-1-1)
-GEO:35.684179;139.865468
-X-EDOGAWA-PLACE-ID:ep_35f57ffa
-PRIORITY:5
-CATEGORIES:映画
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.towerhall.jp/tower/wp-content/u
- ploads/2024/02/TN_pos_260918_RGB（Webほか画面表示向け）-scaled
- .jpg
-END:VEVENT
-BEGIN:VEVENT
 UID:c62fbfe026de8c0cb5c4a840113392a7@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20261212
@@ -251,7 +169,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:2e4a9e9562205f0a7881ccd601a23602@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20261215
@@ -278,7 +196,7 @@ CATEGORIES:博物館-美術館
 END:VEVENT
 BEGIN:VEVENT
 UID:0c4d4199be3fff865980df8b204355b1@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20261216
@@ -360,836 +278,8 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/70
  074/jinkenomote.jpg
 END:VEVENT
 BEGIN:VEVENT
-UID:d35531347a5bf0a13c1054bf5f613bc9@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T000000Z
-DTEND:20261219T030000Z
-SUMMARY:東部区民館 駐車場で大型プラスチックボックス
- 臨時回収を行います。 [区公式]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/26puratobu.ht
- ml\n会場: 東部区民館 駐車場\n住所: 江戸川区東瑞江1丁
- 目17番1号\n情報元: 江戸川区公式イベントカレンダー\n
- 画像: https://www.city.edogawa.tokyo.jp/images/74263/ogatapura.jpg\n
- 更新日:2026年9月15日\n東部区民館 駐車場で大型プラス
- チックボックス臨時回収を行います。\n大型プラスチ
- ックボックスのリサイクル回収を東部区民館駐車場で
- 行います。ご家庭で不用となった大型プラスチックボ
- ックスをぜひお持ち込みください。\n開催日時\n2026年1
- 2月19日(土曜日)9時00分から12時00分\n申し込み\n不要\n場
- 所\n東部区民館 駐車場\n住所\n江戸川区東瑞江1丁目17
- 番1号\n内容\nプラスチックごみのさらなるリサイクル
- を促進するため、大型プラスチックボックスの臨時回
- 収を行います。\nホームページ\n大型プラスチックボ
- ックス臨時回収\n費用\n無料\n問合せ\n清掃課資源循環
- 推進係 電話:03-5662-1689\n主催\n江戸川区清掃課\n参照元:
-  https://www.city.edogawa.tokyo.jp/event/26puratobu.html
-URL:https://www.city.edogawa.tokyo.jp/event/26puratobu.html
-LOCATION:東部区民館 駐車場 江戸川区東瑞江1丁目17番1号
-GEO:35.689891;139.899532
-X-EDOGAWA-PLACE-ID:ep_9bcf986c
-PRIORITY:1
-CATEGORIES:区公式
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/74
- 263/ogatapura.jpg
-END:VEVENT
-BEGIN:VEVENT
-UID:d0cc55cd6cf40ed8041a983bd05065c2@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T000000Z
-DTEND:20261219T080000Z
-SUMMARY:一之江抹香亭江戸園芸植物展示「春の七草展」 [
- 区公式]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/makko1212.htm
- l\n会場: 一之江抹香亭\n住所: 江戸川区一之江5丁目13番
- 16号\n情報元: 江戸川区公式イベントカレンダー\n画像:
-  https://www.city.edogawa.tokyo.jp/images/75170/nanakusaten.jpg\n更新
- 日:2026年11月11日\n一之江抹香亭江戸園芸植物展示「春
- の七草展」\n春の七草に区特産の小松菜を加えた大き
- な寄せ植えかごや、正月に関連する植物を展示します
- 。\n開催日時\n2026年12月12日(土曜日)から2027年1月7日(木
- 曜日)\n9時~17時\n【休館日】12月29日(火曜日)~1月3日(日
- 曜日)\n申し込み\n不要\n場所\n一之江抹香亭\n住所\n江
- 戸川区一之江5丁目13番16号\n内容\n春の七草に区特産の
- 小松菜を加えた大きな寄せ植えかごや、正月に関連す
- る植物を展示します。\n費用\n無料\n問合せ\n一之江抹
- 香亭、電話:03-3654-0095\n主催\n一之江抹香亭\n参照元: htt
- ps://www.city.edogawa.tokyo.jp/event/makko1212.html
-URL:https://www.city.edogawa.tokyo.jp/event/makko1212.html
-LOCATION:一之江抹香亭 江戸川区一之江5丁目13番16号
-GEO:35.696585;139.882011
-X-EDOGAWA-PLACE-ID:ep_166c4e7c
-PRIORITY:9
-CATEGORIES:区公式
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
- 170/nanakusaten.jpg
-END:VEVENT
-BEGIN:VEVENT
-UID:33c5a4ef8aaf78e58c4bf871b6804cf4@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T010000Z
-DTEND:20261219T020000Z
-SUMMARY:マジック(上一色コミュニティセンター) [区公式]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/261215magic.h
- tml\n会場: 上一色コミュニティセンター\n住所: 江戸川
- 区上一色二丁目6番10号\n情報元: 江戸川区公式イベン
- トカレンダー\n画像: https://www.city.edogawa.tokyo.jp/images/750
- 61/majic.jpg\n更新日:2026年11月4日\nマジック(上一色コミ
- ュニティセンター)\nわくわく!ドキドキ!マジック\n不
- 思議なマジックでみんなを笑顔に!和妻もやります!!\n
- 開催日時\n2026年12月19日(土曜日)10時00分から11時00分\n
- 申し込み\n不要\n場所\n上一色コミュニティセンター\n
- 住所\n江戸川区上一色二丁目6番10号\n内容\n不思議なマ
- ジックでみんなを笑顔に!和妻もやります!!\n定員\n50人
- (先着順)\n費用\n無料\n問合せ\n上一色コミュニティセ
- ンター 電話:03-3674-1381\n主催\n上一色コミュニティセン
- ター\n参照元: https://www.city.edogawa.tokyo.jp/event/261215magic.h
- tml
-URL:https://www.city.edogawa.tokyo.jp/event/261215magic.html
-LOCATION:上一色コミュニティセンター 江戸川区上一色二
- 丁目6番10号
-GEO:35.725603;139.872526
-X-EDOGAWA-PLACE-ID:ep_27e63c4d
-PRIORITY:1
-CATEGORIES:区公式
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
- 061/majic.jpg
-END:VEVENT
-BEGIN:VEVENT
-UID:7cca32dfb218c84e6463de84087f26d1@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T010000Z
-DTEND:20261219T030000Z
-SUMMARY:夢いっぱい☆クリスマスコンサート [区公式]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/2612christmas
- _concert.html\n会場: 子ども未来館\n住所: 東京都江戸川区
- 篠崎町三丁目12番10号\n情報元: 江戸川区イベントカレ
- ンダーCSV\n画像: https://www.city.edogawa.tokyo.jp/images/75114/121
- 9concert.jpg\n更新日:2026年11月13日\n夢いっぱい☆クリス
- マスコンサート\nみんなもよく知っているクリスマス
- ソングなどを、\n吹奏楽の演奏で楽しみましょう。\n
- 音の出る仕組みについて学んだり、クイズもあります
- 。\n開催日時\n2026年12月19日(土曜日)10時00分から12時00
- 分\n申し込み\n必要\n申し込み方法などくわしくは、下
- 記リンク先「事前申し込みの講座の応募方法」をご覧
- ください。\n申し込み期間\n2026年11月13日(金曜日)から2
- 026年12月8日(火曜日)\n上記期間はウェブサイトのしめ
- きりです。\n往復はがきでのお申し込みはウェブサイ
- トのしめきり前日までに子ども未来館に着くようにご
- 投函ください。\n場所\n子ども未来館\n住所\n江戸川区
- 篠崎町三丁目12番10号\n対象\n小学校1年生から6年生ま
- で\n定員\n10人(抽選)\n出演者(講師)\n松井千恵子・楽夢
- 音\n費用\n無料\n問合せ\n子ども未来館(電話)03-5243-4011\n
- 主催\n子ども未来館\n関連資料\nアカデミー通信12月号(
- PDF:987KB)\n関連リンク\n事前申し込みの講座の応募方法\
- n参照元: https://www.city.edogawa.tokyo.jp/event/2612christmas_concer
- t.html
-URL:https://www.city.edogawa.tokyo.jp/event/2612christmas_concert.html
-LOCATION:子ども未来館 東京都江戸川区篠崎町三丁目12番1
- 0号
-GEO:35.705692;139.912791
-X-EDOGAWA-PLACE-ID:ep_8e0c32e1
-PRIORITY:1
-CATEGORIES:区公式
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
- 114/1219concert.jpg
-END:VEVENT
-BEGIN:VEVENT
-UID:716babcf9dc44c0301cb6f71fc7d752a@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T010000Z
-DTEND:20261219T023000Z
-SUMMARY:正月仕舞い「しめ飾りづくり」 [区公式]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/shimekazari.h
- tml\n会場: 一之江名主屋敷 晴天...屋外(屋敷畑) 雨天...
- 主屋内(土間)\n住所: 江戸川区春江町二丁目21番20号\n情
- 報元: 江戸川区公式イベントカレンダー\n画像: https://w
- ww.city.edogawa.tokyo.jp/images/75017/image.jpg\n更新日:2026年11月4
- 日\n正月仕舞い「しめ飾りづくり」\n年末に、新年を
- 迎えるための準備をすることを「正月仕舞い」といい
- ます。\n名主屋敷でしめ飾りを作って、新しい年をむ
- かえてみませんか。\n開催日時\n2026年12月19日(土曜日)\
- n1部10時~11時30分\n2部13時30分~15時\n申し込み\n必要\n申
- 込フォームまたは往復はがきで\n申し込み期間\n2026年1
- 1月15日(日曜日)から2026年11月29日(日曜日)\n申し込み方
- 法\n申込フォームまた往復はがきで\n11月29日(日曜日)
- 〆切。(往復はがきは必着)(注)1申し込みにつき1人まで
- 。第2希望までお申し込みいただけます。\n往信表面:
- 宛先(〒132-0031江戸川区松島1丁目38番1号グリーンパレ
- ス3階江戸川区教育委員会事務局教育推進課文化財係)\
- n往信裏面:(1)しめ飾りづくり(2)希望の回(2)郵便番号・
- 住所(3)氏名(ふりがな)・年齢(4)電話番号\n返信表面:申
- 込者住所・氏名\n返信裏面:記入しない\n申し込み多数
- の場合は抽選。申込フォームからお申し込みの方は11
- 月30日17時頃に登録のメールアドレスに結果をお送り
- いたします。往復はがきでお申し込みの方は11月30日
- 以降返信はがきにて結果をお送りいたします。\nご参
- 加は、お送りする案内メールか返信はがきをお持ちの
- 方のみとなります。\n申し込む\n場所\n一之江名主屋敷
- \n晴天...屋外(屋敷畑)\n雨天...主屋内(土間)\n住所\n江戸
- 川区春江町二丁目21番20号\nホームページ\n正月仕舞い
- 「しめ飾りづくり」\n対象\n中学生以上の方\n定員\n各1
- 6人(抽選)\n費用\n有料\n800円(入館料・材料費)\n(注)中学
- 生は700円\n問合せ\n教育推進課文化財係(電話:03-5662-7176
- )\n主催\n江戸川区教育推進課\n参照元: https://www.city.edog
- awa.tokyo.jp/event/shimekazari.html
-URL:https://www.city.edogawa.tokyo.jp/event/shimekazari.html
-LOCATION:一之江名主屋敷 晴天...屋外(屋敷畑) 雨天...主屋
- 内(土間) 江戸川区春江町二丁目21番20号
-GEO:35.698105;139.889923
-X-EDOGAWA-PLACE-ID:ep_v3236nn
-PRIORITY:1
-CATEGORIES:区公式
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
- 017/image.jpg
-END:VEVENT
-BEGIN:VEVENT
-UID:f633c3b8e24381f70b645be03493ffbc@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T010000Z
-DTEND:20261219T023000Z
-SUMMARY:発電機を作ろう!with法政大生 [区公式]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/hosei1219.htm
- l\n会場: タワーホール船堀3階産業振興センター\n住所:
-  東京都江戸川区船堀4丁目1番1号\n情報元: 江戸川区イ
- ベントカレンダーCSV\n画像: https://www.city.edogawa.tokyo.jp/i
- mages/75511/hosei2.png\n更新日:2026年12月17日\n発電機を作ろ
- う!with法政大生\n【キャンセルが出たため、追加募集
- いたします】法政大学の学生と一緒に、4種類の発電
- 実験や工作キットを使った発電機づくりに挑戦!楽し
- く学びながら環境にやさしいエネルギーの仕組みを体
- 感できる体験型イベントです。未来のエネルギーにつ
- いて一緒に考えよう!\n開催日時\n2026年12月19日(土曜日)
- 10時00分から11時30分\n申し込み\n必要\n申し込み期間\n20
- 26年11月25日(水曜日)から2026年12月18日(金曜日)\n15時ま
- で\n申し込み方法\n申込みフォームから\n申し込む\n場
- 所\nタワーホール船堀3階産業振興センター\n住所\n船
- 堀4丁目1番1号\n対象\n小学生以上(小学3年生以下は保護
- 者同伴)\n定員\n30人(申込順)\n費用\n有料\n300円(体験料
- として。作ったキットはお持ち帰りいただけます。)\n
- 問合せ\n気候変動適応計画課地域連携係・電話:03-5662-0
- 694\n主催\n江戸川区・認定NPO法人えどがわエコセンタ
- ー\n協力\n法政大学高田ゼミ\n関連資料\n認定NPO法人え
- どがわエコセンター\n参照元: https://www.city.edogawa.tokyo.j
- p/event/hosei1219.html
-URL:https://www.city.edogawa.tokyo.jp/event/hosei1219.html
-LOCATION:タワーホール船堀3階産業振興センター 東京都
- 江戸川区船堀4丁目1番1号
-GEO:35.684396;139.864775
-X-EDOGAWA-PLACE-ID:ep_3a7e2a0b
-PRIORITY:1
-CATEGORIES:区公式
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
- 511/hosei2.png
-END:VEVENT
-BEGIN:VEVENT
-UID:92f5672c97407450f79b3c0305f3d7bb@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T010000Z
-DTEND:20261219T030000Z
-SUMMARY:親子でしめ縄づくり [区公式]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/2612shimenawa
- .html\n会場: 子ども未来館\n住所: 東京都江戸川区篠崎
- 町三丁目12番10号\n情報元: 江戸川区イベントカレンダ
- ーCSV\n画像: https://www.city.edogawa.tokyo.jp/images/75115/12191shim
- enawa.jpg\n更新日:2026年11月13日\n親子でしめ縄づくり\nし
- め縄は、正月に歳神様を迎えるための玄関かざりです
- 。\n親子でつくり方を学び、1年の始まりを家族で祝い
- ましょう。\n稲から取れる藁を活用します。\n開催日
- 時\n2026年12月19日(土曜日)10時00分から12時00分\n申し込
- み\n必要\n申し込み方法などくわしくは、下記リンク
- 先「事前申し込みの講座の応募方法」をご覧ください
- 。\n申し込み期間\n2026年11月13日(金曜日)から2026年12月8
- 日(火曜日)\n上記期間はウェブサイトのしめきりです
- 。\n往復はがきでのお申し込みはウェブサイトのしめ
- きり前日までに子ども未来館に着くようにご投函くだ
- さい。\n場所\n子ども未来館\n住所\n江戸川区篠崎町三
- 丁目12番10号\n対象\n小学校3年生から6年生までとその
- 保護者\n定員\n8組(抽選)\n費用\n無料\n問合せ\n子ども未
- 来館(電話)03-5243-4011\n主催\n子ども未来館\n関連資料\n
- アカデミー通信12月号(PDF:987KB)\n関連リンク\n事前申し
- 込みの講座の応募方法\n参照元: https://www.city.edogawa.toky
- o.jp/event/2612shimenawa.html
-URL:https://www.city.edogawa.tokyo.jp/event/2612shimenawa.html
-LOCATION:子ども未来館 東京都江戸川区篠崎町三丁目12番1
- 0号
-GEO:35.705692;139.912791
-X-EDOGAWA-PLACE-ID:ep_8e0c32e1
-PRIORITY:1
-CATEGORIES:区公式
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
- 115/12191shimenawa.jpg
-END:VEVENT
-BEGIN:VEVENT
-UID:92b1ac30de4367e41ec7db9587e7a05a@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T010000Z
-DTEND:20261219T030000Z
-SUMMARY:認知症ステップアップ講座(グリーンパレス) [区
- 公式]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/ninchishostep
- up261219.html\n会場: グリーンパレス集会室304\n住所: 東京
- 都江戸川区松島1丁目38番1号\n情報元: 江戸川区公式イ
- ベントカレンダー\n画像: https://www.city.edogawa.tokyo.jp/imag
- es/75464/setsumeikai.png\n更新日:2026年11月24日\n認知症ステ
- ップアップ講座(グリーンパレス)\n認知症サポーター
- 養成講座を受講された方について、認知症に関する基
- 礎知識や理解をさらに深め、実践的な対応スキルを身
- に着けます。\n開催日時\n2026年12月19日(土曜日)10時00分
- から12時00分\n申し込み\n必要\n申し込み期間\n2026年12月
- 1日(火曜日)\n午前9時から\n申し込み方法\n問合せ先へ
- お電話ください\n場所\nグリーンパレス集会室304\n対象
- \n認知症サポーター養成講座を受講した方\n定員\n30人(
- 申込順)\n費用\n無料\n問合せ\n平井熟年相談室ウエル江
- 戸川\n電話:03-3618-0324\n主催\n平井熟年相談室ウエル江
- 戸川\n参照元: https://www.city.edogawa.tokyo.jp/event/ninchishostep
- up261219.html
-URL:https://www.city.edogawa.tokyo.jp/event/ninchishostepup261219.html
-LOCATION:グリーンパレス集会室304 東京都江戸川区松島1
- 丁目38番1号
-GEO:35.705678;139.866288
-X-EDOGAWA-PLACE-ID:ep_33318264
-PRIORITY:1
-CATEGORIES:区公式
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
- 464/setsumeikai.png
-END:VEVENT
-BEGIN:VEVENT
-UID:c20a271bfe336f00db2c0fb99047da5c@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T010000Z
-DTEND:20261219T080000Z
-SUMMARY:アリオ葛西クリスマスマーケット 2026 [商業施設]
-DESCRIPTION:詳細: https://kasai.ario.jp/event/1600006277/\n会場: ア
- リオ葛西 1階 正面入口ウエストコート他\n住所: 東京
- 都江戸川区東葛西9-3-3\n情報元: アリオ葛西\n画像: https
- ://kasai.ario.jp/app/16/img/event/1600006277/img_3sgbwc3jqgo44.jpg\nと
- っておきのクリスマスを、いつものアリオで アリオ
- 葛西クリスマスマーケット2026 12月19日(土)・20日(日) 10
- :00~17:00 ダンスと音楽、ものづくりにグルメまで。地
- 域の皆さんと一緒につくる、特別な2日間!会場でお待
- ちしています。 ~ステージパフォーマンス~ 地元・江
- 戸川で活動する皆さんが登場!多彩なパフォーマンス
- でクリスマスを盛り上げます! 【会場】1階正面入口ウ
- エストコート 【日程】12月19日(土) 【時間】 11:00~ ブ
- レイクダンス 出演:EDGW CYPHER 13:00~ 弦楽四重奏 出演:江
- 戸川区演奏家協会 15:00~ キッズダンス 出演:葛西キッ
- ズダンススクール 15:25~ フラダンス 出演:Me ka Mahalo no L
- ei 【日程】12月20日(日) 【時間】 11:00~ ブレイクダンス
-  出演:EDGW CYPHER 13:00~ 弦楽四重奏 出演:江戸川区演奏家
- 協会 15:00~ ボリウッドダンス 出演:Bollywood Dance Edogawa 15
- :25~ タヒチアンダンス 出演:ティアレプロトゥ タヒチ
- アンダンススクール 【出演者紹介】 ■EDGW CYPHER(両日
- 出演) 江戸川の野外でのサイファーを起点に、地域を
- 超えて多くの人が集い、遊びに来られる場をつくり、
- 自分たちが育った環境をあらためて見つめ、何歳にな
- ってもB-\n参照元: https://kasai.ario.jp/event/1600006277/
-URL:https://kasai.ario.jp/event/1600006277/
-LOCATION:アリオ葛西 1階 正面入口ウエストコート他 東京
- 都江戸川区東葛西9-3-3
-GEO:35.652742;139.881357
-X-EDOGAWA-PLACE-ID:ep_1e06b637
-PRIORITY:8
-CATEGORIES:商業施設
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://kasai.ario.jp/app/16/img/event/1600
- 006277/img_3sgbwc3jqgo44.jpg
-END:VEVENT
-BEGIN:VEVENT
-UID:dfd3ec354903ac39c38be3ef6257cc4c@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T010000Z
-DTEND:20261219T080000Z
-SUMMARY:クリスマスだんぼーるめいろ&ビルダーふわふわ 
- [商業施設]
-DESCRIPTION:詳細: https://kasai.ario.jp/event/1600006252/\n会場: ア
- リオ葛西 3階 イベントスペース\n住所: 東京都江戸川
- 区東葛西9-3-3\n情報元: アリオ葛西\n画像: https://kasai.ari
- o.jp/app/16/img/event/1600006252/img_3se5k3adm6eco.jpg\nクリスマス
- 柄のだんぼーるめいろと 建設現場のふわふわでたの
- しもう! クリスマスだんぼーるめいろ 【料金】30分間/
- 500円(税込) 【対象】1歳から12歳までのお子様 ビルダ
- ーふわふわ 【料金】10分間/500円(税込) 【対象】3歳か
- ら12歳までのお子様 ※受付は保護者同伴にてお願い致
- します。\n参照元: https://kasai.ario.jp/event/1600006252/
-URL:https://kasai.ario.jp/event/1600006252/
-LOCATION:アリオ葛西 3階 イベントスペース 東京都江戸川
- 区東葛西9-3-3
-GEO:35.652742;139.881357
-X-EDOGAWA-PLACE-ID:ep_1e06b637
-PRIORITY:8
-CATEGORIES:商業施設
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://kasai.ario.jp/app/16/img/event/1600
- 006252/img_3se5k3adm6eco.jpg
-END:VEVENT
-BEGIN:VEVENT
-UID:06265073c03ffc7f64f6014ce57b1162@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T010000Z
-DTEND:20261219T024500Z
-SUMMARY:冬の親子ポニー飼育体験 [区公式]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/261206pony.ht
- ml\n会場: なぎさポニーランド\n住所: 江戸川区南葛西7
- 丁目3番\n情報元: 江戸川区公式イベントカレンダー\n
- 画像: https://www.city.edogawa.tokyo.jp/images/75101/91.jpg\n更新日
- :2026年11月15日\n冬の親子ポニー飼育体験\n親子で力を
- 合わせてポニーのお世話をしてみよう!\nお部屋の掃除
- 、ブラッシング、エサやりを通してポニーと仲良くな
- ろう!\n開催日時\n2026年12月6日(日曜日)\n2026年12月12日(
- 土曜日)\n2026年12月13日(日曜日)\n2026年12月19日(土曜日)\n
- 2026年12月20日(日曜日)\n【時間】\n10時~11時45分\n申し込
- み\n必要\n11月24日(火曜日)までにホームページで\n場所
- \nなぎさポニーランド\n住所\n江戸川区南葛西7丁目3番\
- nホームページ\n公益財団法人 えどがわ環境財団\n対象
- \n小学生とその保護者\n定員\n各2組(抽選)\n(注)1組4人ま
- で。未就学児の同伴不可。\n費用\n無料\n持ち物\n軍手
- 、タオル、帽子、汚れてもよい服装\n問合せ\nなぎさ
- ポニーランド 電話:03-5658-5720=9時~16時(月曜日を除く)\n
- 主催\nなぎさポニーランド\n関連リンク\nなぎさポニー
- ランド\n参照元: https://www.city.edogawa.tokyo.jp/event/261206pony
- .html
-URL:https://www.city.edogawa.tokyo.jp/event/261206pony.html
-LOCATION:なぎさポニーランド 江戸川区南葛西7丁目3番
-GEO:35.649908;139.881445
-X-EDOGAWA-PLACE-ID:ep_49917cb7
-PRIORITY:9
-CATEGORIES:区公式
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
- 101/91.jpg
-END:VEVENT
-BEGIN:VEVENT
-UID:e12d249ce92416135d3615aa8df2d5d6@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T010000Z
-DTEND:20261219T060000Z
-SUMMARY:滝野公園フリーマーケット(ASOBO会) [まいぷれ]
-DESCRIPTION:詳細: https://edogawa.mypl.net/event/00000482081/\n会場: 
- 江戸川区立滝野公園\n住所: 東京都江戸川区中葛西3-22\
- n情報元: 江戸川まいぷれ\n画像: http://img2.mypl.net/image.ph
- p?id=366315&p=bti&s=1000_1000&op=\n滝野公園フリーマーケット(
- ASOBO会)\nシェア\nmypl_edogawa\n掲載ご希望の方はこちら\n
- 滝野公園フリーマーケット(ASOBO会)\n『もったいないを
- 繋ぐ、温もりのお宝探しへ!』\n手作り品や洋服、まだ
- 使えるけれど自分では使わないもの...。そんな“お宝
- ”が今年最後の開催となる滝野公園に大集合! 見に行
- くだけでもワクワク、出店すればもっと楽しいフリー
- マーケット。世界に一つのハンドメイドや掘り出し物
- と出会う、大満足で心弾むお買い物の時間! 価値を次
- の人へ手渡す喜び。晴れた日の公園で家族や友人と楽
- しむ、笑顔がつながるリユースのバトン。年の瀬の街
- に広がる、優しさあふれる温かいひととき。\n写真の
- 注釈*ASOBO会が主催する江戸川区滝野公園フリマ(前回10
- 月11日開催時での出店風景※当日受付でさらに増す賑
- わい)\n備考:当日の出店受付は9:00より(最終受付9:50)\n
- カテゴリ\n市、フリーマーケット\n開催日\n2026年12月19
- 日(土)\n10:00~15:00\n※12/6(日)開催予定分の天候不順に伴
- う振替開催(再振替なし)。ASOBO会のホーム会場として
- 知られている「新田6号公園(総合レクリエーション公
- 園 自由広場)」は、2027年2月までのリニューアル工事
- に伴い、その間は葛西エリアの別会場で行う。次回202
- 7年1月10日は車出店可能な「新田はらっぱ公園」で開
- 催予定\n開催場所\n江戸川区立滝野公園\n東京都江戸川
- 区中葛西3-22\n葛西区民館斜め前\n東京メトロ東西線「
- 葛西」駅より徒歩5分\n会場周辺は、荷物の搬入出に適
- した駐車場環境が整っております。\nすぐ隣にある『
- システムパーク中葛西3丁目駐車場(8時~20時最大900円・
- 12台収容)』が便利なほか、徒歩1分圏内にはタイムズ
- 等のコインパーキングが豊富にございます。\n料金\n
- 入場は無料(どなたでもご入場いただけます)\n出店料:
- 手持ち800円 (当日受け付けは各プラス200円、親子隣接
- で手持ち出店の場合、2区画目子ども600円)\nイベント
- の公式URL(PC)\nhttp://recycle-asobo.org/\n販売可能なアイテム
- \n手作り品、家庭の不用品、リサイクル品、衣類など\
- n【販売禁止アイテム】\n飲料食料品、酒類、ポルノ品
- 、医薬品、火薬類、動物、異臭物、違法商品(ブラン
- ドのコピー商品など)、公序良俗に反する物、免許が
- 必要な物。\n出店申込\n出店は要予約、空きがあれば
- 当日受付可。\nお問い合わせ先\nリサイクル団体 ASOBO
- 会\nTEL:070-5043-1056\ninfo@recycle-asobo.org\n参照元: https://edoga
- wa.mypl.net/event/00000482081/
-URL:https://edogawa.mypl.net/event/00000482081/
-LOCATION:江戸川区立滝野公園 東京都江戸川区中葛西3-22
-GEO:35.667531;139.869910
-X-EDOGAWA-PLACE-ID:ep_ded72efe
-PRIORITY:9
-CATEGORIES:まいぷれ
-IMAGE;VALUE=URI;DISPLAY=BADGE:http://img2.mypl.net/image.php?id=366315&p=
- bti&s=1000_1000&op=
-END:VEVENT
-BEGIN:VEVENT
-UID:f9b1366b70094f2c7fdb3e70feac23c9@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T013000Z
-DTEND:20261219T023000Z
-SUMMARY:クリスマスおはなし会 [図書館]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/documents/1328/2026
- 12.pdf\n会場: 篠崎子ども図書館 おはなしコーナー\n住
- 所: 東京都江戸川区篠崎町3丁目12番10号(篠崎ポニーラ
- ンド隣)\n情報元: AI資料: 江戸川区立図書館 イベント
- 情報\n対象:幼児~小学生、定員:12名、申込:直接コーナ
- ーへ\n参照元: https://www.city.edogawa.tokyo.jp/documents/1328/2026
- 12.pdf
-URL:https://www.city.edogawa.tokyo.jp/documents/1328/202612.pdf
-LOCATION:篠崎子ども図書館 おはなしコーナー 東京都江
- 戸川区篠崎町3丁目12番10号(篠崎ポニーランド隣)
-GEO:35.705692;139.912791
-X-EDOGAWA-PLACE-ID:ep_8e0c32e1
-PRIORITY:3
-CATEGORIES:図書館
-END:VEVENT
-BEGIN:VEVENT
-UID:a19b03f383abeeef370a2e2c65a44381@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T013000Z
-DTEND:20261219T020000Z
-SUMMARY:パパ向け講座 [子育て・親子]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/documents/7200/seis
- hincho12.pdf\n会場: 清新町子育てひろば\n住所: 江戸川区
- 清新町1-4-1-107\n情報元: AI資料: 清新町 子育てひろば\n
- 年末に多い誤飲・誤嚥の事故対応\n参照元: https://www.ci
- ty.edogawa.tokyo.jp/documents/7200/seishincho12.pdf
-URL:https://www.city.edogawa.tokyo.jp/documents/7200/seishincho12.pdf
-LOCATION:清新町子育てひろば 江戸川区清新町1-4-1-107
-GEO:35.662071;139.852890
-X-EDOGAWA-PLACE-ID:ep_v3236sh
-PRIORITY:3
-CATEGORIES:子育て-親子
-END:VEVENT
-BEGIN:VEVENT
-UID:021f44ad2c82068dd6190c78322bbb85@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T020000Z
-DTEND:20261219T030000Z
-SUMMARY:おはなしドリーム おはなし会スペシャル [図書
- 館]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/documents/1328/2026
- 12.pdf\n会場: 清新町コミュニティ図書館 児童コーナー\
- n住所: 東京都江戸川区清新町1丁目2番2号(清新町コミ
- ュニティ会館内)\n情報元: AI資料: 江戸川区立図書館 
- イベント情報\n対象:幼児~小学生、定員:15名\n参照元: h
- ttps://www.city.edogawa.tokyo.jp/documents/1328/202612.pdf
-URL:https://www.city.edogawa.tokyo.jp/documents/1328/202612.pdf
-LOCATION:清新町コミュニティ図書館 児童コーナー 東京
- 都江戸川区清新町1丁目2番2号(清新町コミュニティ会
- 館内)
-GEO:35.658895;139.855998
-X-EDOGAWA-PLACE-ID:ep_657b9387
-PRIORITY:3
-CATEGORIES:図書館
-END:VEVENT
-BEGIN:VEVENT
-UID:61e0d982ec1d301ac84a8287a77c8f0d@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T020000Z
-DTEND:20261219T022000Z
-SUMMARY:おはなし会 [図書館]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/documents/1328/2026
- 12.pdf\n会場: 鹿骨コミュニティ図書館 児童室\n住所: 東
- 京都江戸川区鹿骨1丁目54番2号(鹿骨区民館内)\n情報元:
-  AI資料: 江戸川区立図書館 イベント情報\n対象:幼児~
- 小学生\n参照元: https://www.city.edogawa.tokyo.jp/documents/1328/2
- 02612.pdf
-URL:https://www.city.edogawa.tokyo.jp/documents/1328/202612.pdf
-LOCATION:鹿骨コミュニティ図書館 児童室 東京都江戸川
- 区鹿骨1丁目54番2号(鹿骨区民館内)
-GEO:35.709524;139.889948
-X-EDOGAWA-PLACE-ID:ep_52b34d47
-PRIORITY:3
-CATEGORIES:図書館
-END:VEVENT
-BEGIN:VEVENT
-UID:0fbeae71a8533ffd0b1caf3c01dc77c0@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T040000Z
-DTEND:20261219T053000Z
-SUMMARY:乳幼児と保護者のための救急教室 [図書館]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/documents/1328/2026
- 12.pdf\n会場: 東葛西コミュニティ会館 2階集会室1・2\n
- 住所: 東京都江戸川区東葛西8丁目22番1号\n情報元: AI資
- 料: 江戸川区立図書館 イベント情報\n対象:18歳以上、
- 定員:15組、要予約\n参照元: https://www.city.edogawa.tokyo.jp/d
- ocuments/1328/202612.pdf
-URL:https://www.city.edogawa.tokyo.jp/documents/1328/202612.pdf
-LOCATION:東葛西コミュニティ会館 2階集会室1・2 東京都
- 江戸川区東葛西8丁目22番1号
-GEO:35.654734;139.879643
-X-EDOGAWA-PLACE-ID:ep_27114fe9
-PRIORITY:3
-CATEGORIES:図書館
-END:VEVENT
-BEGIN:VEVENT
-UID:19128abd9a3d29e20256ac21344b787c@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T050000Z
-DTEND:20261219T070000Z
-SUMMARY:ひとり親家庭のための交流会 [区公式]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/koryukai2.htm
- l\n会場: 人権・男女共同参画推進センター\n住所: 江戸
- 川区瑞江2丁目9番15号\n情報元: 江戸川区公式イベント
- カレンダー\n画像: https://www.city.edogawa.tokyo.jp/images/75195/
- christmas.png\n更新日:2026年11月15日\nひとり親家庭のため
- の交流会\n手作りリースでクリスマスを彩りましょう
- 。親子で手作りリースを楽しみながら、心和むひとと
- きを。\n開催日時\n2026年12月19日(土曜日)14時00分から16
- 時00分\n申し込み\n必要\n申し込み期間\n2026年11月18日(
- 水曜日)から2026年12月17日(木曜日)\n申し込み方法\nホー
- ムページまたは電話\n電話:03-6638-8085\n場所\n人権・男
- 女共同参画推進センター\n住所\n江戸川区瑞江2丁目9番
- 15号\nホームページ\nひとり親相談室すずらん\n対象\n
- 江戸川区在住で19歳以下の子がいるひとり親家庭の親
- 子\n定員\n親子10組(申込順)\n(注)お子様のみでの参加は
- ご遠慮ください。\n費用\n無料\n問合せ\nひとり親相談
- 室すずらん電話:03-6638-8085\n主催\nひとり親相談室すず
- らん\n参照元: https://www.city.edogawa.tokyo.jp/event/koryukai2.htm
- l
-URL:https://www.city.edogawa.tokyo.jp/event/koryukai2.html
-LOCATION:人権・男女共同参画推進センター 江戸川区瑞江
- 2丁目9番15号
-GEO:35.694760;139.895909
-X-EDOGAWA-PLACE-ID:ep_c753399c
-PRIORITY:1
-CATEGORIES:区公式
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
- 195/christmas.png
-END:VEVENT
-BEGIN:VEVENT
-UID:48c20b10d26737bdd6d3d4c8694c8703@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T050000Z
-DTEND:20261219T063000Z
-SUMMARY:三遊亭好青年勉強会 [区公式]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/2612koseinen.
- html\n会場: ひらい圓藏亭\n住所: 江戸川区平井3丁目21番
- 24号\n情報元: 江戸川区公式イベントカレンダー\n画像:
-  https://www.city.edogawa.tokyo.jp/images/75424/2612koseinen.jpeg\n更
- 新日:2026年11月19日\n三遊亭好青年勉強会\nスウェーデ
- ン出身の五代目円楽一門会所属の二つ目、三遊亭好青
- 年の勉強会です。\n怪談牡丹灯籠より「おりえの変心
- 」他、新作落語1席、古典落語1席を\nたっぷり口演予
- 定です。ぜひお楽しみください。\n開催日時\n2026年12
- 月19日(土曜日)14時00分から15時30分\n開場は開演の30分
- 前です。\n申し込み\n必要\n申し込み期間\n12月2日(水曜
- 日)13時30分からひらい圓藏亭で電話受付開始\n申し込
- み方法\nひらい圓藏亭に電話で申込み\n場所\nひらい圓
- 藏亭\n住所\n江戸川区平井3丁目21番24号\n内容\n怪談牡
- 丹灯籠より「おりえの変心」、新作落語一席、古典落
- 語一席\n定員\n30名\n出演者(講師)\n三遊亭好青年\n費用\
- n有料\n2\,000円\n問合せ\nひらい圓藏亭\n電話:03-5626-3242(
- 月曜休館、ただし祝休日の場合は開館)\n13時30分から17
- 時まで\n協力\nひらい圓藏亭\n参照元: https://www.city.edoga
- wa.tokyo.jp/e026/sports/bunka/hirai_enzotei/event.html / https://www.cit
- y.edogawa.tokyo.jp/event/2612koseinen.html
-URL:https://www.city.edogawa.tokyo.jp/event/2612koseinen.html
-LOCATION:ひらい圓藏亭 江戸川区平井3丁目21番24号
-GEO:35.703266;139.843821
-X-EDOGAWA-PLACE-ID:ep_697906a4
-PRIORITY:1
-CATEGORIES:区公式
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
- 424/2612koseinen.jpeg
-END:VEVENT
-BEGIN:VEVENT
-UID:6002c63c9e259463ca95ec681c856499@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T050000Z
-DTEND:20261219T060000Z
-SUMMARY:おはなし会スペシャル [図書館]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/documents/1328/2026
- 12.pdf\n会場: 松江区民プラザ 2階集会室第3\n住所: 東京
- 都江戸川区松江2丁目1番10号\n情報元: AI資料: 江戸川区
- 立図書館 イベント情報\n対象:幼児~小学生、定員:先着
- 40名程度、申込:当日、直接会場へ\n参照元: https://www.ci
- ty.edogawa.tokyo.jp/documents/1328/202612.pdf
-URL:https://www.city.edogawa.tokyo.jp/documents/1328/202612.pdf
-LOCATION:松江区民プラザ 2階集会室第3 東京都江戸川区松
- 江2丁目1番10号
-GEO:35.696950;139.871277
-X-EDOGAWA-PLACE-ID:ep_bc47a9f2
-PRIORITY:3
-CATEGORIES:図書館
-END:VEVENT
-BEGIN:VEVENT
-UID:1d6fc394517fc3eb972dc8a5abc1986c@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T050000Z
-DTEND:20261219T070000Z
-SUMMARY:大人のための映画会 ライブラシネマ篠崎(第101回
- )「どら平太」 [図書館]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/documents/1328/2026
- 12.pdf\n会場: 篠崎文化プラザ 3階講義室\n住所: 東京都
- 江戸川区篠崎町7丁目20番19号\n情報元: AI資料: 江戸川
- 区立図書館 イベント情報\n対象:中学生以上、定員:50
- 名、要予約\n参照元: https://www.city.edogawa.tokyo.jp/documents/
- 1328/202612.pdf
-URL:https://www.city.edogawa.tokyo.jp/documents/1328/202612.pdf
-LOCATION:篠崎文化プラザ 3階講義室 東京都江戸川区篠崎
- 町7丁目20番19号
-GEO:35.705451;139.902921
-X-EDOGAWA-PLACE-ID:ep_5d49f431
-PRIORITY:3
-CATEGORIES:図書館
-END:VEVENT
-BEGIN:VEVENT
-UID:69d32687c1ffb994246922327655bf0a@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T050000Z
-DTEND:20261219T063000Z
-SUMMARY:第26回コーヒーの薫りの読書会 課題本:『百年の
- 孤独』 [図書館]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/documents/1328/2026
- 12.pdf\n会場: 東部図書館 2階視聴覚室\n住所: 東京都江
- 戸川区江戸川2丁目35番6号\n情報元: AI資料: 江戸川区立
- 図書館 イベント情報\n対象:中学生以上、定員:10名程
- 度、申込:要予約\n参照元: https://www.city.edogawa.tokyo.jp/doc
- uments/1328/202612.pdf
-URL:https://www.city.edogawa.tokyo.jp/documents/1328/202612.pdf
-LOCATION:東部図書館 2階視聴覚室 東京都江戸川区江戸川2
- 丁目35番6号
-GEO:35.684213;139.899981
-X-EDOGAWA-PLACE-ID:ep_72642af8
-PRIORITY:3
-CATEGORIES:図書館
-END:VEVENT
-BEGIN:VEVENT
-UID:3d29b54c02b6dbd9c846e32dc3ab2376@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T053000Z
-DTEND:20261219T063000Z
-SUMMARY:甲和焼 お話会 [図書館]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/documents/1328/2026
- 12.pdf\n会場: 小岩図書館 4階視聴覚室\n住所: 東京都江
- 戸川区東小岩3丁目6番9号\n情報元: AI資料: 江戸川区立
- 図書館 イベント情報\n対象:中学生以上\n参照元: https:/
- /www.city.edogawa.tokyo.jp/documents/1328/202612.pdf
-URL:https://www.city.edogawa.tokyo.jp/documents/1328/202612.pdf
-LOCATION:小岩図書館 4階視聴覚室 東京都江戸川区東小岩3
- 丁目6番9号
-GEO:35.731349;139.890422
-X-EDOGAWA-PLACE-ID:ep_bc748d8c
-PRIORITY:3
-CATEGORIES:図書館
-END:VEVENT
-BEGIN:VEVENT
-UID:ad4d252ccd9da8d60dc4dc3e05537d13@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261219T060000Z
-DTEND:20261219T063000Z
-SUMMARY:おはなし会 [図書館]
-DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/documents/1328/2026
- 12.pdf\n会場: 小岩図書館 1階おはなしのへや\n住所: 東
- 京都江戸川区東小岩3丁目6番9号\n情報元: AI資料: 江戸
- 川区立図書館 イベント情報\n対象:3歳~小学生、定員:20
- 名程度\n参照元: https://www.city.edogawa.tokyo.jp/documents/1328/2
- 02612.pdf
-URL:https://www.city.edogawa.tokyo.jp/documents/1328/202612.pdf
-LOCATION:小岩図書館 1階おはなしのへや 東京都江戸川区
- 東小岩3丁目6番9号
-GEO:35.731349;139.890422
-X-EDOGAWA-PLACE-ID:ep_bc748d8c
-PRIORITY:3
-CATEGORIES:図書館
-END:VEVENT
-BEGIN:VEVENT
-UID:e81c86ba51abe600d7dc662074445d26@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:EXPLOSION GUT presents (AFTERDISMANTLING ANALSKULLFUCK BOTTON BEN
- JO geji GUT EXPLOSION 蜜糖豚汁 / HONEY SLOPPY PIGGY (中国) SUICIDE
-  SOLUTION \, -DISTRO- SNAKE DOG RECORDINGS Happy Despatch Productions) [
- ライブ・音楽]
-DESCRIPTION:詳細: https://bushbash.org/schedule/2026/12/\n会場: BUSHB
- ASH\n住所: 東京都江戸川区南小岩7-28-11 ファーストセン
- トラル101\n情報元: AI告知文: BUSHBASH\nADV/DOOR:3000 / 3500yen 
- (+1Drink order)\n参照元: https://bushbash.org/schedule/2026/12/
-URL:https://bushbash.org/schedule/2026/12/
-LOCATION:BUSHBASH 東京都江戸川区南小岩7-28-11 ファースト
- セントラル101
-GEO:35.732319;139.884003
-X-EDOGAWA-PLACE-ID:ep_v3236bb
-PRIORITY:6
-CATEGORIES:ライブ-音楽
-END:VEVENT
-BEGIN:VEVENT
-UID:98b7fa07c1f2fab85fadd95b613877f1@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261226
-SUMMARY:星に願いを~クリスマスツリーに願いごとを飾ろ
- う~ [区内文化]
-DESCRIPTION:詳細: https://www.green-palace.jp/event-info/#event-info-85
- 2\n会場: グリーンパレス 本館1階ロビー\n住所: 東京都
- 江戸川区松島1丁目38番1号\n情報元: グリーンパレス\n
- 画像: https://www.green-palace.jp/grnwp/wp-content/uploads/2022/12/ク
- リスマス短冊HP用.jpg\n本館1階ロビーにて、クリスマス
- ツリーを展示しています。 リボンのついた短冊に願
- いごとを書いて、クリスマスツリーに飾ってください
- 。 たくさんのカラフルな短冊でクリスマスツリーを
- 彩ります。 皆さまの願いごとがかないますように...\n
- 参照元: https://www.green-palace.jp/event-info/#event-info-852
-URL:https://www.green-palace.jp/event-info/#event-info-852
-LOCATION:グリーンパレス 本館1階ロビー 東京都江戸川区
- 松島1丁目38番1号
-GEO:35.705678;139.866288
-X-EDOGAWA-PLACE-ID:ep_33318264
-PRIORITY:2
-CATEGORIES:区内文化
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.green-palace.jp/grnwp/wp-conten
- t/uploads/2022/12/クリスマス短冊HP用.jpg
-END:VEVENT
-BEGIN:VEVENT
 UID:bc17c8dd4e1b36998785548e883ce3f9@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261220T000000Z
@@ -1222,7 +312,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:bd6825f9d88e0319db7df3230040108c@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261220T010000Z
@@ -1253,79 +343,8 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
  603/shinozaki_p_1.jpg
 END:VEVENT
 BEGIN:VEVENT
-UID:68275698e6c84d5172f35cea27d15b4a@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261220T010000Z
-DTEND:20261220T080000Z
-SUMMARY:アリオ葛西クリスマスマーケット 2026 [商業施設]
-DESCRIPTION:詳細: https://kasai.ario.jp/event/1600006277/\n会場: ア
- リオ葛西 1階 正面入口ウエストコート他\n住所: 東京
- 都江戸川区東葛西9-3-3\n情報元: アリオ葛西\n画像: https
- ://kasai.ario.jp/app/16/img/event/1600006277/img_3sgbwc3jqgo44.jpg\nと
- っておきのクリスマスを、いつものアリオで アリオ
- 葛西クリスマスマーケット2026 12月19日(土)・20日(日) 10
- :00~17:00 ダンスと音楽、ものづくりにグルメまで。地
- 域の皆さんと一緒につくる、特別な2日間!会場でお待
- ちしています。 ~ステージパフォーマンス~ 地元・江
- 戸川で活動する皆さんが登場!多彩なパフォーマンス
- でクリスマスを盛り上げます! 【会場】1階正面入口ウ
- エストコート 【日程】12月19日(土) 【時間】 11:00~ ブ
- レイクダンス 出演:EDGW CYPHER 13:00~ 弦楽四重奏 出演:江
- 戸川区演奏家協会 15:00~ キッズダンス 出演:葛西キッ
- ズダンススクール 15:25~ フラダンス 出演:Me ka Mahalo no L
- ei 【日程】12月20日(日) 【時間】 11:00~ ブレイクダンス
-  出演:EDGW CYPHER 13:00~ 弦楽四重奏 出演:江戸川区演奏家
- 協会 15:00~ ボリウッドダンス 出演:Bollywood Dance Edogawa 15
- :25~ タヒチアンダンス 出演:ティアレプロトゥ タヒチ
- アンダンススクール 【出演者紹介】 ■EDGW CYPHER(両日
- 出演) 江戸川の野外でのサイファーを起点に、地域を
- 超えて多くの人が集い、遊びに来られる場をつくり、
- 自分たちが育った環境をあらためて見つめ、何歳にな
- ってもB-\n参照元: https://kasai.ario.jp/event/1600006277/
-URL:https://kasai.ario.jp/event/1600006277/
-LOCATION:アリオ葛西 1階 正面入口ウエストコート他 東京
- 都江戸川区東葛西9-3-3
-GEO:35.652742;139.881357
-X-EDOGAWA-PLACE-ID:ep_1e06b637
-PRIORITY:8
-CATEGORIES:商業施設
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://kasai.ario.jp/app/16/img/event/1600
- 006277/img_3sgbwc3jqgo44.jpg
-END:VEVENT
-BEGIN:VEVENT
-UID:538b5f03f8b416294252599355d3810a@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261220T010000Z
-DTEND:20261220T080000Z
-SUMMARY:クリスマスだんぼーるめいろ&ビルダーふわふわ 
- [商業施設]
-DESCRIPTION:詳細: https://kasai.ario.jp/event/1600006252/\n会場: ア
- リオ葛西 3階 イベントスペース\n住所: 東京都江戸川
- 区東葛西9-3-3\n情報元: アリオ葛西\n画像: https://kasai.ari
- o.jp/app/16/img/event/1600006252/img_3se5k3adm6eco.jpg\nクリスマス
- 柄のだんぼーるめいろと 建設現場のふわふわでたの
- しもう! クリスマスだんぼーるめいろ 【料金】30分間/
- 500円(税込) 【対象】1歳から12歳までのお子様 ビルダ
- ーふわふわ 【料金】10分間/500円(税込) 【対象】3歳か
- ら12歳までのお子様 ※受付は保護者同伴にてお願い致
- します。\n参照元: https://kasai.ario.jp/event/1600006252/
-URL:https://kasai.ario.jp/event/1600006252/
-LOCATION:アリオ葛西 3階 イベントスペース 東京都江戸川
- 区東葛西9-3-3
-GEO:35.652742;139.881357
-X-EDOGAWA-PLACE-ID:ep_1e06b637
-PRIORITY:8
-CATEGORIES:商業施設
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://kasai.ario.jp/app/16/img/event/1600
- 006252/img_3se5k3adm6eco.jpg
-END:VEVENT
-BEGIN:VEVENT
 UID:f0bc4b2975763149299d92208839b87c@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261220T010000Z
@@ -1355,14 +374,85 @@ URL:https://www.city.edogawa.tokyo.jp/event/261206pony.html
 LOCATION:なぎさポニーランド 江戸川区南葛西7丁目3番
 GEO:35.649908;139.881445
 X-EDOGAWA-PLACE-ID:ep_49917cb7
-PRIORITY:9
+PRIORITY:1
 CATEGORIES:区公式
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
  101/91.jpg
 END:VEVENT
 BEGIN:VEVENT
+UID:68275698e6c84d5172f35cea27d15b4a@edogawa-events.local
+DTSTAMP:20261219T235009Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTSTART:20261220T010000Z
+DTEND:20261220T080000Z
+SUMMARY:アリオ葛西クリスマスマーケット 2026 [商業施設]
+DESCRIPTION:詳細: https://kasai.ario.jp/event/1600006277/\n会場: ア
+ リオ葛西 1階 正面入口ウエストコート他\n住所: 東京
+ 都江戸川区東葛西9-3-3\n情報元: アリオ葛西\n画像: https
+ ://kasai.ario.jp/app/16/img/event/1600006277/img_3sktdkmjqe68c.jpg\n12/2
+ 0(日)のみ悪天候の為「キッチンカー」は中止させてい
+ ただきます。 とっておきのクリスマスを、いつもの
+ アリオで アリオ葛西クリスマスマーケット2026 12月19
+ 日(土)・20日(日) 10:00~17:00 ダンスと音楽、ものづくり
+ にグルメまで。地域の皆さんと一緒につくる、特別な
+ 2日間!会場でお待ちしています。 ~ステージパフォー
+ マンス~ 地元・江戸川で活動する皆さんが登場!多彩な
+ パフォーマンスでクリスマスを盛り上げます! 【会場
+ 】1階正面入口ウエストコート 【日程】12月19日(土) 【
+ 時間】 11:00~ ブレイクダンス 出演:EDGW CYPHER 13:00~ 弦楽
+ 四重奏 出演:江戸川区演奏家協会 15:00~ キッズダンス 
+ 出演:葛西キッズダンススクール 15:25~ フラダンス 出
+ 演:Me ka Mahalo no Lei 【日程】12月20日(日) 【時間】 11:00~ 
+ ブレイクダンス 出演:EDGW CYPHER 13:00~ 弦楽四重奏 出演:
+ 江戸川区演奏家協会 15:00~ ボリウッドダンス 出演:Bolly
+ wood Dance Edogawa 15:25~ タヒチアンダンス 出演:ティアレ
+ プロトゥ タヒチアンダンススクール 【出演者紹介】 
+ ■EDGW CYPHER(両日出演) 江戸川の野外でのサイファーを
+ 起点に、地域を超えて多くの人が集い、遊びに来ら\n
+ 参照元: https://kasai.ario.jp/event/1600006277/
+URL:https://kasai.ario.jp/event/1600006277/
+LOCATION:アリオ葛西 1階 正面入口ウエストコート他 東京
+ 都江戸川区東葛西9-3-3
+GEO:35.652742;139.881357
+X-EDOGAWA-PLACE-ID:ep_1e06b637
+PRIORITY:8
+CATEGORIES:商業施設
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://kasai.ario.jp/app/16/img/event/1600
+ 006277/img_3sktdkmjqe68c.jpg
+END:VEVENT
+BEGIN:VEVENT
+UID:538b5f03f8b416294252599355d3810a@edogawa-events.local
+DTSTAMP:20261219T235009Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTSTART:20261220T010000Z
+DTEND:20261220T080000Z
+SUMMARY:クリスマスだんぼーるめいろ&ビルダーふわふわ 
+ [商業施設]
+DESCRIPTION:詳細: https://kasai.ario.jp/event/1600006252/\n会場: ア
+ リオ葛西 3階 イベントスペース\n住所: 東京都江戸川
+ 区東葛西9-3-3\n情報元: アリオ葛西\n画像: https://kasai.ari
+ o.jp/app/16/img/event/1600006252/img_3se5k3adm6eco.jpg\nクリスマス
+ 柄のだんぼーるめいろと 建設現場のふわふわでたの
+ しもう! クリスマスだんぼーるめいろ 【料金】30分間/
+ 500円(税込) 【対象】1歳から12歳までのお子様 ビルダ
+ ーふわふわ 【料金】10分間/500円(税込) 【対象】3歳か
+ ら12歳までのお子様 ※受付は保護者同伴にてお願い致
+ します。\n参照元: https://kasai.ario.jp/event/1600006252/
+URL:https://kasai.ario.jp/event/1600006252/
+LOCATION:アリオ葛西 3階 イベントスペース 東京都江戸川
+ 区東葛西9-3-3
+GEO:35.652742;139.881357
+X-EDOGAWA-PLACE-ID:ep_1e06b637
+PRIORITY:8
+CATEGORIES:商業施設
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://kasai.ario.jp/app/16/img/event/1600
+ 006252/img_3se5k3adm6eco.jpg
+END:VEVENT
+BEGIN:VEVENT
 UID:983731b20a694c682250ad76c52b4322@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261220T010000Z
@@ -1399,7 +489,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:6b860eea8587ceef9595f806003ec0f5@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261220T013000Z
@@ -1420,7 +510,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:caf3125e964caf96224ce75b95568a4e@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261220T013000Z
@@ -1465,7 +555,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/70
 END:VEVENT
 BEGIN:VEVENT
 UID:c6baffd7a5b3090f23bc9909f8ef2700@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261220T030000Z
@@ -1489,8 +579,7 @@ DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/2612lobbyconc
  ノ)\n費用\n無料\n問合せ\nグリーンパレス管理事務所\n
  電話:03-5662-7687\n9時00分から21時00分\n主催\nグリーンパ
  レス\n協力\n江戸川演奏家協会\n参照元: https://www.city.ed
- ogawa.tokyo.jp/event/2612lobbyconcerts.html / https://www.green-palace.j
- p/event-info/#event-info-2938
+ ogawa.tokyo.jp/event/2612lobbyconcerts.html
 URL:https://www.city.edogawa.tokyo.jp/event/2612lobbyconcerts.html
 LOCATION:グリーンパレス 本館1階ロビー 東京都江戸川区
  松島1丁目38番1号
@@ -1503,7 +592,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:75bc348091d89d0122f564a31156d1e6@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261220T030000Z
@@ -1536,7 +625,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:1abbeb67e731d32e122443ba707f694f@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261220T043000Z
@@ -1580,7 +669,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:5aaccc9c71196ace140c54aa304e3b16@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261220T043000Z
@@ -1634,7 +723,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.metro.ed.jp/koiwa-h/img_sub/kos
 END:VEVENT
 BEGIN:VEVENT
 UID:cefa8957f45906c8af9c30519bec2d19@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261220T050000Z
@@ -1669,7 +758,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:b4118d9325a994e212f1c52c494fe6fd@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261220T050000Z
@@ -1692,7 +781,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:12591bd075e775c3586328d627d1e353@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261220T050000Z
@@ -1715,7 +804,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:52f605fb713ef0c76f07156a9448c6c7@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261220T050000Z
@@ -1737,7 +826,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:c027b383eec58d757472b179327157a3@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261220T080000Z
@@ -1759,7 +848,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:bc223b21301ae25bd8e8bcce99f17c2c@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20261220
@@ -1795,7 +884,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.shinozaki-bunkaplaza.com/img/pc
 END:VEVENT
 BEGIN:VEVENT
 UID:0492c9b3003b79819af819baa7272513@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20261220
@@ -1831,7 +920,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:http://static.mypl.net/ogp/ogp_edogawa.gif
 END:VEVENT
 BEGIN:VEVENT
 UID:a088fcea7f90f2625bb9c9eb9ae50af8@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261221T000000Z
@@ -1864,7 +953,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:08f4c9a93dcf554007320bb258286745@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261221T003000Z
@@ -1885,7 +974,7 @@ CATEGORIES:子育て-親子
 END:VEVENT
 BEGIN:VEVENT
 UID:7b952048c4e13a2abc3562aea9db46a7@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261221T043000Z
@@ -1919,7 +1008,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:89e99b036a4a04986185377bbf22724f@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20261221
@@ -1939,7 +1028,7 @@ CATEGORIES:子育て-親子
 END:VEVENT
 BEGIN:VEVENT
 UID:c0d1b0cc52dc6b7dfc3b02dd58f0003c@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20261221
@@ -1969,7 +1058,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.metro.ed.jp/kasaiminami-h/img_s
 END:VEVENT
 BEGIN:VEVENT
 UID:709df543ecd02aec4d81040b46944abb@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20261221
@@ -2008,7 +1097,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:b1c0eaaa3b2297d1bca3755880c91065@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261222T000000Z
@@ -2041,7 +1130,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:23cacb6863af4730a95ebd12215c2678@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261222T010000Z
@@ -2078,7 +1167,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:2ce41ad0108046826d58ce9bd856cfa0@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261222T010000Z
@@ -2107,7 +1196,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://kasai.ario.jp/app/16/img/event/1600
 END:VEVENT
 BEGIN:VEVENT
 UID:ed1afab3fb9617574f6d93429167f651@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261222T010000Z
@@ -2153,7 +1242,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:f9deaadcddb0b798c21c579e5516b902@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20261222
@@ -2173,7 +1262,7 @@ CATEGORIES:子育て-親子
 END:VEVENT
 BEGIN:VEVENT
 UID:e1e8d2de76ef3ceed83eee8cbe5812e0@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261223T000000Z
@@ -2206,7 +1295,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:2d0f5c36f293cfea19950ad32ad176d9@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261223T010000Z
@@ -2235,7 +1324,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://kasai.ario.jp/app/16/img/event/1600
 END:VEVENT
 BEGIN:VEVENT
 UID:ab0ee093884cdcc93594a16e9a6c9ab2@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261223T013000Z
@@ -2255,7 +1344,7 @@ CATEGORIES:子育て-親子
 END:VEVENT
 BEGIN:VEVENT
 UID:7977317f6369b5fb8d19b109f8945421@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261223T013000Z
@@ -2278,7 +1367,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:4d29c1ba7bf374082b3476e7e917035b@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261223T013000Z
@@ -2300,7 +1389,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:7b24811da9784e4dc523766ca2050d6f@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261223T020000Z
@@ -2322,7 +1411,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:17c76d03156b13289134e21f1dc51ce6@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261223T040000Z
@@ -2367,39 +1456,8 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
  236/img_5170.jpg
 END:VEVENT
 BEGIN:VEVENT
-UID:0f1f3a76919c803c808bb70049b56778@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261223T053000Z
-DTEND:20261223T070000Z
-SUMMARY:こども向けおはなし会&カロムであそぼう♪ [区
- 内文化]
-DESCRIPTION:詳細: https://culture-sports-plaza.jp/events.html#E023\n会
- 場: 江戸川区文化スポーツプラザ 1階 サウンドルーム\
- n住所: 東京都江戸川区松島2丁目16番20号\n情報元: 文化
- スポーツプラザ\n画像: https://culture-sports-plaza.jp/images/ev
- _27.jpg\n【日 時】12月23日(水) 14:30~16:00 【場 所】1階 サ
- ウンドルーム 【備 考】参加費無料・申込不要 【協 
- 力】江戸川区おはなしボランティア連絡会 カロムは
- 、おはじきとビリヤードを合わせたようなボードゲー
- ムです。 子どもから大人まで一緒に楽しめます。ぜ
- ひチャレンジしてみましょう! こども向けおはなし会&
- カロムであそぼう♪の詳細はこちら【PDF】\n参照元: ht
- tps://culture-sports-plaza.jp/events.html#E023
-URL:https://culture-sports-plaza.jp/events.html#E023
-LOCATION:江戸川区文化スポーツプラザ 1階 サウンドルー
- ム 東京都江戸川区松島2丁目16番20号
-GEO:35.704847;139.861190
-X-EDOGAWA-PLACE-ID:ep_e095ccc2
-PRIORITY:2
-CATEGORIES:区内文化
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://culture-sports-plaza.jp/images/ev_2
- 7.jpg
-END:VEVENT
-BEGIN:VEVENT
 UID:b0eb67a23816321d2197152b66d898cb@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261223T060000Z
@@ -2436,7 +1494,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:b071bc983fa5e4665c48236957c5e20c@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20261223
@@ -2456,7 +1514,7 @@ CATEGORIES:子育て-親子
 END:VEVENT
 BEGIN:VEVENT
 UID:7ebef5405772756d0da9ef256f9c66c5@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261224T000000Z
@@ -2489,7 +1547,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:f236c18d5bf6c7bb34d6ab3c6af8dd27@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261224T001500Z
@@ -2536,7 +1594,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/68
 END:VEVENT
 BEGIN:VEVENT
 UID:0b44e70910af282cca0e4a1d4558aa82@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261224T010000Z
@@ -2565,7 +1623,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://kasai.ario.jp/app/16/img/event/1600
 END:VEVENT
 BEGIN:VEVENT
 UID:43673273a79fd62e7ddcf5424d1c2ba2@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261224T020000Z
@@ -2586,7 +1644,7 @@ CATEGORIES:商店街-地域
 END:VEVENT
 BEGIN:VEVENT
 UID:bc4f2dbdb16f3d337fef44aa103730cf@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261224T071500Z
@@ -2627,7 +1685,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/shared_im
 END:VEVENT
 BEGIN:VEVENT
 UID:32b884736e50396814e2b4068d05e196@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20261224
@@ -2647,7 +1705,7 @@ CATEGORIES:子育て-親子
 END:VEVENT
 BEGIN:VEVENT
 UID:28c2c52a183b4b3c264664a68b8864d9@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20261224
@@ -2667,7 +1725,7 @@ CATEGORIES:子育て-親子
 END:VEVENT
 BEGIN:VEVENT
 UID:ab9f2df2f10c06f20f5ede99b25886f8@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261225T000000Z
@@ -2700,7 +1758,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:71af38a664edc03f2b20cadd46c81c7d@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261225T010000Z
@@ -2729,7 +1787,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://kasai.ario.jp/app/16/img/event/1600
 END:VEVENT
 BEGIN:VEVENT
 UID:50aa06121948a10770444d5ad63d4878@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261225T040000Z
@@ -2776,7 +1834,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:df30d63e04e079e0a4663007ebfc5e97@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261225T050000Z
@@ -2813,7 +1871,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:d2886140b96fa300c93c7b622b01d2e0@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20261225
@@ -2833,7 +1891,7 @@ CATEGORIES:子育て-親子
 END:VEVENT
 BEGIN:VEVENT
 UID:e682fb285c1109e4b8efd32fcf685203@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261225T100000Z
@@ -2877,7 +1935,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:e07205a97951edf58d748a47edda22a9@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20261225
@@ -2897,7 +1955,7 @@ CATEGORIES:子育て-親子
 END:VEVENT
 BEGIN:VEVENT
 UID:6a2c50c17f9bb28bd0b69a7f7bcc972b@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261226T000000Z
@@ -2930,7 +1988,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:09358c33d859734daea48f53ce2b1c48@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261226T003000Z
@@ -2960,9 +2018,9 @@ DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/csp38.html\n
  第一高等学校書道部\n備考\n(注)車いすをご利用の方へ
  \n館内にはエレベーターはありませんが、上階への移
  動は階段昇降車でご案内いたします。ご希望の方は1
- 階受付にお申し出ください。\n参照元: https://culture-spor
- ts-plaza.jp/events.html#E021 / https://edogawa.mypl.net/event/0000047912
- 4/ / https://www.city.edogawa.tokyo.jp/event/csp38.html
+ 階受付にお申し出ください。\n参照元: https://edogawa.mypl
+ .net/event/00000479124/ / https://www.city.edogawa.tokyo.jp/event/csp38.
+ html
 URL:https://www.city.edogawa.tokyo.jp/event/csp38.html
 LOCATION:文化スポーツプラザ2階体育館 江戸川区松島二
  丁目16番20号
@@ -2975,7 +2033,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/74
 END:VEVENT
 BEGIN:VEVENT
 UID:d7191a4656779161ef43ef8a9f808a37@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261226T010000Z
@@ -3014,7 +2072,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:18da1c4a078b053f84b3dcfcfe30067d@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261226T010000Z
@@ -3069,23 +2127,21 @@ DESCRIPTION:詳細: https://edogawa.mypl.net/event/00000481685/\n会場:
  ム\nhttps://edogawarecreation.rsvsys.jp/reservations/calendar?search=ex
  ec\nお問い合わせ先\n総合レクリエーション公園サービ
  スセンター\nTEL:03-3675-5030\ninfo@edogawa-recreation.com\n受付
- 時間\n8:30~17:15\n参照元: https://edogawa-recreation.com/event/12-2
- 6%e5%9c%9f%e3%80%8c%e3%83%9f%e3%83%8b%e9%96%80%e6%9d%be%e3%82%92%e4%bd%9
- c%e3%82%8d%e3%81%86%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a
- 5%e3%82%89%e3%81%9b / https://edogawa.mypl.net/event/00000481685/
+ 時間\n8:30~17:15\n参照元: https://edogawa.mypl.net/event/0000048168
+ 5/
 URL:https://edogawa.mypl.net/event/00000481685/
 LOCATION:総合レクリエーション公園サービスセンター 江
  戸川区南葛西三丁目17番1号
 GEO:35.650875;139.869965
 X-EDOGAWA-PLACE-ID:ep_fc77ac09
-PRIORITY:2
+PRIORITY:4
 CATEGORIES:まいぷれ
 IMAGE;VALUE=URI;DISPLAY=BADGE:http://img2.mypl.net/image.php?id=365867&p=
  bti&s=1000_1000&op=
 END:VEVENT
 BEGIN:VEVENT
 UID:277056eb26c87535493223291d143628@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261226T010000Z
@@ -3114,7 +2170,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://kasai.ario.jp/app/16/img/event/1600
 END:VEVENT
 BEGIN:VEVENT
 UID:5a777c3b3f2cd862ba61e098f9687c6f@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261226T010000Z
@@ -3159,7 +2215,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:e970e96178233de0abaaec3f1d466c9e@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261226T043000Z
@@ -3197,40 +2253,8 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
  420/ranma.jpg
 END:VEVENT
 BEGIN:VEVENT
-UID:e13fb7cba29c17c761e8b8b136a143d2@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261226T043000Z
-DTEND:20261226T060000Z
-SUMMARY:ミニ門松を作ろう! (2) [区内公園]
-DESCRIPTION:詳細: https://edogawa-recreation.com/event/12-26%e5%9c%9f%e
- 3%80%8c%e3%83%9f%e3%83%8b%e9%96%80%e6%9d%be%e3%82%92%e4%bd%9c%e3%82%8d%e
- 3%81%86%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e
- 3%81%9b\n会場: 総合レクリエーション公園サービスセン
- ター前\n住所: 東京都江戸川区南葛西3丁目17番1号\n情
- 報元: AI告知文: 江戸川レクリエーション公園\n画像: ht
- tps://edogawa-recreation.com/wp-content/uploads/ce44e0314445fecc4d2dbcd0
- 13fbff1c.png\nペットボトル持参1\,000円 / 土台使用1\,500円 
- 定員各回16名 事前予約制\n参照元: https://edogawa-recreation
- .com/event/12-26%e5%9c%9f%e3%80%8c%e3%83%9f%e3%83%8b%e9%96%80%e6%9d%be%e
- 3%82%92%e4%bd%9c%e3%82%8d%e3%81%86%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e
- 3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b
-URL:https://edogawa-recreation.com/event/12-26%e5%9c%9f%e3%80%8c%e3%83%9f
- %e3%83%8b%e9%96%80%e6%9d%be%e3%82%92%e4%bd%9c%e3%82%8d%e3%81%86%e3%80%8d
- %e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b
-LOCATION:総合レクリエーション公園サービスセンター前 
- 東京都江戸川区南葛西3丁目17番1号
-GEO:35.650875;139.869965
-X-EDOGAWA-PLACE-ID:ep_fc77ac09
-PRIORITY:2
-CATEGORIES:区内公園
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://edogawa-recreation.com/wp-content/u
- ploads/ce44e0314445fecc4d2dbcd013fbff1c.png
-END:VEVENT
-BEGIN:VEVENT
 UID:2dbcefea06adcc8195e650e5f383d420@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261226T050000Z
@@ -3270,43 +2294,8 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
  133/raitoon12.jpg
 END:VEVENT
 BEGIN:VEVENT
-UID:8ff8709d8dc15dc948edee0a0f0f16de@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20261226T050000Z
-DTEND:20261226T065000Z
-SUMMARY:霜月音楽団第3回定期演奏会 [区内文化]
-DESCRIPTION:詳細: https://www.towerhall.jp/event/tribe_events-7387/\n
- 会場: 大ホール\n住所: 東京都江戸川区タワーホール船
- 堀(東京都江戸川区船堀4-1-1)\n情報元: タワーホール船
- 堀\n画像: https://www.towerhall.jp/tower/wp-content/themes/twp/img/ba
- na01.jpg\n催事予定\n« イベント一覧\n霜月音楽団第3回定
- 期演奏会\n12月26日14:00\n-\n16:00\n施設名:大ホール\n開催
- 期日:2026年12月26日(土)\n開場・開演・終演時間\n開場:13
- 時30分\n開演:14時00分\n終演:15時50分\n入場料無料\n※全
- 席無料ですが、ご入場にはチケットが必要となります
- 。無料チケットのお申込みはこちらまで\nhttps//teket.jp/
- 11773/77641\n→ご予約フォームが変更になりました。\nhtt
- ps://forms.gle/p4YhniJd8TDr1FHH7\n問い合わせ先\n団体名:霜月
- 音楽団\nメールアドレス:shimotsuki@googlegroups.com\nカレン
- ダーに追加\nGoogle カレンダー\niCalendar\nOutlook 365\nOutlook
-  Live\n詳細\n日付:\n12月26日\n時間:\n14:00 - 16:00\nイベント
- カテゴリー:\n大ホール\n会場\n大ホール\n<\n<\n<\n<\n<\n参
- 照元: https://www.towerhall.jp/event/tribe_events-7387/
-URL:https://www.towerhall.jp/event/tribe_events-7387/
-LOCATION:大ホール 東京都江戸川区タワーホール船堀(東
- 京都江戸川区船堀4-1-1)
-GEO:35.684396;139.864775
-X-EDOGAWA-PLACE-ID:ep_3a7e2a0b
-PRIORITY:2
-CATEGORIES:区内文化
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.towerhall.jp/tower/wp-content/t
- hemes/twp/img/bana01.jpg
-END:VEVENT
-BEGIN:VEVENT
 UID:b7f734373bedfb9ca4a42c7ff88bec93@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261226T053000Z
@@ -3343,7 +2332,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:f017733e9f49f4fcea5cf304a90c5c4d@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261226T090000Z
@@ -3378,7 +2367,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:d1878e73fb528ca8016a3c905d2df1cf@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20261226
@@ -3423,80 +2412,8 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:http://img2.mypl.net/image.php?id=366789&p=
  bti&s=1000_1000&op=
 END:VEVENT
 BEGIN:VEVENT
-UID:218bc71276786fcf9ec0e65d8b944031@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:12/26(土)ノルディックスローウォーキング [区内
- 公園]
-DESCRIPTION:詳細: https://edogawa-recreation.com/event/%e3%83%8e%e3%83%
- ab%e3%83%87%e3%82%a3%e3%83%83%e3%82%af%e3%82%b9%e3%83%ad%e3%83%bc%e3%82%
- a6%e3%82%a9%e3%83%bc%e3%82%ad%e3%83%b3%e3%82%b0%e9%96%8b%e5%82%ac%e3%81%
- ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-3\n会場: 総合レクリエー
- ション公園サービスセンター\n住所: 東京都江戸川区
- 南葛西3丁目17番1号\n情報元: 江戸川レクリエーション
- 公園\n画像: https://edogawa-recreation.com/wp-content/uploads/5b2be5
- 0935dd68ebd262668ae3f9858f.png\nいつも総合レクリエーション
- 公園をご利用いただきありがとうございます。\n2026年
- 12月26日(土)に「ノルディックスローウォーキング」を
- 開催いたします。\n両手に2本のポールを持って「ゆっ
- くり歩く」バランスの良い全身運動です。\n従来のノ
- ルディックウォーキングよりも無理のないペースで楽
- しめる、新しい健康プログラムになっております。\n
- 今年最後の開催です!やり残したことは今年のうちに..
- .!\n初めて体験する方、運動が苦手な方も、是非お気
- 軽にご参加ください!\n予約:下記リンクよりご予約い
- ただけます。\n総合レクリエーション公園・新左近川
- 親水公園 イベント予約|予約枠情報\n※予約締切 12\n月
- 23日(水)20時まで\n日時 :2026年12月26日(土)※毎月第4土曜
- 日開催予定\n時間 :10時00分~12時00分\n集合 :ファミリー
- スポーツ広場 総合レクリエーション公園サービスセ
- ンター前\n(南葛西3丁目17番1号)\n定員 :15名\n持ち物:飲
- み物、タオル\n参加費:お一人様一律 1\,000円(専用ポー
- ル貸出あり)\n対象 :60歳以上 男女\n講師 :日本ノルディ
- ックウォーキング協会 指導インストラクター\n参照元
- : https://edogawa-recreation.com/event/%e3%83%8e%e3%83%ab%e3%83%87%e3%82
- %a3%e3%83%83%e3%82%af%e3%82%b9%e3%83%ad%e3%83%bc%e3%82%a6%e3%82%a9%e3%83
- %bc%e3%82%ad%e3%83%b3%e3%82%b0%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f
- %a5%e3%82%89%e3%81%9b-3
-URL:https://edogawa-recreation.com/event/%e3%83%8e%e3%83%ab%e3%83%87%e3%8
- 2%a3%e3%83%83%e3%82%af%e3%82%b9%e3%83%ad%e3%83%bc%e3%82%a6%e3%82%a9%e3%8
- 3%bc%e3%82%ad%e3%83%b3%e3%82%b0%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9
- f%a5%e3%82%89%e3%81%9b-3
-LOCATION:総合レクリエーション公園サービスセンター 東
- 京都江戸川区南葛西3丁目17番1号
-GEO:35.650875;139.869965
-X-EDOGAWA-PLACE-ID:ep_fc77ac09
-PRIORITY:2
-CATEGORIES:区内公園
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://edogawa-recreation.com/wp-content/u
- ploads/5b2be50935dd68ebd262668ae3f9858f.png
-END:VEVENT
-BEGIN:VEVENT
-UID:4194c7fcd767173d3192d52b4aa3a055@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:DJ HOLIDAY presents [ライブ・音楽]
-DESCRIPTION:詳細: https://bushbash.org/schedule/2026/12/\n会場: BUSHB
- ASH\n住所: 東京都江戸川区南小岩7-28-11 ファーストセン
- トラル101\n情報元: AI告知文: BUSHBASH\nADV/DOOR:tba (+1Drink or
- der)\n参照元: https://bushbash.org/schedule/2026/12/
-URL:https://bushbash.org/schedule/2026/12/
-LOCATION:BUSHBASH 東京都江戸川区南小岩7-28-11 ファースト
- セントラル101
-GEO:35.732319;139.884003
-X-EDOGAWA-PLACE-ID:ep_v3236bb
-PRIORITY:6
-CATEGORIES:ライブ-音楽
-END:VEVENT
-BEGIN:VEVENT
 UID:539bdcc021f057553348920674958b46@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261227T000000Z
@@ -3529,7 +2446,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:c2f1cbaf284301894a246df433ae4886@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261227T010000Z
@@ -3558,7 +2475,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://kasai.ario.jp/app/16/img/event/1600
 END:VEVENT
 BEGIN:VEVENT
 UID:4137470ae6fdae531ecae63a20eeab27@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261227T010000Z
@@ -3597,7 +2514,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://kasai.ario.jp/app/16/img/event/1600
 END:VEVENT
 BEGIN:VEVENT
 UID:01d8f95616098e84806cc48d99babb95@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261227T020000Z
@@ -3619,7 +2536,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:a4105a25755b3cd11704ecda2ea33b3c@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261227T050000Z
@@ -3655,7 +2572,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:ac89995e91f54b7670041e6f174479fb@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261227T050000Z
@@ -3694,7 +2611,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:162c1718c13d95fb5b5e8ae781b93cc0@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261227T050000Z
@@ -3716,7 +2633,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:d59b122f8060d21416f5748080283e9d@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20261227
@@ -3782,28 +2699,8 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:http://img2.mypl.net/image.php?id=363436&p=
  bti&s=1000_1000&op=
 END:VEVENT
 BEGIN:VEVENT
-UID:d0b8f6b499ada474a79f79e2c0f1b629@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:LFQ”大東の塔” release party [ライブ・音楽]
-DESCRIPTION:詳細: https://bushbash.org/schedule/2026/12/\n会場: BUSHB
- ASH\n住所: 東京都江戸川区南小岩7-28-11 ファーストセン
- トラル101\n情報元: AI告知文: BUSHBASH\nADV/DOOR:tba (+1Drink or
- der)\n参照元: https://bushbash.org/schedule/2026/12/
-URL:https://bushbash.org/schedule/2026/12/
-LOCATION:BUSHBASH 東京都江戸川区南小岩7-28-11 ファースト
- セントラル101
-GEO:35.732319;139.884003
-X-EDOGAWA-PLACE-ID:ep_v3236bb
-PRIORITY:6
-CATEGORIES:ライブ-音楽
-END:VEVENT
-BEGIN:VEVENT
 UID:fb950b2a10f40d0bb915fa44d41d3ce0@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261228T000000Z
@@ -3835,28 +2732,8 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
  170/nanakusaten.jpg
 END:VEVENT
 BEGIN:VEVENT
-UID:65210ea9e94122a4dce93efeeff662a0@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:DISTRO DAY year end special 2026 [ライブ・音楽]
-DESCRIPTION:詳細: https://bushbash.org/schedule/2026/12/\n会場: BUSHB
- ASH\n住所: 東京都江戸川区南小岩7-28-11 ファーストセン
- トラル101\n情報元: AI告知文: BUSHBASH\nADV/DOOR:tba (+1Drink or
- der)\n参照元: https://bushbash.org/schedule/2026/12/
-URL:https://bushbash.org/schedule/2026/12/
-LOCATION:BUSHBASH 東京都江戸川区南小岩7-28-11 ファースト
- セントラル101
-GEO:35.732319;139.884003
-X-EDOGAWA-PLACE-ID:ep_v3236bb
-PRIORITY:6
-CATEGORIES:ライブ-音楽
-END:VEVENT
-BEGIN:VEVENT
 UID:c8652dff75bb29a680be66ce69a41931@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20261231T071500Z
@@ -3897,7 +2774,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/shared_im
 END:VEVENT
 BEGIN:VEVENT
 UID:29fb874038d73a94d32be6bd1091ce27@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270102T003000Z
@@ -3956,7 +2833,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.tokyo-zoo.net/image/14100_01.jp
 END:VEVENT
 BEGIN:VEVENT
 UID:dd396fe67ceec0be2eb5bded17906d7c@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270103T000000Z
@@ -3977,7 +2854,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:6e277f773514387a713078a87c3f4be0@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270104T000000Z
@@ -3998,7 +2875,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:48bf538c13489bf18d4e34dab6af95c9@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270104T000000Z
@@ -4031,7 +2908,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:8c6ef218037a47f9669a011084fbdb7b@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270105T000000Z
@@ -4052,7 +2929,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:6675afbacd90c0d34011f7e90b390491@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270105T000000Z
@@ -4085,7 +2962,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:87750f764228dd88c34e1e63173de972@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270105T001500Z
@@ -4132,7 +3009,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/68
 END:VEVENT
 BEGIN:VEVENT
 UID:a830d1816fd54d2b6cc7deeaedf8831a@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270105T001500Z
@@ -4179,7 +3056,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/68
 END:VEVENT
 BEGIN:VEVENT
 UID:e3dc9726812ca4ef4d46e4b4023ef3b1@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270105T031500Z
@@ -4221,7 +3098,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:32ee9b2f8e71209ccf518f4274365abb@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270105T053000Z
@@ -4263,7 +3140,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:b9b2541c0803e3beb0c1029208f8368e@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270105T093000Z
@@ -4307,7 +3184,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:3d6c94481e292bfaefe3b2a262e3e501@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270106T000000Z
@@ -4328,7 +3205,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:cc061f6027ff00d112db50081c4fb478@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270106T000000Z
@@ -4361,7 +3238,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:d5a105ade876edd7def4cdfb7a00caa2@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270106T010000Z
@@ -4440,7 +3317,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.tokyo-zoo.net/image/kasai.jpg
 END:VEVENT
 BEGIN:VEVENT
 UID:7cdcd98c612fa1024d662062e7820c67@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270106T020000Z
@@ -4462,7 +3339,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:66e5844f5df84a8db9995c9d85690ac5@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270106T050000Z
@@ -4503,7 +3380,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:e59a1c3bfde82fbfc15f262c596a0d92@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270106T050000Z
@@ -4547,7 +3424,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:dc3c70cff0d97c7486116413c8ad65ca@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270107T000000Z
@@ -4568,7 +3445,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:1f54925f31bf0b3d756ebe90ede60fe5@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270107T000000Z
@@ -4601,7 +3478,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:c4741ae361be9b4ec21d4a9b98744b34@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270107T010000Z
@@ -4640,7 +3517,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:5d8ec9f797c127252b8cdf7d8d6527fb@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270107T010000Z
@@ -4675,7 +3552,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:08d1cafd21ad0a028637a8ae41b4f909@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270107T010000Z
@@ -4715,7 +3592,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:9eee3eb077f853ee7ab5ee64202c0133@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270107T071500Z
@@ -4756,7 +3633,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/shared_im
 END:VEVENT
 BEGIN:VEVENT
 UID:08e29e71c54f2f5fb806ac6cbd029e7a@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270107
@@ -4788,7 +3665,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.metro.ed.jp/kasaiminami-h/img_s
 END:VEVENT
 BEGIN:VEVENT
 UID:b5fb6535e4011dafb72fb3e13d955e46@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270108T000000Z
@@ -4809,7 +3686,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:86683f4fda34a49c0308bf81e59f2c17@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270108T001500Z
@@ -4856,7 +3733,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/68
 END:VEVENT
 BEGIN:VEVENT
 UID:3fddc70776df03b87ad65da5b1b6892b@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270108T050000Z
@@ -4886,7 +3763,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.shinozaki-bunkaplaza.com/img/pc
 END:VEVENT
 BEGIN:VEVENT
 UID:b3ad2c59b5c05b7fcce5c0818ef7a59e@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270108T050000Z
@@ -4923,7 +3800,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:89d9acb0b8b2a598863e517bdc4f7bda@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270108
@@ -4962,7 +3839,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:3f2e4fa3ff154a59425c633ed4786b35@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270109T000000Z
@@ -4983,7 +3860,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:7c6ecfd6058906527281666a90d5dc68@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270109T000000Z
@@ -5030,7 +3907,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:e1d8b68618f7d35c820f726302bf4b5e@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270109T040000Z
@@ -5053,7 +3930,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:8af9bd3fb41dca65671c657939c4e1d8@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270109T043000Z
@@ -5086,7 +3963,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:24d5930e61c6e92c476224995d211c10@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270109T050000Z
@@ -5125,7 +4002,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:0b2f9db9ef824b1f7df0c37fac14a064@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270109T050000Z
@@ -5147,7 +4024,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:8f629e80f6a1b22e0bcc549cf9700c62@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270109T050000Z
@@ -5232,7 +4109,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:6380ea68fdb5757e03d66855e3b2366e@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270109T080000Z
@@ -5268,7 +4145,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:39eddeacdafe8688092fb2cb055d0eb5@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270110T000000Z
@@ -5289,7 +4166,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:7883d2ed0ca986d89caf88529dfa502a@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270110T010000Z
@@ -5338,7 +4215,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/74
 END:VEVENT
 BEGIN:VEVENT
 UID:ecefb02c300507187e07b0941ec1631d@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270110T010000Z
@@ -5387,7 +4264,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/74
 END:VEVENT
 BEGIN:VEVENT
 UID:9c7a4831b0b89f7571fef963104aec99@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270110T010000Z
@@ -5424,69 +4301,8 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
  680/mukashiasobi.jpg
 END:VEVENT
 BEGIN:VEVENT
-UID:3e8620074c3dbf01c1bbfd5fe84739ec@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20270110T010000Z
-DTEND:20270110T060000Z
-SUMMARY:滝野公園フリーマーケット(ASOBO会) [まいぷれ]
-DESCRIPTION:詳細: https://edogawa.mypl.net/event/00000482081/\n会場: 
- 江戸川区立滝野公園\n住所: 東京都江戸川区中葛西3-22\
- n情報元: 江戸川まいぷれ\n画像: http://img2.mypl.net/image.ph
- p?id=366315&p=bti&s=1000_1000&op=\n滝野公園フリーマーケット(
- ASOBO会)\nシェア\nmypl_edogawa\n掲載ご希望の方はこちら\n
- 滝野公園フリーマーケット(ASOBO会)\n『もったいないを
- 繋ぐ、温もりのお宝探しへ!』\n手作り品や洋服、まだ
- 使えるけれど自分では使わないもの...。そんな“お宝
- ”が今年最後の開催となる滝野公園に大集合! 見に行
- くだけでもワクワク、出店すればもっと楽しいフリー
- マーケット。世界に一つのハンドメイドや掘り出し物
- と出会う、大満足で心弾むお買い物の時間! 価値を次
- の人へ手渡す喜び。晴れた日の公園で家族や友人と楽
- しむ、笑顔がつながるリユースのバトン。年の瀬の街
- に広がる、優しさあふれる温かいひととき。\n写真の
- 注釈*ASOBO会が主催する江戸川区滝野公園フリマ(前回10
- 月11日開催時での出店風景※当日受付でさらに増す賑
- わい)\n備考:当日の出店受付は9:00より(最終受付9:50)\n
- カテゴリ\n市、フリーマーケット\n開催日\n2026年12月19
- 日(土)\n10:00~15:00\n※12/6(日)開催予定分の天候不順に伴
- う振替開催(再振替なし)。ASOBO会のホーム会場として
- 知られている「新田6号公園(総合レクリエーション公
- 園 自由広場)」は、2027年2月までのリニューアル工事
- に伴い、その間は葛西エリアの別会場で行う。次回202
- 7年1月10日は車出店可能な「新田はらっぱ公園」で開
- 催予定\n開催場所\n江戸川区立滝野公園\n東京都江戸川
- 区中葛西3-22\n葛西区民館斜め前\n東京メトロ東西線「
- 葛西」駅より徒歩5分\n会場周辺は、荷物の搬入出に適
- した駐車場環境が整っております。\nすぐ隣にある『
- システムパーク中葛西3丁目駐車場(8時~20時最大900円・
- 12台収容)』が便利なほか、徒歩1分圏内にはタイムズ
- 等のコインパーキングが豊富にございます。\n料金\n
- 入場は無料(どなたでもご入場いただけます)\n出店料:
- 手持ち800円 (当日受け付けは各プラス200円、親子隣接
- で手持ち出店の場合、2区画目子ども600円)\nイベント
- の公式URL(PC)\nhttp://recycle-asobo.org/\n販売可能なアイテム
- \n手作り品、家庭の不用品、リサイクル品、衣類など\
- n【販売禁止アイテム】\n飲料食料品、酒類、ポルノ品
- 、医薬品、火薬類、動物、異臭物、違法商品(ブラン
- ドのコピー商品など)、公序良俗に反する物、免許が
- 必要な物。\n出店申込\n出店は要予約、空きがあれば
- 当日受付可。\nお問い合わせ先\nリサイクル団体 ASOBO
- 会\nTEL:070-5043-1056\ninfo@recycle-asobo.org\n参照元: https://edoga
- wa.mypl.net/event/00000482081/
-URL:https://edogawa.mypl.net/event/00000482081/
-LOCATION:江戸川区立滝野公園 東京都江戸川区中葛西3-22
-GEO:35.667531;139.869910
-X-EDOGAWA-PLACE-ID:ep_ded72efe
-PRIORITY:9
-CATEGORIES:まいぷれ
-IMAGE;VALUE=URI;DISPLAY=BADGE:http://img2.mypl.net/image.php?id=366315&p=
- bti&s=1000_1000&op=
-END:VEVENT
-BEGIN:VEVENT
 UID:b8597ae4a1c0a33e3b37bb71e704c7f9@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270110T040000Z
@@ -5535,7 +4351,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/74
 END:VEVENT
 BEGIN:VEVENT
 UID:959f20c2fdd312c11fb3d638219bc03e@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270110T040000Z
@@ -5567,7 +4383,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.shinozaki-bunkaplaza.com/img/pc
 END:VEVENT
 BEGIN:VEVENT
 UID:d76623f0977723ef09f079fa1cfc3fce@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270110T050000Z
@@ -5589,7 +4405,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:bdb57fe2d9e1f783c4f4069a51d796ca@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270110T050000Z
@@ -5611,7 +4427,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:111e590fed6e09acbfaffd562b371ddb@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270110T050000Z
@@ -5634,7 +4450,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:97d8d2e9a19964115128ac5233c65048@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270111T000000Z
@@ -5655,7 +4471,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:98184624518216cfee81cf0585ad1798@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270111T010000Z
@@ -5696,7 +4512,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:f5d58ed3106399e683091ffc254b1f60@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270111T010000Z
@@ -5734,7 +4550,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:3fe13eeabd52d36e3c2e7ae6dc8b52b9@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270111T040000Z
@@ -5759,7 +4575,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:b339a787c3db00a882561a1618a7ce56@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270111
@@ -5804,7 +4620,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://kasai.ario.jp/app/16/img/event/1600
 END:VEVENT
 BEGIN:VEVENT
 UID:82f73bfe1f2ff45506c5e138bd60656e@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270111T050000Z
@@ -5841,7 +4657,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:7cca62d8e847253cdb34d21ccf719017@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270111T050000Z
@@ -5864,7 +4680,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:d89bcd63f9c8201b4994293e0a34a725@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270111T050000Z
@@ -5886,7 +4702,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:d0d4557e8357d01fe5a3a2787cf49697@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270111T060000Z
@@ -5911,7 +4727,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:8e5296efd85e8c26ad5f3215122cbd81@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270112T000000Z
@@ -5932,7 +4748,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:9514df9aaa3a6458ed5418355365400c@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270112T060000Z
@@ -5979,7 +4795,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:534cc2d5ee7ca0a009f49efc36bdec48@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270113T000000Z
@@ -6000,7 +4816,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:91610b7e04519d35a082c87238e3cc16@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270113T013000Z
@@ -6023,7 +4839,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:52e7afa6c643ea2b526859eb6b5d6a94@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270113T013000Z
@@ -6046,7 +4862,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:72f88f48aa1bd24fd04a418682c370b7@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270113T013000Z
@@ -6068,7 +4884,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:83d9ada78dbac1195114c2aac4a15d6a@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270113T040000Z
@@ -6106,7 +4922,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:4c22376a858901c619944b479c229ccc@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270113T043000Z
@@ -6146,7 +4962,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:bb6b36ee8bf0e422154ce5a1a1ac84ff@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270113T043000Z
@@ -6193,7 +5009,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/68
 END:VEVENT
 BEGIN:VEVENT
 UID:11d34cfe65d96d0ca911e7975b7b280d@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270113T050000Z
@@ -6237,7 +5053,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:7267904346637bb0f20973bc2549219b@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270113T100000Z
@@ -6285,7 +5101,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:12cdab2d918b7c08e6a7b8e90bd1405c@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270114T000000Z
@@ -6306,7 +5122,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:d7fd40900184785f1c0d7550e8167ed6@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270114T001500Z
@@ -6353,7 +5169,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/68
 END:VEVENT
 BEGIN:VEVENT
 UID:99c025260033faf4eba7a0c724716c08@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270114T010000Z
@@ -6391,7 +5207,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/shared_im
 END:VEVENT
 BEGIN:VEVENT
 UID:46d453d53cd2e232a2552427287141f3@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270114T010000Z
@@ -6434,7 +5250,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/shared_im
 END:VEVENT
 BEGIN:VEVENT
 UID:3e7679cdabccbe9d5bfea5abe5966e53@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270114
@@ -6454,7 +5270,7 @@ CATEGORIES:子育て-親子
 END:VEVENT
 BEGIN:VEVENT
 UID:7b585f2a8ceb3406dc945a80798721e7@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270114T020000Z
@@ -6475,7 +5291,7 @@ CATEGORIES:商店街-地域
 END:VEVENT
 BEGIN:VEVENT
 UID:faf1c657e8fb93957fa4ba6ce6427544@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270114T060000Z
@@ -6521,7 +5337,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:39831cbfd2b322b2bcb0afad5af8cc1e@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270114T071500Z
@@ -6562,7 +5378,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/shared_im
 END:VEVENT
 BEGIN:VEVENT
 UID:2ef1100d0f071909b012f0d39e94359f@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270115T000000Z
@@ -6583,7 +5399,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:1d3fab6ea74d9619fd20c74f6e41ac70@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270115T011000Z
@@ -6633,73 +5449,8 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
  206/parent.png
 END:VEVENT
 BEGIN:VEVENT
-UID:25193d0d41a86070e838c9a88b4bc35f@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20270115T040000Z
-DTEND:20270115T070000Z
-SUMMARY:子育てママパパの縫い物ひろば [区内文化]
-DESCRIPTION:詳細: https://culture-sports-plaza.jp/events.html#E009\n会
- 場: 江戸川区文化スポーツプラザ 1階 パラスポーツル
- ーム1\n住所: 東京都江戸川区松島2丁目16番20号\n情報元
- : 文化スポーツプラザ\n画像: https://culture-sports-plaza.jp/i
- mages/ev_07.jpg?v=20261124\n【日 時】12月18日(金) 13:00~16:00 ※
- 毎月第三金曜日に実施予定(2027/1/15、2/19、3/19) 【場 所
- 】1階 パラスポーツルーム1 【備 考】参加費無料・申
- 込不要・出入り自由 作りたいものがありましたら材
- 料をお持ちください。 【協 力】布絵の会(江戸川区ボ
- ランティア団体) 子どもの名前をフェルトでつくろう!
-  手書きの文字で型紙を作るところから手縫いの方法
- まで、はじめての方でも分かりやすくていねいに教え
- ます。 子育てママパパの縫い物ひろばの詳細はこち
- ら【PDF】\n参照元: https://culture-sports-plaza.jp/events.html#E00
- 9
-URL:https://culture-sports-plaza.jp/events.html#E009
-LOCATION:江戸川区文化スポーツプラザ 1階 パラスポーツ
- ルーム1 東京都江戸川区松島2丁目16番20号
-GEO:35.704847;139.861190
-X-EDOGAWA-PLACE-ID:ep_e095ccc2
-PRIORITY:2
-CATEGORIES:区内文化
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://culture-sports-plaza.jp/images/ev_0
- 7.jpg?v=20261124
-END:VEVENT
-BEGIN:VEVENT
-UID:b13f189e3109f4bf3f5d9173bb8c2129@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20270115T060000Z
-DTEND:20270115T070000Z
-SUMMARY:ひらけ!おはなしえほんランド [区内文化]
-DESCRIPTION:詳細: https://culture-sports-plaza.jp/events.html#E018\n会
- 場: 江戸川区文化スポーツプラザ 1階 サウンドルーム\
- n住所: 東京都江戸川区松島2丁目16番20号\n情報元: 文化
- スポーツプラザ\n画像: https://culture-sports-plaza.jp/images/ev
- _22.jpg?v=20261124\n【日 時】12月18日(金) 15:00~16:00 ※毎月
- 第三金曜日に実施予定(2027/1/15、2/19、3/19) 【場 所】1
- 階 サウンドルーム 【定 員】20人(未就学児から小学生
- まで) 【備 考】参加費無料・申込不要 【協 力】江戸
- 川区立中央図書館 中央図書館のスタッフが、 絵本・
- 紙芝居の読み聞かせや、手あそび・音あそびをお届け
- します! 未就学児から小学生、障がいのあるお子さま
- も、みんなで楽しめるにぎやかなおはなし会です。 
- ひらけ!おはなしえほんランドの詳細はこちら【PDF】\n
- 参照元: https://culture-sports-plaza.jp/events.html#E018
-URL:https://culture-sports-plaza.jp/events.html#E018
-LOCATION:江戸川区文化スポーツプラザ 1階 サウンドルー
- ム 東京都江戸川区松島2丁目16番20号
-GEO:35.704847;139.861190
-X-EDOGAWA-PLACE-ID:ep_e095ccc2
-PRIORITY:2
-CATEGORIES:区内文化
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://culture-sports-plaza.jp/images/ev_2
- 2.jpg?v=20261124
-END:VEVENT
-BEGIN:VEVENT
 UID:97682e803bc250e045ac5f2b508dbe6d@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270115T100000Z
@@ -6735,7 +5486,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:6d094977ad3e814d97afc3de76003279@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270115
@@ -6776,7 +5527,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:49b2283ca09bdc01be1d8742efaaf6f1@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270115
@@ -6814,7 +5565,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/74
 END:VEVENT
 BEGIN:VEVENT
 UID:8110c010e6c35d6bca01288e66c6ed4c@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270115
@@ -6851,7 +5602,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/48
 END:VEVENT
 BEGIN:VEVENT
 UID:cc45b36a33a28c33a7e56600b5d3feca@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270116T000000Z
@@ -6888,7 +5639,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/74
 END:VEVENT
 BEGIN:VEVENT
 UID:f828a0229195c228df1cb89c062ee53e@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270116T003000Z
@@ -6928,7 +5679,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:ae46b847074bee95f107910b754be750@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270116T010000Z
@@ -6955,8 +5706,8 @@ DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/csp45.html\n
  ーズをお持ちください。)\n問合せ\n文化スポーツプラ
  ザ(電話:03-6231-5211)\n主催\n江戸川区文化共育部文化課
  文化スポーツプラザ運営係\n協力\n関東第一高等学校
- モルック部\n参照元: https://culture-sports-plaza.jp/events.html#
- E024 / https://www.city.edogawa.tokyo.jp/event/csp45.html
+ モルック部\n参照元: https://www.city.edogawa.tokyo.jp/event/csp4
+ 5.html
 URL:https://www.city.edogawa.tokyo.jp/event/csp45.html
 LOCATION:文化スポーツプラザ多目的広場(悪天候時は体育
  館) 江戸川区松島二丁目16番20号
@@ -6969,7 +5720,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:83334ef461613e347a3532bc2f37b90c@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270116T010000Z
@@ -6996,7 +5747,7 @@ CATEGORIES:区公式
 END:VEVENT
 BEGIN:VEVENT
 UID:587d38de4e4ecc78163bd1ff23a9f61b@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270116T013000Z
@@ -7019,7 +5770,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:a60775dca81c903adf5f04e954b12e5e@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270116T020000Z
@@ -7041,7 +5792,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:947375682a2239bbe94305d254c8a678@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270116T043000Z
@@ -7063,7 +5814,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:a8d05085fc2d6745be0ebc09cf3b1c6d@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270116T050000Z
@@ -7100,7 +5851,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:e39c2ce0f984eea19d74273a1a6fd958@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270116T050000Z
@@ -7149,7 +5900,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/74
 END:VEVENT
 BEGIN:VEVENT
 UID:2c6af2036b5f6f03d5dafdb39bdf9127@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270116T050000Z
@@ -7188,7 +5939,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:401cd8401ccd4bc1cb8934e0faddc559@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270116T050000Z
@@ -7232,7 +5983,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:266c5e688cd759b377fc31709b60b0c1@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270116
@@ -7254,7 +6005,7 @@ CATEGORIES:区内文化
 END:VEVENT
 BEGIN:VEVENT
 UID:96865e48034b2c4a1002c47bb9e7eae2@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270116T050000Z
@@ -7277,7 +6028,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:0884299cb0804fe16f7c55fd488ac350@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270116T050000Z
@@ -7299,7 +6050,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:198ff98ffa2b4af172cb5b4aa3b95521@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270116
@@ -7323,7 +6074,7 @@ CATEGORIES:スポーツ観戦
 END:VEVENT
 BEGIN:VEVENT
 UID:a95229abaf84b8e5cbd19d70cd7edd66@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270116T060000Z
@@ -7345,7 +6096,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:a5e7220bbdb7236bbad37360a36b3342@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270116
@@ -7401,7 +6152,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:7230433ffd1299076aa58ed9d9088ba0@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270117T010000Z
@@ -7444,7 +6195,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:d7c72ce763bb57cd8ac7dbc648e3a3a6@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270117T010000Z
@@ -7474,7 +6225,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.shinozaki-bunkaplaza.com/img/pc
 END:VEVENT
 BEGIN:VEVENT
 UID:c2ef663bf2eee9030189232998ff1003@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270117T043000Z
@@ -7515,7 +6266,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:5995e4c186dbedf8f36719d8cde2df14@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270117
@@ -7537,7 +6288,7 @@ CATEGORIES:区内文化
 END:VEVENT
 BEGIN:VEVENT
 UID:a3e44efaade3c07687319a3a984cd90c@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270117T050000Z
@@ -7559,7 +6310,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:a8c6f73a6ae0660dd6fe87429e0368ba@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270117T050000Z
@@ -7582,7 +6333,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:8b898d79395a06a0def4e3e3f298bf0a@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270117T050000Z
@@ -7604,7 +6355,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:71d1aeed96697a3b6d8c9ca7ec6a333b@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270117
@@ -7641,7 +6392,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:42a0bc6ef68da212f8ee73e4ff39cc60@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270117
@@ -7678,7 +6429,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:470d97ba4766bf8cee2d74649288154c@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270118T010000Z
@@ -7718,7 +6469,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/74
 END:VEVENT
 BEGIN:VEVENT
 UID:34d4f2d24376627dcb9c7886574b8578@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270118T040000Z
@@ -7764,7 +6515,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:17d8b546d173fb0d209ea26c5cdcb018@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270119T020000Z
@@ -7808,7 +6559,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/70
 END:VEVENT
 BEGIN:VEVENT
 UID:986d8f3776cbe82253f1e448a8a74368@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270119T093000Z
@@ -7852,7 +6603,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbb11b5e68abc40cc9fb9949300e271@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270120T013000Z
@@ -7874,7 +6625,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:d1b50a3a1ce65e0a6f95609afa248b9e@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270120T020000Z
@@ -7896,7 +6647,7 @@ CATEGORIES:商店街-地域
 END:VEVENT
 BEGIN:VEVENT
 UID:a640c8b1c97dd9e8dba699b4a6bdf8f2@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270120T050000Z
@@ -7939,40 +6690,8 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
  628/2701enraku.png
 END:VEVENT
 BEGIN:VEVENT
-UID:2e1fae00e17990f7a2439dd2dc4ea367@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20270120T050000Z
-DTEND:20270120T060000Z
-SUMMARY:健康enjoyフラダンス教室 [区内文化]
-DESCRIPTION:詳細: https://culture-sports-plaza.jp/events.html#E003\n会
- 場: 江戸川区文化スポーツプラザ 1階 パラスポーツル
- ーム1\n住所: 東京都江戸川区松島2丁目16番20号\n情報元
- : 文化スポーツプラザ\n画像: https://culture-sports-plaza.jp/i
- mages/ev_05.jpg?v=20261025\n【日 時】11月18日(水)14:00~15:00 12
- 月14日(月)15:30~16:30 1月20日(水)14:00~15:00 2月15日(月)15:30~1
- 6:30 3月17日(水)14:00~15:00 【場 所】1階 パラスポーツル
- ーム1 【対 象】放課後デイサービス・地域活動支援セ
- ンター・重症心身障がい児施設などに通所されている
- 方 【備 考】参加費無料・申込不要 明るいハワイアン
- ミュージックを聴きながら、からだを動かしてみませ
- んか。 イスにすわりながらでもたのしめます♪ 健康e
- njoyフラダンス教室の詳細はこちら【PDF】\n参照元: http
- s://culture-sports-plaza.jp/events.html#E003
-URL:https://culture-sports-plaza.jp/events.html#E003
-LOCATION:江戸川区文化スポーツプラザ 1階 パラスポーツ
- ルーム1 東京都江戸川区松島2丁目16番20号
-GEO:35.704847;139.861190
-X-EDOGAWA-PLACE-ID:ep_e095ccc2
-PRIORITY:2
-CATEGORIES:区内文化
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://culture-sports-plaza.jp/images/ev_0
- 5.jpg?v=20261025
-END:VEVENT
-BEGIN:VEVENT
 UID:47c0dca5e71e0fd98b1305226acc76af@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270120T050000Z
@@ -8057,7 +6776,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:9ac7cae32f088a7e3289fb1fcc5fe9a6@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270120T060000Z
@@ -8105,7 +6824,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:96375fb206cace1414a24c3c337e08a1@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270120
@@ -8133,7 +6852,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://edogawa-bunkacenter.jp/wp-content/u
 END:VEVENT
 BEGIN:VEVENT
 UID:951c314e12f638224f3a29574eea85bd@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270121T003000Z
@@ -8171,7 +6890,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:086ef5e2d9095b8483601af7555fcef7@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270121T020000Z
@@ -8192,7 +6911,7 @@ CATEGORIES:商店街-地域
 END:VEVENT
 BEGIN:VEVENT
 UID:ac1ee03d341fe79082916620b41bbbcd@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270121T040000Z
@@ -8240,7 +6959,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:720fbc8575b0e60ed361089650cc32b3@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270121T043000Z
@@ -8282,7 +7001,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:c4822dbe23e3e99528768e811867a788@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270121T071500Z
@@ -8323,7 +7042,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/shared_im
 END:VEVENT
 BEGIN:VEVENT
 UID:abffc69bfe706a98a644040d03177e7a@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270122T040000Z
@@ -8370,7 +7089,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:2e65d80efd7d50db30cc73dde093815c@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270122T050000Z
@@ -8407,7 +7126,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:5442d68fa5b6dab8bd6f6d1666734e4d@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270122T100000Z
@@ -8451,7 +7170,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:58f5247517484ae5039ea832901273d9@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270122
@@ -8493,7 +7212,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/68
 END:VEVENT
 BEGIN:VEVENT
 UID:d6ff32cdb651ba9156f28b554cc360f1@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270123T003000Z
@@ -8534,7 +7253,7 @@ CATEGORIES:区公式
 END:VEVENT
 BEGIN:VEVENT
 UID:886d8f0d81a2132d51cee3a9cf7cdf18@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270123T010000Z
@@ -8586,7 +7305,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:8a56b1b472f5634635aa76b0b37b1c88@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270123T013000Z
@@ -8609,7 +7328,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:918bfa98188e36cd3990f7d6f7cf2d25@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270123T020000Z
@@ -8632,7 +7351,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:7a3f5ab1c46134fe0fad59b7210e63db@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270123T040000Z
@@ -8655,7 +7374,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:82a454530e705d6cfe61f01029bea1fa@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270123T050000Z
@@ -8693,7 +7412,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:bd62dac15e3d86c1fd24f196afaf82d9@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270123T050000Z
@@ -8729,7 +7448,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:332fdfc76bceec77fa6e9f9dca21745f@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270123T050000Z
@@ -8751,7 +7470,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:438876b8da036aca5af1049fdc78c05f@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270123T050000Z
@@ -8774,7 +7493,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:1889103a6e6604a6c08217e83b75ca57@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270123
@@ -8797,7 +7516,7 @@ CATEGORIES:区内文化
 END:VEVENT
 BEGIN:VEVENT
 UID:2099f2c552e8ee2b51c792d75986f87d@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270123T053500Z
@@ -8819,7 +7538,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:7c3087ddb41af7d3683dadbba0cd7827@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270123T093000Z
@@ -8857,7 +7576,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:602c88867da8f4c2d57022d147c58b20@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270123T100000Z
@@ -8897,7 +7616,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:7cd51f68c97aa24dfbc061772b7c3ca3@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270124T003000Z
@@ -8920,7 +7639,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.tfd.metro.tokyo.lg.jp/fs/edogaw
 END:VEVENT
 BEGIN:VEVENT
 UID:a8755c27d5c98e81a4fc286ec38ed325@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270124T020000Z
@@ -8942,7 +7661,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:d8c8f4f01b1a8bd2059fc018d52c9196@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270124T050000Z
@@ -8979,7 +7698,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:1dc4e2f755b2422404b5e372f238c3f8@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270124T050000Z
@@ -9001,7 +7720,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:3f46e6cd6afd406917821d5c544f89f1@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270124
@@ -9035,7 +7754,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:ca0b2caf46d06dfad16e6d7cdbe1eda1@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270124
@@ -9076,17 +7795,17 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.shinozaki-bunkaplaza.com/img/pc
 END:VEVENT
 BEGIN:VEVENT
 UID:f09da3292784effb16b7cb91cc9fadd0@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:地下鉄博物館で広報活動 [防犯・防災]
+SUMMARY:地下鉄博物館での広報活動 [防犯・防災]
 DESCRIPTION:詳細: https://www.tfd.metro.tokyo.lg.jp/fs/kasai/index.html
  \n会場: 地下鉄博物館\n住所: 東京都江戸川区東葛西6丁
  目3番1号\n情報元: AI告知文: 葛西消防署\n画像: https://ww
- w.tfd.metro.tokyo.lg.jp/content/000054496.png\n参照元: https://www.tf
- d.metro.tokyo.lg.jp/fs/kasai/index.html
+ w.tfd.metro.tokyo.lg.jp/content/000041800.jpg\n広報活動の実施\n
+ 参照元: https://www.tfd.metro.tokyo.lg.jp/fs/kasai/index.html
 URL:https://www.tfd.metro.tokyo.lg.jp/fs/kasai/index.html
 LOCATION:地下鉄博物館 東京都江戸川区東葛西6丁目3番1号
 GEO:35.663505;139.874389
@@ -9094,11 +7813,11 @@ X-EDOGAWA-PLACE-ID:ep_c6d6b1fb
 PRIORITY:3
 CATEGORIES:防犯-防災
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.tfd.metro.tokyo.lg.jp/content/0
- 00054496.png
+ 00041800.jpg
 END:VEVENT
 BEGIN:VEVENT
 UID:374cbf799eec91710574c69f8421e62b@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270125T033000Z
@@ -9129,7 +7848,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.shinozaki-bunkaplaza.com/img/pc
 END:VEVENT
 BEGIN:VEVENT
 UID:af056566ca07a84ab89fdd8a8f0f4149@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270126T010000Z
@@ -9175,7 +7894,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:d298a84bdd3cda09907978baca3b4a64@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270126T013000Z
@@ -9198,7 +7917,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:0742b61ab56b4de4bcab1266562074c9@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270127T013000Z
@@ -9238,7 +7957,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/shared_im
 END:VEVENT
 BEGIN:VEVENT
 UID:7dd15bc26e4d00fb9f579920c76344cc@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270127T040000Z
@@ -9284,7 +8003,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:639a3e9ee6114d9b37591483a70ac5d5@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270127T060000Z
@@ -9319,7 +8038,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:ca65068331fdc5f260d9c5b991062001@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270128T010000Z
@@ -9368,7 +8087,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/74
 END:VEVENT
 BEGIN:VEVENT
 UID:a0e6b80ed0edb2a775ed6314ab018ac1@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270128T020000Z
@@ -9389,7 +8108,7 @@ CATEGORIES:商店街-地域
 END:VEVENT
 BEGIN:VEVENT
 UID:176039ba49dddad17e33cd600edea7f8@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270128T041500Z
@@ -9430,7 +8149,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:bbfcec8762fa7a82737c89d2edfa3a53@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270128T071500Z
@@ -9471,7 +8190,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/shared_im
 END:VEVENT
 BEGIN:VEVENT
 UID:17d9c7b50f47db0a18092c01c9eee348@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270129T010000Z
@@ -9506,7 +8225,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:ea82b57630e4fa493d24777906007d28@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270129T043000Z
@@ -9542,7 +8261,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:980f30b124c1bf4562706749e4a407c7@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270129T050000Z
@@ -9575,7 +8294,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/76
 END:VEVENT
 BEGIN:VEVENT
 UID:900b462a203857b947b9681ca39cc1d5@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270130T011000Z
@@ -9598,7 +8317,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:139f0c6572ffbab3493f2bccc6ebdbf8@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270130T040000Z
@@ -9621,7 +8340,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:2bb8f3d023ef20b14f6ecd31145ae1b6@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270130T050000Z
@@ -9700,7 +8419,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/74
 END:VEVENT
 BEGIN:VEVENT
 UID:90b533ae906ca5b00595406217669bcd@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270130T050000Z
@@ -9739,7 +8458,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:bf8fa384df76ef80e0e7f1d081e2ce51@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270130
@@ -9761,7 +8480,7 @@ CATEGORIES:区内文化
 END:VEVENT
 BEGIN:VEVENT
 UID:9bda430d0934f09c4e5f9532c90db2b1@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270130T050000Z
@@ -9784,7 +8503,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:71e4889746785426ca35cdec7d78e8f4@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270130T050000Z
@@ -9806,7 +8525,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:a317c108628879e0d0135672c94d13f0@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270130T050000Z
@@ -9828,7 +8547,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:8ffeb897d4fdc5a0d1e704d420d3cc58@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270130T050000Z
@@ -9851,7 +8570,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:b68901ae907c03f9ed0eac0d77b639b4@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270130T050000Z
@@ -9921,7 +8640,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/61
 END:VEVENT
 BEGIN:VEVENT
 UID:3307e8f1d19d987d207ae36aa3c30a0a@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270130T050000Z
@@ -9965,7 +8684,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:ef173bafe2838312d886cf412359878b@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270130T053000Z
@@ -9988,7 +8707,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:e405d64564699f1bc6bcc22b0533df0d@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270130T070000Z
@@ -10030,7 +8749,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:6dc5043d3019149f79afee081532d1e3@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270131T010000Z
@@ -10092,7 +8811,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/76
 END:VEVENT
 BEGIN:VEVENT
 UID:72e2cea84b456f4a3a4cd378cfdb649d@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270131T010000Z
@@ -10142,7 +8861,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.shinozaki-bunkaplaza.com/img/pc
 END:VEVENT
 BEGIN:VEVENT
 UID:30ab6922082cf60181b710be9f13f262@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270131T040000Z
@@ -10178,8 +8897,7 @@ DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/csp46.html\n
  \n(注)車いすをご利用の方へ\n館内にはエレベーターは
  ありませんが、上階への移動は階段昇降車でご案内い
  たします。ご希望の方は1階受付にお申し出ください
- 。\n参照元: https://culture-sports-plaza.jp/events.html#E026 / https
- ://www.city.edogawa.tokyo.jp/event/csp46.html
+ 。\n参照元: https://www.city.edogawa.tokyo.jp/event/csp46.html
 URL:https://www.city.edogawa.tokyo.jp/event/csp46.html
 LOCATION:文化スポーツプラザ1・2階 江戸川区松島二丁目1
  6番20号
@@ -10192,7 +8910,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/76
 END:VEVENT
 BEGIN:VEVENT
 UID:7c4389094912400bcbb9b947d6136b99@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270131T050000Z
@@ -10215,8 +8933,8 @@ DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/csp47.html\n
  化スポーツプラザ\n定員\n40人(申込順)\n費用\n無料\n問
  合せ\n文化スポーツプラザ(電話:03-6231-5211)\n主催\n江戸
  川区文化共育部文化課文化スポーツプラザ運営係\n協
- 力\nひらい圓藏亭\n参照元: https://culture-sports-plaza.jp/even
- ts.html#E025 / https://www.city.edogawa.tokyo.jp/event/csp47.html
+ 力\nひらい圓藏亭\n参照元: https://www.city.edogawa.tokyo.jp/ev
+ ent/csp47.html
 URL:https://www.city.edogawa.tokyo.jp/event/csp47.html
 LOCATION:文化スポーツプラザ1階サウンドルーム 江戸川
  区松島二丁目16番20号
@@ -10229,7 +8947,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/76
 END:VEVENT
 BEGIN:VEVENT
 UID:1fd1199e634d004f107fbc085d906811@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270131T050000Z
@@ -10273,7 +8991,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:ba81c4e09b63c4d299f6a166b6a98dff@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270131
@@ -10295,7 +9013,7 @@ CATEGORIES:区内文化
 END:VEVENT
 BEGIN:VEVENT
 UID:7396ef5ba84240de7d10a407ee17cd1e@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270131T050000Z
@@ -10380,7 +9098,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:926d35deb6186137b762c347631af67e@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270131T060000Z
@@ -10403,7 +9121,7 @@ CATEGORIES:図書館
 END:VEVENT
 BEGIN:VEVENT
 UID:68208b12006ab9d724e36471fa822e34@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270201T010000Z
@@ -10449,7 +9167,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:22eb9373947cd85a0f93cb07b06e93e9@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270201
@@ -10470,7 +9188,7 @@ CATEGORIES:区公式
 END:VEVENT
 BEGIN:VEVENT
 UID:00de0c0e4f1a68e5e4a87d1ca61f30cd@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270202T010000Z
@@ -10516,7 +9234,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:bfba14f6c96b725bb6f4ee56068c494a@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270202T013000Z
@@ -10569,7 +9287,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:9d81cd11114691e76c771c1a1073a44b@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270203T010000Z
@@ -10615,7 +9333,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:feb33337dad08be663cc23d6bd97cf71@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270203T043000Z
@@ -10663,7 +9381,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/68
 END:VEVENT
 BEGIN:VEVENT
 UID:328c63fb5f06f618177835c31eae9e8d@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270203T100000Z
@@ -10711,7 +9429,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:32bdea1ec10d48d9ad1e75eafe5e3fd0@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270204T010000Z
@@ -10757,7 +9475,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:444bead5d7468f53e87c66f80c295737@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270204T071500Z
@@ -10798,7 +9516,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/shared_im
 END:VEVENT
 BEGIN:VEVENT
 UID:5e1be249a061f5b315db982acf51fbd1@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270204
@@ -10844,7 +9562,7 @@ CATEGORIES:区公式
 END:VEVENT
 BEGIN:VEVENT
 UID:d39bc6a0e7c561d1185c13939e32e919@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270205T010000Z
@@ -10890,7 +9608,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:488136e7dba7ebe446c5c1a51916cdd2@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270205T043000Z
@@ -10924,7 +9642,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:6e7a7d3ea2adf9397f61127c5f883b59@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270205T050000Z
@@ -10954,7 +9672,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.shinozaki-bunkaplaza.com/img/pc
 END:VEVENT
 BEGIN:VEVENT
 UID:eedfe7a615717cd579551b057065a32b@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270206T000000Z
@@ -11001,7 +9719,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:2913d8679e0d163a88df42f10afd0283@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270206T001500Z
@@ -11061,7 +9779,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:7953554f096a565fb99ec50e9a7cc806@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270206T040000Z
@@ -11105,7 +9823,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:098ed3069c8d3bc309f90281b27dfe48@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270206T050000Z
@@ -11169,7 +9887,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/61
 END:VEVENT
 BEGIN:VEVENT
 UID:7f0914dd69d08abce9c38e80712b088f@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270206
@@ -11193,7 +9911,7 @@ CATEGORIES:スポーツ観戦
 END:VEVENT
 BEGIN:VEVENT
 UID:d0e667f5178406ed3ddd5b8aa3dd38c5@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270207T043000Z
@@ -11226,7 +9944,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.shinozaki-bunkaplaza.com/img/pc
 END:VEVENT
 BEGIN:VEVENT
 UID:763f9af8bf2b725f320a235a726941b9@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270208T001500Z
@@ -11273,7 +9991,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/68
 END:VEVENT
 BEGIN:VEVENT
 UID:3ac437ac271de6c89054edb6afd054f8@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270208T040000Z
@@ -11319,7 +10037,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:027894066f800b4841cdbfcb11da501d@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270208
@@ -11361,7 +10079,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/68
 END:VEVENT
 BEGIN:VEVENT
 UID:1be069528deecfe339f9ba8e1f406492@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270209T013000Z
@@ -11414,7 +10132,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:4bf95bd4d46de7ceedc855e7d2f1b79c@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270209T060000Z
@@ -11461,7 +10179,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
 END:VEVENT
 BEGIN:VEVENT
 UID:4b1ccc60f29d01f90e753ebea4426058@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270211T071500Z
@@ -11502,7 +10220,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/shared_im
 END:VEVENT
 BEGIN:VEVENT
 UID:1720641cd07c00367b6f51ae5733db66@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270212T043000Z
@@ -11549,7 +10267,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/68
 END:VEVENT
 BEGIN:VEVENT
 UID:8ff6e3a13d089d9f749feb792752a17a@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270213T050000Z
@@ -11585,7 +10303,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:32520a1382feb0f31984f5a09b484c36@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270213
@@ -11594,9 +10312,9 @@ SUMMARY:第6回えどがわBOXART展 展示 [区内文化]
 DESCRIPTION:詳細: https://edogawa-bunkacenter.jp/calendar/2027/02/2836/
  \n会場: 総合文化センター\n住所: 東京都江戸川区中央4
  丁目14番1号\n情報元: 総合文化センター・月間カレン
- ダー\n画像: https://edogawa-bunkacenter.jp/wp-content/uploads/2026/1
- 0/DSCF3676-1-710x1000.jpg\n第6回えどがわBOXART展 展示\n参照
- 元: https://edogawa-bunkacenter.jp/calendar/2027/02/2836/
+ ダー\n画像: https://edogawa-bunkacenter.jp/wp-content/uploads/2026/0
+ 3/bb456f93fcaaf8492659474c9dd6ae81-1.jpg\n第6回えどがわBOXART展 
+ 展示\n参照元: https://edogawa-bunkacenter.jp/calendar/2027/02/2836/
 URL:https://edogawa-bunkacenter.jp/calendar/2027/02/2836/
 LOCATION:総合文化センター 東京都江戸川区中央4丁目14番
  1号
@@ -11605,11 +10323,11 @@ X-EDOGAWA-PLACE-ID:ep_3d71cf1f
 PRIORITY:3
 CATEGORIES:区内文化
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://edogawa-bunkacenter.jp/wp-content/u
- ploads/2026/10/DSCF3676-1-710x1000.jpg
+ ploads/2026/03/bb456f93fcaaf8492659474c9dd6ae81-1.jpg
 END:VEVENT
 BEGIN:VEVENT
 UID:d795a407ec3b5c17d98daa27951e1240@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270213
@@ -11627,7 +10345,7 @@ CATEGORIES:博物館-美術館
 END:VEVENT
 BEGIN:VEVENT
 UID:1d37293f57c8ae36bf0ab7286348594f@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270214T030000Z
@@ -11675,7 +10393,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/74
 END:VEVENT
 BEGIN:VEVENT
 UID:b4b8f83f875f36e3bd8bcfb26ea37ec9@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270214T050000Z
@@ -11711,7 +10429,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.shinozaki-bunkaplaza.com/img/pc
 END:VEVENT
 BEGIN:VEVENT
 UID:7696f1d5a4d7fb15bf88df9fc7461f0e@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270214T050000Z
@@ -11796,7 +10514,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:16937775fd95492179f9eed9ed839c3c@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270214
@@ -11835,7 +10553,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/66
 END:VEVENT
 BEGIN:VEVENT
 UID:222e4582d611b7b0cd88a72deb710b26@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART;VALUE=DATE:20270214
@@ -11862,7 +10580,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://shulavan.github.io/img/tsuruokabuss
 END:VEVENT
 BEGIN:VEVENT
 UID:b8f7d0646d64181c6b7038a8a5f8446b@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270215T043000Z
@@ -11925,7 +10643,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/67
 END:VEVENT
 BEGIN:VEVENT
 UID:49c169d006a671d681c72e138652cf63@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270215T043000Z
@@ -11971,40 +10689,8 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/68
  930/minnadekintore.jpg
 END:VEVENT
 BEGIN:VEVENT
-UID:51f812e869c8c96e2773923554c09185@edogawa-events.local
-DTSTAMP:20261219T000615Z
-SEQUENCE:0
-TRANSP:OPAQUE
-DTSTART:20270215T063000Z
-DTEND:20270215T073000Z
-SUMMARY:健康enjoyフラダンス教室 [区内文化]
-DESCRIPTION:詳細: https://culture-sports-plaza.jp/events.html#E003\n会
- 場: 江戸川区文化スポーツプラザ 1階 パラスポーツル
- ーム1\n住所: 東京都江戸川区松島2丁目16番20号\n情報元
- : 文化スポーツプラザ\n画像: https://culture-sports-plaza.jp/i
- mages/ev_05.jpg?v=20261025\n【日 時】11月18日(水)14:00~15:00 12
- 月14日(月)15:30~16:30 1月20日(水)14:00~15:00 2月15日(月)15:30~1
- 6:30 3月17日(水)14:00~15:00 【場 所】1階 パラスポーツル
- ーム1 【対 象】放課後デイサービス・地域活動支援セ
- ンター・重症心身障がい児施設などに通所されている
- 方 【備 考】参加費無料・申込不要 明るいハワイアン
- ミュージックを聴きながら、からだを動かしてみませ
- んか。 イスにすわりながらでもたのしめます♪ 健康e
- njoyフラダンス教室の詳細はこちら【PDF】\n参照元: http
- s://culture-sports-plaza.jp/events.html#E003
-URL:https://culture-sports-plaza.jp/events.html#E003
-LOCATION:江戸川区文化スポーツプラザ 1階 パラスポーツ
- ルーム1 東京都江戸川区松島2丁目16番20号
-GEO:35.704847;139.861190
-X-EDOGAWA-PLACE-ID:ep_e095ccc2
-PRIORITY:2
-CATEGORIES:区内文化
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://culture-sports-plaza.jp/images/ev_0
- 5.jpg?v=20261025
-END:VEVENT
-BEGIN:VEVENT
 UID:1668300282222ab70bf5acc45904ab41@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270216T010000Z
@@ -12050,7 +10736,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:9ec6cf4033a2adff022913acd5a287df@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270216T013000Z
@@ -12103,7 +10789,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/75
 END:VEVENT
 BEGIN:VEVENT
 UID:74f444c082d014dab0dd45157f3f1e61@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270216T020000Z
@@ -12147,7 +10833,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/70
 END:VEVENT
 BEGIN:VEVENT
 UID:924e12716334625904c28760c871452e@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270217T010000Z
@@ -12188,7 +10874,7 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/74
 END:VEVENT
 BEGIN:VEVENT
 UID:bbe11be5428c172c5bedd78bbb4f69b3@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270217T020000Z
@@ -12210,7 +10896,7 @@ CATEGORIES:商店街-地域
 END:VEVENT
 BEGIN:VEVENT
 UID:82a845f9723ae47e877c3a2264eaa46e@edogawa-events.local
-DTSTAMP:20261219T000615Z
+DTSTAMP:20261219T235009Z
 SEQUENCE:0
 TRANSP:OPAQUE
 DTSTART:20270217T060000Z
@@ -12255,5 +10941,234 @@ PRIORITY:9
 CATEGORIES:区公式
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
  237/img_5170.jpg
+END:VEVENT
+BEGIN:VEVENT
+UID:3773694edf2c32aadce083a4d9156528@edogawa-events.local
+DTSTAMP:20261219T235009Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTSTART:20270218T001500Z
+DTEND:20270218T021500Z
+SUMMARY:個別のリハビリ・運動相談 葛西健康サポートセ
+ ンター(予約制) [区公式]
+DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/08undosodan5.
+ html\n会場: 葛西健康サポートセンター\n住所: 江戸川区
+ 中葛西3丁目10番1号\n情報元: 江戸川区公式イベントカ
+ レンダー\n画像: https://www.city.edogawa.tokyo.jp/images/68921/min
+ nadekintore.jpg\n更新日:2026年7月24日\n個別のリハビリ・運
+ 動相談 葛西健康サポートセンター(予約制)\n健診で運
+ 動習慣の見直しが必要とされた方、運動不足での体力
+ 低下やフレイルが気になるなど体力に不安がある方に
+ 、理学療法士(PT)、作業療法士(OT)が運動の相談に応じ
+ ます。\n開催日時\n2026年5月21日(木曜日)9時15分から11時
+ 15分\n2026年8月20日(木曜日)9時15分から11時15分\n2026年10
+ 月22日(木曜日)9時15分から11時15分\n2026年11月19日(木曜
+ 日)9時15分から11時15分\n2027年2月18日(木曜日)9時15分か
+ ら11時15分\n2027年3月4日(木曜日)9時15分から11時15分\n申
+ し込み\n必要\n申込開始日時:相談日の前月16日9時より(
+ 4月分申込みのみ4月2日9時から)\n(注)16日が土曜日・日
+ 曜日・祝日の場合は以降の平日9時より\n詳しくは以下
+ の「個別のリハビリ・運動相談」ページをご覧くださ
+ い\n申し込み方法\n会場へ電話でお申し込みください\n
+ 場所\n葛西健康サポートセンター\n住所\n江戸川区中葛
+ 西3丁目10番1号\nホームページ\n個別のリハビリ・運動
+ 相談\n対象\n江戸川区民\n定員\n各日3名(申込順)\n費用\n
+ 無料\n持ち物\n動きやすい服装でお越しください\n問合
+ せ\n葛西健康サポートセンター\n電話:03-3688-0154\n主催\n
+ 江戸川区\n関連資料\nみんなで筋トレ(今からはじめる!
+ からだメンテナンス)\n運動を習慣に\n参照元: https://www
+ .city.edogawa.tokyo.jp/event/08undosodan5.html
+URL:https://www.city.edogawa.tokyo.jp/event/08undosodan5.html
+LOCATION:葛西健康サポートセンター 江戸川区中葛西3丁
+ 目10番1号
+GEO:35.665926;139.869512
+X-EDOGAWA-PLACE-ID:ep_e2a0835b
+PRIORITY:9
+CATEGORIES:区公式
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/68
+ 921/minnadekintore.jpg
+END:VEVENT
+BEGIN:VEVENT
+UID:8ee191eee985b3fadeaba9ecd2e90447@edogawa-events.local
+DTSTAMP:20261219T235009Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTSTART:20270218T020000Z
+DTEND:20270218T050000Z
+SUMMARY:ミラクルマルシェ区役所前庭 [商店街・地域]
+DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/documents/39771/r8m
+ iracle_1.pdf\n会場: 区役所前庭\n住所: 江戸川区中央1-4-1\n
+ 情報元: AI資料: ミラクルマルシェ（障害者就労支援事
+ 業所の販売会）\nAILE江戸川・江東園ケアセンターつば
+ きえぽっく・虹の家・障害者就労支援センター\n参照
+ 元: https://www.city.edogawa.tokyo.jp/documents/39771/r8miracle_1.pdf
+URL:https://www.city.edogawa.tokyo.jp/documents/39771/r8miracle_1.pdf
+LOCATION:区役所前庭 江戸川区中央1-4-1
+GEO:35.706850;139.868338
+X-EDOGAWA-PLACE-ID:ep_aab4480c
+PRIORITY:4
+CATEGORIES:商店街-地域
+END:VEVENT
+BEGIN:VEVENT
+UID:15452239f8a8391b0e48efeaa730a544@edogawa-events.local
+DTSTAMP:20261219T235009Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTSTART:20270218T040000Z
+DTEND:20270218T050000Z
+SUMMARY:リズム運動体験教室(葛西区民館・木曜) [区公式]
+DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/r8taiken6.htm
+ l\n会場: 葛西区民館 レクリエーションホールまたは集
+ 会室2・3(10月)\n住所: 江戸川区中葛西3丁目10番1号\n情
+ 報元: 江戸川区公式イベントカレンダー\n画像: https://w
+ ww.city.edogawa.tokyo.jp/images/73241/img_5170.jpg\n更新日:2026年9
+ 月1日\nリズム運動体験教室(葛西区民館・木曜)\nリズ
+ ム運動とは、マンボやジルバといった社交ダンスのス
+ テップを基本とした江戸川区オリジナルの軽運動で、
+ 45年にわたって区内の高齢者に親しまれています。\n
+ 現在、区内200カ所で、約7\,000人の方が参加されていま
+ す。\nこの体験教室ではリズム運動はもちろん、準備
+ 運動で行うストレッチや脳トレも好評をいただいてい
+ ます。\n運動不足の解消にもなる「リズム運動」をこ
+ の機会にぜひ始めてみませんか。\n開催日時\n2026年10
+ 月29日(木曜日)\n2026年11月19日(木曜日)\n2026年12月17日(木
+ 曜日)\n2027年1月21日(木曜日)\n2027年2月18日(木曜日)\n2027
+ 年3月18日(木曜日)\n時間:13時~14時\n申し込み\n必要\n申
+ し込み方法\n参加希望日の前日までに、電話または申
+ 請フォームでお申し込みください。\n福祉推進課生き
+ がい係 電話:03-5662-0039\n申し込む\n場所\n葛西区民館 レ
+ クリエーションホールまたは集会室2・3(10月)\n住所\n
+ 江戸川区中葛西3丁目10番1号\nホームページ\nリズム運
+ 動体験教室\n対象\n区内在住のおおむね60歳以上で、リ
+ ズム運動未経験の方\n定員\n30人(申込順)\n費用\n無料\n
+ 持ち物\n当日は運動ができる服装で、ヒールのない上
+ 履き及びお飲み物を持参しご参加ください。\n問合せ\
+ n福祉推進課生きがい係 電話:03-5662-0039\n主催\n江戸川
+ 区\n関連リンク\nリズム運動の概要\nリズム運動体験教
+ 室(葛西区民館・土曜)\n参照元: https://www.city.edogawa.tokyo
+ .jp/event/r8taiken6.html
+URL:https://www.city.edogawa.tokyo.jp/event/r8taiken6.html
+LOCATION:葛西区民館 レクリエーションホールまたは集会
+ 室2・3(10月) 江戸川区中葛西3丁目10番1号
+GEO:35.665878;139.869634
+X-EDOGAWA-PLACE-ID:ep_865a4df1
+PRIORITY:9
+CATEGORIES:区公式
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
+ 241/img_5170.jpg
+END:VEVENT
+BEGIN:VEVENT
+UID:39bffdd38246d8f20e938a98bcb7901f@edogawa-events.local
+DTSTAMP:20261219T235009Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTSTART:20270218T060000Z
+DTEND:20270218T070000Z
+SUMMARY:リズム運動体験教室(東部区民館) [区公式]
+DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/r8taiken7.htm
+ l\n会場: 東部区民館 つつじ・りんどう\n住所: 江戸川
+ 区東瑞江1丁目17番1号\n情報元: 江戸川区公式イベント
+ カレンダー\n画像: https://www.city.edogawa.tokyo.jp/images/73242/
+ img_5170.jpg\n更新日:2026年9月1日\nリズム運動体験教室(東
+ 部区民館)\nリズム運動とは、マンボやジルバといった
+ 社交ダンスのステップを基本とした江戸川区オリジナ
+ ルの軽運動で、45年にわたって区内の高齢者に親しま
+ れています。\n現在、区内200カ所で、約7\,000人の方が
+ 参加されています。\nこの体験教室ではリズム運動は
+ もちろん、準備運動で行うストレッチや脳トレも好評
+ をいただいています。\n運動不足の解消にもなる「リ
+ ズム運動」をこの機会にぜひ始めてみませんか。\n開
+ 催日時\n2026年10月8日(木曜日)\n2026年11月12日(木曜日)\n20
+ 26年12月10日(木曜日)\n2027年1月14日(木曜日)\n2027年2月18
+ 日(木曜日)\n2027年3月11日(木曜日)\n時間:15時~16時\n申し
+ 込み\n必要\n申し込み方法\n参加希望日の前日までに、
+ 電話または申請フォームでお申し込みください。\n福
+ 祉推進課生きがい係 電話:03-5662-0039\n申し込む\n場所\n
+ 東部区民館 つつじ・りんどう\n住所\n江戸川区東瑞江1
+ 丁目17番1号\nホームページ\nリズム運動体験教室\n対象
+ \n区内在住のおおむね60歳以上で、リズム運動未経験
+ の方\n定員\n30人(申込順)\n費用\n無料\n持ち物\n当日は
+ 運動ができる服装で、ヒールのない上履き及びお飲み
+ 物を持参しご参加ください。\n問合せ\n福祉推進課生
+ きがい係 電話:03-5662-0039\n主催\n江戸川区\n関連リンク\
+ nリズム運動の概要\n参照元: https://www.city.edogawa.tokyo.jp/
+ event/r8taiken7.html
+URL:https://www.city.edogawa.tokyo.jp/event/r8taiken7.html
+LOCATION:東部区民館 つつじ・りんどう 江戸川区東瑞江1
+ 丁目17番1号
+GEO:35.689891;139.899532
+X-EDOGAWA-PLACE-ID:ep_9bcf986c
+PRIORITY:9
+CATEGORIES:区公式
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/images/73
+ 242/img_5170.jpg
+END:VEVENT
+BEGIN:VEVENT
+UID:7f5328bdaf317d7d2670d158254dfb24@edogawa-events.local
+DTSTAMP:20261219T235009Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTSTART:20270218T071500Z
+DTEND:20270218T090000Z
+SUMMARY:令和8年度ぜんそく児のための風の子水泳教室(ス
+ ポーツセンター) [区公式]
+DESCRIPTION:詳細: https://www.city.edogawa.tokyo.jp/event/2026kazenoko.
+ html\n会場: スポーツセンター\n住所: 江戸川区西葛西4
+ 丁目2番20号\n情報元: 江戸川区公式イベントカレンダ
+ ー\n画像: https://www.city.edogawa.tokyo.jp/shared_images/sports_cent
+ er.jpg\n更新日:2026年2月25日\n令和8年度ぜんそく児のた
+ めの風の子水泳教室(スポーツセンター)\n区内在住の
+ 小学生を対象に、ぜんそく児の水泳指導に実績のある
+ 竹宇治聰子(たけうじさとこ)さんを講師に迎え水泳教
+ 室を行います。\n開催日時\n2026年4月9日(木曜日)から202
+ 7年3月11日(木曜日)\n毎週木曜日(全36回)16時15分から18時
+ \nただし、夏季・冬季・春季の休暇期間は除く\n申し
+ 込み\n必要\n申し込み期間\n随時募集しています。(定
+ 員になり次第締め切らせていただきます。)\n申し込み
+ 方法\nLoGoフォーム(下記「申し込む」ボタンより)\n受
+ け付け後、申込書を送付します。\n申し込む\n場所\nス
+ ポーツセンター\n住所\n江戸川区西葛西4丁目2番20号\n
+ 対象\n区内在住のぜん息のある小学生(保護者の送迎が
+ 必要です)\n定員\n130人(申し込み順)\n出演者(講師)\n竹
+ 宇治聰子(たけうじさとこ)\n費用\n無料\n毎回ロッカー
+ 使用料として10円\n問合せ\n障害者福祉課医療給付係\n
+ 電話:03-5662-1414\n主催\n江戸川区\n関連リンク\nスポーツ
+ センター\n参照元: https://www.city.edogawa.tokyo.jp/event/2026kaz
+ enoko.html
+URL:https://www.city.edogawa.tokyo.jp/event/2026kazenoko.html
+LOCATION:スポーツセンター 江戸川区西葛西4丁目2番20号
+GEO:35.667974;139.862578
+X-EDOGAWA-PLACE-ID:ep_5ae1138a
+PRIORITY:9
+CATEGORIES:区公式
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://www.city.edogawa.tokyo.jp/shared_im
+ ages/sports_center.jpg
+END:VEVENT
+BEGIN:VEVENT
+UID:37a9cedd7fda3e0a71d6f2ddc9c0ab24@edogawa-events.local
+DTSTAMP:20261219T235009Z
+SEQUENCE:0
+TRANSP:OPAQUE
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270220
+SUMMARY:鶴岡市 観光物産展(西葛西駅 南口広場) [友好都
+ 市・物産展]
+DESCRIPTION:詳細: https://www.city.tsuruoka.lg.jp/kanko/kankou-sonota/t
+ okyo01.html\n会場: 西葛西駅 南口広場\n住所: 東京都江戸
+ 川区西葛西駅 南口広場(東京都江戸川区西葛西6-14)\n情
+ 報元: 鶴岡市公式・江戸川区内会場\n画像: https://shulava
+ n.github.io/img/tsuruokabussan.jpg?v=20261208\n鶴岡市(江戸川区の
+ 友好都市)の催し。予定は変更・中止する場合があり
+ ます。\n参照元: https://www.city.tsuruoka.lg.jp/kanko/kankou-sonot
+ a/tokyo01.html
+URL:https://www.city.tsuruoka.lg.jp/kanko/kankou-sonota/tokyo01.html
+LOCATION:東京都江戸川区西葛西駅 南口広場(東京都江戸
+ 川区西葛西6-14)
+GEO:35.664182;139.859214
+X-EDOGAWA-PLACE-ID:ep_74e0ee3f
+PRIORITY:4
+CATEGORIES:友好都市-物産展
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://shulavan.github.io/img/tsuruokabuss
+ an.jpg?v=20261208
 END:VEVENT
 END:VCALENDAR
