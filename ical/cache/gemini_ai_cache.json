@@ -4509,24 +4509,6 @@
    }
   ]
  },
- "389f1829993fb4a48ae966a2718370cf1e715601016d21bf162ce41bbae454df": {
-  "events": [
-   {
-    "date": "2026-11-14",
-    "end_date": "",
-    "title": "かさいやさしいまちづくりふぇすた",
-    "start_time": "10:00",
-    "end_time": "15:00",
-    "venue": "アリオ葛西店ウエストコート",
-    "address": "東京都江戸川区東葛西9丁目3番3号",
-    "kind": "event",
-    "notes": "事前の申し込みは不要です。直接会場へお越しください。",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "令和8年11月14日(土曜)"
-   }
-  ]
- },
  "5cb9b01c7ea5d0137060a42502e7b6d73e7ca24ab495f6e8206f71f544a75748": {
   "events": [
    {
@@ -4542,195 +4524,6 @@
     "weekday": "土",
     "confidence": 0.95,
     "evidence": "令和8年11月7日(土曜)"
-   }
-  ]
- },
- "956a3ee055a22b0d6acd42d3dc3c934a0dad0ddc54cbf436baf4d5c715ac00db": {
-  "events": []
- },
- "4863ef1b32c57f8625429a8fffb0cd7021af7b922a3554f2d0341af54865e3ad": {
-  "events": [
-   {
-    "date": "2026-12-18",
-    "end_date": "",
-    "title": "駐車場工事",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "18日(金):駐車場奥側のみ駐車可能",
-    "weekday": "金",
-    "confidence": 0.9,
-    "evidence": "18(金):駐車場奥側のみ駐車可能 18(金"
-   },
-   {
-    "date": "2026-01-23",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:1月23日・30日 開始時間:10時~(1時間)"
-   },
-   {
-    "date": "2026-01-30",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "日程:1月23日・30日 開始時間:10時~(1時間)"
-   },
-   {
-    "date": "2026-02-13",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "2月13日・27日 開始時間:10時~(1時間)"
-   },
-   {
-    "date": "2026-02-27",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "2月13日・27日 開始時間:10時~(1時間)"
-   },
-   {
-    "date": "2026-03-06",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "3月6日・20日 (全6回 土曜日開催)"
-   },
-   {
-    "date": "2026-03-20",
-    "end_date": "",
-    "title": "やさしいヨガ教室",
-    "start_time": "10:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:20歳以上 定員:25人 費用:1回800円",
-    "weekday": "土",
-    "confidence": 0.9,
-    "evidence": "3月6日・20日 (全6回 土曜日開催)"
-   },
-   {
-    "date": "2026-01-13",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 1月13日・27日 水曜日開催"
-   },
-   {
-    "date": "2026-01-27",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日程: 1月13日・27日 水曜日開催"
-   },
-   {
-    "date": "2026-02-17",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "2月17日・24日 水曜日開催"
-   },
-   {
-    "date": "2026-02-24",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "2月17日・24日 水曜日開催"
-   },
-   {
-    "date": "2026-03-17",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "3月17日・24日 水曜日開催"
-   },
-   {
-    "date": "2026-03-24",
-    "end_date": "",
-    "title": "ママとベビーの体操教室",
-    "start_time": "",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "対象:首が据わったころ~1歳半(歩けない)お子さんとお母さん",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "3月17日・24日 水曜日開催"
    }
   ]
  },
@@ -4752,7 +4545,25 @@
    }
   ]
  },
- "495914fe916cf6c27e168ae28f610e3cbec31320bbb28ca1cde6732c86ac0258": {
+ "d90991907dbced5c75b22c846afffd48b70d048f4ef54ab4e6ef08aa7ffa80ba": {
+  "events": [
+   {
+    "date": "2026-11-14",
+    "end_date": "",
+    "title": "葛西署 かさいやさしいまちづくりふぇすた",
+    "start_time": "10:00",
+    "end_time": "15:00",
+    "venue": "アリオ葛西店ウエストコート",
+    "address": "東京都江戸川区東葛西9丁目3番3号",
+    "kind": "event",
+    "notes": "事前申し込み不要。ステージ発表、警察車両展示など。",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "令和8年11月14日(土曜)"
+   }
+  ]
+ },
+ "30abcf9533af6250de880f67a1647b49550250634f7739b5979ec4ced1134553": {
   "events": [
    {
     "date": "2027-01-24",
@@ -4766,11 +4577,88 @@
     "notes": "",
     "weekday": "日",
     "confidence": 0.9,
-    "evidence": "令和9年1月24日(日)に地下鉄博物館で広報活動を実施します!"
+    "evidence": "令和9年1月24日(日)に地下鉄博物館で広報活動"
    }
   ]
  },
- "79b3bc46f480260afa0ba570d244f3e1e50a997fded5634dae4ecf9c7ef0d0f6": {
+ "51c8df93ca481d5baef1ae59d5ce249fb48d7ea78a8481ad9bc909e6cbd194d7": {
+  "events": []
+ },
+ "84b4d70f7171d99fa10ce2432477c693f3c6e51e4a5abc85f679a0d80288c982": {
+  "events": [
+   {
+    "date": "2026-04-11",
+    "end_date": "",
+    "title": "東京23FC vs 東邦チタニウム（第60回関東サッカーリーグ1部）",
+    "start_time": "13:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "4月11日(土)\n1:00 PM\n東京23FC\n0\n0\n東邦チタニウム\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-05-16",
+    "end_date": "",
+    "title": "東京23FC vs 東京ユナイテッドFC（第60回関東サッカーリーグ1部）",
+    "start_time": "13:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "5月16日(土)\n1:00 PM\n東京23FC\n1\n1\n東京ユナイテッドFC\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-07-26",
+    "end_date": "",
+    "title": "東京23FC vs SHIBUYA CITY FC（第60回関東サッカーリーグ1部）",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "7月26日(日)\n5:00 PM\n東京23FC\n1\n4\nSHIBUYA CITY FC\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-09-05",
+    "end_date": "",
+    "title": "東京23FC vs 流通経済大学ドラゴンズ龍ヶ崎（第60回関東サッカーリーグ1部）",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "9月5日(土)\n5:00 PM\n東京23FC\n4\n1\n流通経済大学ドラゴンズ龍ヶ崎\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-09-13",
+    "end_date": "",
+    "title": "東京23FC vs 南葛SC（第60回関東サッカーリーグ1部）",
+    "start_time": "17:30",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "9月13日(日)\n5:30 PM\n東京23FC\n2\n0\n南葛SC\nスピアーズえどりくフィールド"
+   }
+  ]
+ },
+ "0947e28a838b9fe21c4d56d9769bcd59602bdcbb7ebb5a3b3c988acae2d7c427": {
   "events": [
    {
     "date": "2026-04-11",
@@ -4855,6 +4743,42 @@
     "weekday": "日",
     "confidence": 1.0,
     "evidence": "9月13日(日) 17:30KO vs南葛SC"
+   }
+  ]
+ },
+ "2dee59618e688f142ea0ef473887ca8b2fbe33dc23910dc480d0983f8ea376e5": {
+  "events": [
+   {
+    "date": "2026-11-14",
+    "end_date": "2027-03-14",
+    "title": "印象派の夜明け前 バルビゾン派 Barbizon",
+    "start_time": "",
+    "end_time": "",
+    "venue": "関口美術館 東館",
+    "address": "東京都江戸川区中葛西6-15-7",
+    "kind": "event",
+    "notes": "東館 一般1500円 学生800円",
+    "weekday": "",
+    "confidence": 1.0,
+    "evidence": "2026年11月14日~2027年03月14日"
+   }
+  ]
+ },
+ "9c9807208baad3d5a0fec527b443f19555df941b762daaff8960f4a55b9e5048": {
+  "events": [
+   {
+    "date": "2026-10-31",
+    "end_date": "2027-03-14",
+    "title": "戦後日本を代表する彫刻家「柳原義達の世界・人体」",
+    "start_time": "",
+    "end_time": "",
+    "venue": "関口美術館 本館",
+    "address": "東京都江戸川区中葛西6-7-12 アルトジャルダン1F",
+    "kind": "event",
+    "notes": "一般1500円 学生800円",
+    "weekday": "",
+    "confidence": 1.0,
+    "evidence": "2026年10月31日~2027年03月14日"
    }
   ]
  }

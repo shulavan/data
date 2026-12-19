@@ -730,5 +730,17 @@
     "lon": 139.901306,
     "municipality": "江戸川区",
     "provider": "GSI"
+  },
+  "東京都江戸川区中葛西2-8-1": {
+    "lat": 35.672966,
+    "lon": 139.872055,
+    "municipality": "江戸川区",
+    "provider": "GSI"
+  },
+  "東京都江戸川区松島4-9-8": {
+    "lat": 35.713734,
+    "lon": 139.856491,
+    "municipality": "江戸川区",
+    "provider": "GSI"
   }
 }

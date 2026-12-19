@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "app_version": "3.2.39",
-  "generated_at": "2026-12-18T09:07:19.256403+09:00",
-  "execution_id": "7fb8e13ee43df34c",
+  "generated_at": "2026-12-19T09:06:15.035311+09:00",
+  "execution_id": "221f57f41b7a713c",
   "timezone": "Asia/Tokyo",
   "scope": "東京都江戸川区内のみ",
   "mode": "live",
@@ -84,7 +84,8 @@
       "details_url": "http://www.bbcc.co.jp/",
       "source": "AI告知文: 関口美術館",
       "source_urls": [
-        "http://www.bbcc.co.jp/"
+        "http://www.bbcc.co.jp/",
+        "https://artscape.jp/exhibitions/83203/"
       ],
       "priority": 4,
       "description": "休館日 月曜日"
@@ -250,361 +251,6 @@
       ],
       "priority": 9,
       "description": "更新日:2026年11月16日\n【ライブ配信/アーカイブ配信】第78回人権週間行事 講演と映画のつどい\n中学生人権作文コンテスト江戸川区代表発表\n講演の部:「インターネットと人権~その一言が、誰かを傷つける前に~」\n映画の部:「ぼくが生きてる、ふたつの世界」\n会場参加の方向けに、託児(無料)を実施します。\n開催日時\n2026年12月4日(金曜日)13時10分から16時30分\n当日12時30分から入場できます。\n(注)講演の部は、開催後にアーカイブ配信を実施いたします。\nなお、映画の部はアーカイブ配信を実施しません。\nアーカイブ配信期間:12月16日(水曜日)~12月29日(火曜日)\n申し込み\n必要\n申し込み期間\n【当日参加(会場・ライブ配信)】申込期限:12月2日(水曜日)17時00分\n行事中の託児をご希望の場合は、11月19日(木曜日)までにお申し込みください。\n【アーカイブ配信】申込期限:12月17日(木曜日)\n申し込み方法\n「申し込む」ボタンをクリック(委託事業者「街活性室株式会社」の申込フォームが開きます。)してお申し込みください。\n申し込む\n場所\nタワーホール船堀 5階 小ホール (江戸川区船堀4丁目1番1号)\n託児は別室にて行います。申し込まれた方は、当日受付にてお声掛けください。\n内容\n講演の部「インターネットと人権~その一言が、誰かを傷つける前に~」(60分)(アーカイブ配信を実施します)\n講師:弁護士 菊地 幸夫(きくち ゆきお)さん\n映画の部「ぼくが生きてる、ふたつの世界」(105分)(アーカイブ配信を実施しません)\n出演:吉沢 亮\nあらすじ\n耳の聞こえない両親のもとで育った大。幼少期は母の“通訳”を“ふつう”に楽しくこなしていた。しかし次第に、成長とともに周囲から特別視されることに戸惑い、苛立ち、母を疎ましく思うようになる。やがて20歳になり、逃げるように上京した大の選択とは...。\nホームページ\nタワーホール船堀\n対象\n区内在住・在勤・在学の方優先\n定員\n行事:会場240名\n託児:2歳~未就学児6名\n費用\n無料\n問合せ\n街活性室株式会社東京オフィス\n電話:03-6453-7808(土曜日・日曜日・祝日を除く9時~17時)\n主催\n江戸川区総務部人権・男女共同参画推進センター相談啓発係\n電話:03-6638-8089\n注:本事業は、街活性室株式会社へ業務委託を行っています。\n協賛\n東京人権擁護委員協議会江戸川地区委員会\n備考\n【ご視聴にあたって】当講演会で提供するアーカイブ配信は、申込みのご本人様のみ視聴を許可するものです。不特定多数でご視聴いただくことは、ご遠慮ください。また、講演会および資料〈PDFデータ・テキスト含む〉は講師の著作物のため、配信内容の録音・録画・撮影〈スクリーンショット等〉や講演会資料の複製・無断転用等は固くお断りします。これらの行為が発覚した場合、法的措置を講じることがあります。\n申込み時にご登録いただいたメールアドレス宛に、配信の視聴用URLをお送りいたします。\n配信予定日を過ぎてもメールが届かない場合は、下記問合せ先にご連絡ください。\n問合せ先:jinkendanjo@machikatsu.co.jp\n発熱、咳、咽頭痛などの症状があり、体調がすぐれない場合は参加をご遠慮ください。\n気象状況、天災、感染症拡大等により、内容の変更や延期または中止する場合があります。\n内容の変更や延期、中止する場合は、このページ上にてお知らせします。\n関連リンク\n人権週間行事 講演と映画のつどい"
-    },
-    {
-      "id": "d7ae10d14941d9bb8034b1de3fbdbff3@edogawa-events.local",
-      "title": "東京アプリ生活応援事業の対面サポート",
-      "category": "区公式",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-18",
-      "start_time": null,
-      "end_time": null,
-      "all_day": true,
-      "timezone": "Asia/Tokyo",
-      "venue": "タワーホール船堀3階(産業振興センター)",
-      "address": "江戸川区船堀4丁目1番1号",
-      "latitude": 35.684396,
-      "longitude": 139.864775,
-      "map_ready": true,
-      "multi_venue": false,
-      "coordinate_quality": "edogawa_places_verified",
-      "place_id": "ep_3a7e2a0b",
-      "image_url": "https://www.city.edogawa.tokyo.jp/images/74933/taimensupport_thumbnail_pc.png",
-      "details_url": "https://www.city.edogawa.tokyo.jp/event/261216_tokyoapp.html",
-      "source": "江戸川区公式イベントカレンダー",
-      "source_urls": [
-        "https://www.city.edogawa.tokyo.jp/event/261216_tokyoapp.html"
-      ],
-      "priority": 9,
-      "description": "更新日:2026年11月1日\n東京アプリ生活応援事業の対面サポート\n東京アプリ生活応援事業への参加手順について直接サポートを行います。\n詳細は東京アプリ公式ホームページをご確認ください。\n開催日時\n2026年12月16日(水曜日)から2026年12月18日(金曜日)\n各開催日の開始時間:9時30分、11時00分、13時30分、15時00分(各回50分)\n申し込み\n必要\n申し込み方法\n各開催日の前日までに電話で申し込みをしてください。\n専用コールセンター電話番号:03-6901-7979(9時から19時まで)\n(注)土曜日・日曜日・祝日を含む(年末年始除く)\n場所\nタワーホール船堀3階(産業振興センター)\n住所\n江戸川区船堀4丁目1番1号\nホームページ\n東京アプリ公式ホームページ\n定員\n各回30人程度(申し込み順)\n費用\n無料\n持ち物\n・NFC対応スマートフォン(注)対象機種は東京アプリ公式ホームページをご確認ください\n・メールアドレス\n・マイナンバーカード\n・マイナンバーカードの作成時に決めた4桁の数字(利用者証明用電子証明書の暗証番号、券面事項入力補助用の暗証番号)\n主催\n東京都"
-    },
-    {
-      "id": "f37fc86440d01ef259be8d95ce980f10@edogawa-events.local",
-      "title": "一之江抹香亭江戸園芸植物展示「春の七草展」",
-      "category": "区公式",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "start_time": "09:00",
-      "end_time": "17:00",
-      "all_day": false,
-      "timezone": "Asia/Tokyo",
-      "venue": "一之江抹香亭",
-      "address": "江戸川区一之江5丁目13番16号",
-      "latitude": 35.696585,
-      "longitude": 139.882011,
-      "map_ready": true,
-      "multi_venue": false,
-      "coordinate_quality": "edogawa_places_verified",
-      "place_id": "ep_166c4e7c",
-      "image_url": "https://www.city.edogawa.tokyo.jp/images/75170/nanakusaten.jpg",
-      "details_url": "https://www.city.edogawa.tokyo.jp/event/makko1212.html",
-      "source": "江戸川区公式イベントカレンダー",
-      "source_urls": [
-        "https://www.city.edogawa.tokyo.jp/event/makko1212.html"
-      ],
-      "priority": 9,
-      "description": "更新日:2026年11月11日\n一之江抹香亭江戸園芸植物展示「春の七草展」\n春の七草に区特産の小松菜を加えた大きな寄せ植えかごや、正月に関連する植物を展示します。\n開催日時\n2026年12月12日(土曜日)から2027年1月7日(木曜日)\n9時~17時\n【休館日】12月29日(火曜日)~1月3日(日曜日)\n申し込み\n不要\n場所\n一之江抹香亭\n住所\n江戸川区一之江5丁目13番16号\n内容\n春の七草に区特産の小松菜を加えた大きな寄せ植えかごや、正月に関連する植物を展示します。\n費用\n無料\n問合せ\n一之江抹香亭、電話:03-3654-0095\n主催\n一之江抹香亭"
-    },
-    {
-      "id": "bad2ba4cf0dee3abf86bd509736bb544@edogawa-events.local",
-      "title": "住まいをお探しの方へ「住み替え相談会」(12月 宅地建物取引士)",
-      "category": "区公式",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "start_time": "10:00",
-      "end_time": "12:30",
-      "all_day": false,
-      "timezone": "Asia/Tokyo",
-      "venue": "グリーンパレス4階集会室406",
-      "address": "江戸川区松島一丁目38番1号",
-      "latitude": 35.705678,
-      "longitude": 139.866288,
-      "map_ready": true,
-      "multi_venue": false,
-      "coordinate_quality": "edogawa_places_verified",
-      "place_id": "ep_33318264",
-      "image_url": "https://www.city.edogawa.tokyo.jp/shared_images/green_palace_1.jpg",
-      "details_url": "https://www.city.edogawa.tokyo.jp/event/20261218sumikae.html",
-      "source": "江戸川区公式イベントカレンダー",
-      "source_urls": [
-        "https://www.city.edogawa.tokyo.jp/event/20261218sumikae.html"
-      ],
-      "priority": 1,
-      "description": "更新日:2026年12月1日\n住まいをお探しの方へ「住み替え相談会」(12月 宅地建物取引士)\n区内の民間住宅への住み替えを検討している方を対象に、宅地建物取引士による相談会を開催します。\n住み替えを検討している方は、住宅係までご連絡ください。\n開催日時\n2026年12月18日(金曜日)10時00分から12時30分\n申し込み\n必要\n申し込み期間\n2026年12月1日(火曜日)から2026年12月10日(木曜日)\n申し込み方法\n電話または窓口(区役所北棟2階3番)で受付\n場所\nグリーンパレス4階集会室406\n住所\n江戸川区松島一丁目38番1号\n対象\n区内の民間住宅への住み替えを検討している方\n(注)都営住宅など公的住宅の紹介はありません。\n定員\n5人(申込順)\n費用\n無料\n問合せ\n福祉推進課住宅係 電話:03-5662-0517\n主催\n福祉推進課住宅係"
-    },
-    {
-      "id": "85e08b7f0ce097053a9d88fa35bd4610@edogawa-events.local",
-      "title": "しのプラコンサート",
-      "category": "区公式",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "start_time": "13:00",
-      "end_time": "14:00",
-      "all_day": false,
-      "timezone": "Asia/Tokyo",
-      "venue": "篠崎文化プラザ",
-      "address": "江戸川区篠崎町7丁目20番9号",
-      "latitude": 35.705451,
-      "longitude": 139.902921,
-      "map_ready": true,
-      "multi_venue": false,
-      "coordinate_quality": "edogawa_places_verified",
-      "place_id": "ep_5d49f431",
-      "image_url": "https://www.city.edogawa.tokyo.jp/images/75602/shinozaki_p_1.jpg",
-      "details_url": "https://www.city.edogawa.tokyo.jp/event/261218concert.html",
-      "source": "江戸川区公式イベントカレンダー",
-      "source_urls": [
-        "https://www.city.edogawa.tokyo.jp/event/261218concert.html"
-      ],
-      "priority": 1,
-      "description": "更新日:2026年12月4日\nしのプラコンサート\nホルンとピアノのコンサートです。\n子どもから大人までどなたでもお楽しみいただけます。\nお気軽にお立ち寄りください。\n開催日時\n2026年12月18日(金曜日)13時00分から14時00分\n申し込み\n不要\n場所\n篠崎文化プラザ\n住所\n江戸川区篠崎町7丁目20番9号\n出演者(講師)\n田中大地(ホルン)、吉原麻実(ピアノ)\n費用\n無料\n問合せ\n篠崎文化プラザ\n電話:03-3676-9071\n主催\n篠崎文化プラザ"
-    },
-    {
-      "id": "33cb4cf57021fa7728625929a5e51927@edogawa-events.local",
-      "title": "子育てママパパの縫い物ひろば",
-      "category": "区公式",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "start_time": "13:00",
-      "end_time": "16:00",
-      "all_day": false,
-      "timezone": "Asia/Tokyo",
-      "venue": "文化スポーツプラザ1階パラスポーツルーム1",
-      "address": "江戸川区松島二丁目16番20号",
-      "latitude": 35.704847,
-      "longitude": 139.86119,
-      "map_ready": true,
-      "multi_venue": false,
-      "coordinate_quality": "edogawa_places_verified",
-      "place_id": "ep_e095ccc2",
-      "image_url": "https://www.city.edogawa.tokyo.jp/images/75507/r8_1218.png",
-      "details_url": "https://www.city.edogawa.tokyo.jp/event/csp44.html",
-      "source": "江戸川区公式イベントカレンダー",
-      "source_urls": [
-        "https://culture-sports-plaza.jp/events.html#E009",
-        "https://www.city.edogawa.tokyo.jp/event/csp44.html"
-      ],
-      "priority": 1,
-      "description": "更新日:2026年11月25日\n子育てママパパの縫い物ひろば\n「子どもの名前をフェルトでつくろう!」\n手書きの文字で型紙を作るところから手縫いの方法まで、はじめての方でも分かりやすくていねいに教えます。\nそのほか、作りたいものがありましたら材料をお持ちください。\n開催日時\n2026年12月18日(金曜日)13時00分から16時00分\n申し込み\n不要\n場所\n文化スポーツプラザ1階パラスポーツルーム1\n住所\n江戸川区松島二丁目16番20号\nホームページ\n文化スポーツプラザ\n定員\n30人(現地先着順)\n費用\n無料\n問合せ\n文化スポーツプラザ(電話:03-6231-5211)\n主催\n江戸川区文化共育部文化課文化スポーツプラザ運営係\n協力\n布絵の会"
-    },
-    {
-      "id": "b7210e76ab1b7d1372f4d7c628aa37f4@edogawa-events.local",
-      "title": "ひらけ!おはなしえほんランド",
-      "category": "区公式",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "start_time": "15:00",
-      "end_time": "16:00",
-      "all_day": false,
-      "timezone": "Asia/Tokyo",
-      "venue": "文化スポーツプラザ1階サウンドルーム",
-      "address": "江戸川区松島二丁目16番20号",
-      "latitude": 35.704847,
-      "longitude": 139.86119,
-      "map_ready": true,
-      "multi_venue": false,
-      "coordinate_quality": "edogawa_places_verified",
-      "place_id": "ep_e095ccc2",
-      "image_url": "https://www.city.edogawa.tokyo.jp/images/75506/r8_1218_2.png",
-      "details_url": "https://www.city.edogawa.tokyo.jp/event/csp43.html",
-      "source": "江戸川区公式イベントカレンダー",
-      "source_urls": [
-        "https://culture-sports-plaza.jp/events.html#E018",
-        "https://edogawa.mypl.net/event/00000481255/",
-        "https://www.city.edogawa.tokyo.jp/event/csp43.html"
-      ],
-      "priority": 1,
-      "description": "更新日:2026年11月25日\nひらけ!おはなしえほんランド\n中央図書館のスタッフが、絵本・紙芝居の読み聞かせや、手あそび・音あそびをお届けします!\n未就学児から小学生、障がいのあるお子さまも、みんなで楽しめるにぎやかなおはなし会です。\n開催日時\n2026年12月18日(金曜日)15時00分から16時00分\n申し込み\n不要\n場所\n文化スポーツプラザ1階サウンドルーム\n住所\n江戸川区松島二丁目16番20号\nホームページ\n文化スポーツプラザ\n対象\n未就学児から小学生まで\n定員\n20人(現地先着順)\n費用\n無料\n問合せ\n文化スポーツプラザ(電話:03-6231-5211)\n主催\n江戸川区文化共育部文化課文化スポーツプラザ運営係\n協力\n江戸川区立中央図書館"
-    },
-    {
-      "id": "de6d51fa2454a59a81dd87f9bafe20b5@edogawa-events.local",
-      "title": "メジャーリーグ選手会公認ボードゲーム大会",
-      "category": "まいぷれ",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "start_time": "16:00",
-      "end_time": "18:00",
-      "all_day": false,
-      "timezone": "Asia/Tokyo",
-      "venue": "ひげぞーのもぐもぐカフェ",
-      "address": "東京都江戸川区南葛西4-9-9",
-      "latitude": 35.650677,
-      "longitude": 139.872925,
-      "map_ready": true,
-      "multi_venue": false,
-      "coordinate_quality": "geocoded_GSI",
-      "place_id": null,
-      "image_url": "http://img2.mypl.net/image.php?id=364475&p=bti&s=1000_1000&op=",
-      "details_url": "https://edogawa.mypl.net/event/00000480549/",
-      "source": "江戸川まいぷれ",
-      "source_urls": [
-        "https://edogawa.mypl.net/event/00000480549/"
-      ],
-      "priority": 9,
-      "description": "メジャーリーグ選手会公認ボードゲーム大会\nシェア\nmypl_edogawa\n掲載ご希望の方はこちら\nメジャーリーグ選手会公認ボードゲーム大会\nMLB(メジャーリーグベースボール)選手会公認の放課後プログラム STEM LEAGUEが葛西でも開講!\n野球のボードゲームを通じて、世界中の子どもたちと交流できる機会につなげる!\n葛西での体験会に複数回参加すると、2027年1月29日の関東大会への出場権が得られ、そこで好成績を収めると、豪華な特典があります。\n都内インターナショナルスクールでしか体験できないイベントが葛西で参加できます!\n大会参加資格は10歳から中学3年生ですが、体験会には高校生も大人も参加できます。是非ご参加ください!\nカテゴリ\nゲームイベント\n開催日\n2026年11月20日(金), 12月4日(金), 12月18日(金), 2027年1月8日(金), 1月22日(金)\n16:00~18:00\n開催場所\nひげぞーのもぐもぐカフェ\n東京都江戸川区南葛西4-9-9 総合レクリエーション公園フラワーガーデン\n【バスをご利用の場合(一番おすすめ)】\n都営バス:「総合レクリエーション公園前」バス停から徒歩約2分\n東京メトロ東西線「葛西駅」から、都バス(葛西25系統など)に乗車し「総合レクリエーション公園前」で下車\n【徒歩をご利用の場合】\n東京メトロ東西線「葛西駅」(地下鉄博物館口2 または 南口)から徒歩約19分\nJR京葉線「葛西臨海公園駅」(東口)から徒歩約21分(または駅からバス)\n料金\n初回無料(ワンドリンク制)\n*参加者全員にTOPPS MLBカード贈呈\nイベントの公式URL(PC)\nhttps://online-afterschool.org/info/6606633\nホームページ\nhttps://www.instagram.com/p/De7_Kety_un/\n定員\n10名\nお問い合わせ先\nひげぞーのもぐもぐカフェ\nTEL:0367686030\nnakazawa.r@shirohige.clinic"
-    },
-    {
-      "id": "6ce2fd8bf8a4be3e834fe9fc6cb367b0@edogawa-events.local",
-      "title": "柳家あお馬勉強会 寄ってっ亭",
-      "category": "区公式",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "start_time": "19:00",
-      "end_time": "20:30",
-      "all_day": false,
-      "timezone": "Asia/Tokyo",
-      "venue": "ひらい圓藏亭",
-      "address": "江戸川区平井3丁目21番24号",
-      "latitude": 35.703266,
-      "longitude": 139.843821,
-      "map_ready": true,
-      "multi_venue": false,
-      "coordinate_quality": "edogawa_places_verified",
-      "place_id": "ep_697906a4",
-      "image_url": "https://www.city.edogawa.tokyo.jp/images/75423/aoba.jpeg",
-      "details_url": "https://www.city.edogawa.tokyo.jp/event/2612aoba.html",
-      "source": "江戸川区公式イベントカレンダー",
-      "source_urls": [
-        "https://www.city.edogawa.tokyo.jp/e026/sports/bunka/hirai_enzotei/event.html",
-        "https://www.city.edogawa.tokyo.jp/event/2612aoba.html"
-      ],
-      "priority": 1,
-      "description": "更新日:2026年11月19日\n柳家あお馬勉強会 寄ってっ亭\n落語協会二つ目きっての実力者である柳家あお馬の落語勉強会です。毎月第3金曜日に開催しています。柳家あお馬の落語を聞いて、帰りは平井の街に「寄ってって」はいかがでしょうか。\n開催日時\n2026年12月18日(金曜日)19時00分から20時30分\n申し込み\n必要\n申し込み期間\n12月2日(水曜日)13時30分から\nひらい圓藏亭で電話受付開始\n申し込み方法\nひらい圓藏亭に電話で申込み\n場所\nひらい圓藏亭\n住所\n江戸川区平井3丁目21番24号\n定員\n30名\n出演者(講師)\n柳家あお馬\n費用\n有料\n1,500円\n問合せ\nひらい圓藏亭\n電話:03-5626-3242(月曜休館、ただし祝休日の場合は開館)\n13時30分から17時まで\n協力\nひらい圓藏亭"
-    },
-    {
-      "id": "abb16bf5487db2f7c469b11505403a5e@edogawa-events.local",
-      "title": "DISCONTENT japan tour (DISCONTENT(northeast/us) MENOS OF MAJORITY SYNDIKATE)",
-      "category": "ライブ・音楽",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "start_time": "19:30",
-      "end_time": null,
-      "all_day": true,
-      "timezone": "Asia/Tokyo",
-      "venue": "BUSHBASH",
-      "address": "東京都江戸川区南小岩7-28-11 ファーストセントラル101",
-      "latitude": 35.732319,
-      "longitude": 139.884003,
-      "map_ready": true,
-      "multi_venue": false,
-      "coordinate_quality": "address_geocoded_gsi",
-      "place_id": "ep_v3236bb",
-      "image_url": null,
-      "details_url": "https://bushbash.org/schedule/2026/12/",
-      "source": "AI告知文: BUSHBASH",
-      "source_urls": [
-        "https://bushbash.org/schedule/2026/12/"
-      ],
-      "priority": 6,
-      "description": "ADV/DOOR:presale ¥4500 (+1Drink order)"
-    },
-    {
-      "id": "11329fe984e99dc9607d52345662222a@edogawa-events.local",
-      "title": "ともだちつくろう!(松島コミュニティ会館)",
-      "category": "区公式",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "start_time": null,
-      "end_time": null,
-      "all_day": true,
-      "timezone": "Asia/Tokyo",
-      "venue": "松島コミュニティ会館キッズルーム",
-      "address": "江戸川区松島4丁目25番6号",
-      "latitude": 35.711252,
-      "longitude": 139.858227,
-      "map_ready": true,
-      "multi_venue": false,
-      "coordinate_quality": "edogawa_places_verified",
-      "place_id": "ep_03b133f5",
-      "image_url": "https://www.city.edogawa.tokyo.jp/images/48659/r8-789tomodachi.jpg",
-      "details_url": "https://www.city.edogawa.tokyo.jp/event/c_matsushima.html",
-      "source": "江戸川区公式イベントカレンダー",
-      "source_urls": [
-        "https://www.city.edogawa.tokyo.jp/event/c_matsushima.html"
-      ],
-      "priority": 1,
-      "description": "更新日:2026年9月24日\nともだちつくろう!(松島コミュニティ会館)\n毎月第3金曜日に、キッズルームでイベントを開催しています!\nみんなで楽しくあそんで、おともだちの輪を広げてみませんか?\n開催日時\n2026年10月16日(金曜日)10時30分から\n2026年11月20日(金曜日)10時30分から\n2026年12月18日(金曜日)10時30分から\n(注)開催日は、毎月第3金曜日です。\n申し込み\n不要\n場所\n松島コミュニティ会館キッズルーム\n住所\n江戸川区松島4丁目25番6号\n内容\n手あそび・えほんの読み聞かせなど\n対象\n3歳以下のお子さまと保護者の方\n費用\n無料\n問合せ\n松島コミュニティ会館\n電話:03-3655-5070\n主催\n松島コミュニティ会館\n関連リンク\n松島コミュニティ会館"
-    },
-    {
-      "id": "f0b564fd6792f89d2d1456a8b9a7cb3d@edogawa-events.local",
-      "title": "星に願いを~クリスマスツリーに願いごとを飾ろう~",
-      "category": "区内文化",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-25",
-      "start_time": null,
-      "end_time": null,
-      "all_day": true,
-      "timezone": "Asia/Tokyo",
-      "venue": "グリーンパレス 本館1階ロビー",
-      "address": "東京都江戸川区松島1丁目38番1号",
-      "latitude": 35.705678,
-      "longitude": 139.866288,
-      "map_ready": true,
-      "multi_venue": false,
-      "coordinate_quality": "edogawa_places_verified",
-      "place_id": "ep_33318264",
-      "image_url": "https://www.green-palace.jp/grnwp/wp-content/uploads/2022/12/クリスマス短冊HP用.jpg",
-      "details_url": "https://www.green-palace.jp/event-info/#event-info-852",
-      "source": "グリーンパレス",
-      "source_urls": [
-        "https://www.green-palace.jp/event-info/#event-info-852"
-      ],
-      "priority": 2,
-      "description": "本館1階ロビーにて、クリスマスツリーを展示しています。 リボンのついた短冊に願いごとを書いて、クリスマスツリーに飾ってください。 たくさんのカラフルな短冊でクリスマスツリーを彩ります。 皆さまの願いごとがかないますように..."
-    },
-    {
-      "id": "13c8bfd4d1f95dee4c97f0b3ba713362@edogawa-events.local",
-      "title": "クリスマスウィーク",
-      "category": "子育て・親子",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "start_time": null,
-      "end_time": null,
-      "all_day": true,
-      "timezone": "Asia/Tokyo",
-      "venue": "清新町子育てひろば",
-      "address": "江戸川区清新町1-4-1-107",
-      "latitude": 35.662071,
-      "longitude": 139.85289,
-      "map_ready": true,
-      "multi_venue": false,
-      "coordinate_quality": "address_geocoded_gsi",
-      "place_id": "ep_v3236sh",
-      "image_url": null,
-      "details_url": "https://www.city.edogawa.tokyo.jp/documents/7200/seishincho12.pdf",
-      "source": "AI資料: 清新町 子育てひろば",
-      "source_urls": [
-        "https://www.city.edogawa.tokyo.jp/documents/7200/seishincho12.pdf"
-      ],
-      "priority": 3,
-      "description": "ひろば内がクリスマス仕様になります"
-    },
-    {
-      "id": "ccccc5c13e488f4985b234200cf2d3db@edogawa-events.local",
-      "title": "葛西警察署防犯イベント(クボタスピアーズ参加)",
-      "category": "防犯・防災",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "start_time": null,
-      "end_time": null,
-      "all_day": true,
-      "timezone": "Asia/Tokyo",
-      "venue": "葛西警察署",
-      "address": "東京都江戸川区東葛西6-39-1",
-      "latitude": 35.661526,
-      "longitude": 139.879452,
-      "map_ready": true,
-      "multi_venue": false,
-      "coordinate_quality": "edogawa_places_verified",
-      "place_id": "ep_9c10b0b4",
-      "image_url": null,
-      "details_url": "https://www.kubota-spears.com/schedule/index.php",
-      "source": "クボタスピアーズ（区内イベント）",
-      "source_urls": [
-        "https://www.kubota-spears.com/schedule/index.php"
-      ],
-      "priority": 5,
-      "description": "クボタスピアーズ船橋・東京ベイの月間スケジュール(EVENT)に掲載。会場・時間は掲載されていないため、地図位置は葛西警察署の所在地です。詳細は主催者の発表をご確認ください。"
     },
     {
       "id": "d35531347a5bf0a13c1054bf5f613bc9@edogawa-events.local",
@@ -1283,6 +929,33 @@
       "description": "ADV/DOOR:3000 / 3500yen (+1Drink order)"
     },
     {
+      "id": "98b7fa07c1f2fab85fadd95b613877f1@edogawa-events.local",
+      "title": "星に願いを~クリスマスツリーに願いごとを飾ろう~",
+      "category": "区内文化",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-25",
+      "start_time": null,
+      "end_time": null,
+      "all_day": true,
+      "timezone": "Asia/Tokyo",
+      "venue": "グリーンパレス 本館1階ロビー",
+      "address": "東京都江戸川区松島1丁目38番1号",
+      "latitude": 35.705678,
+      "longitude": 139.866288,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_33318264",
+      "image_url": "https://www.green-palace.jp/grnwp/wp-content/uploads/2022/12/クリスマス短冊HP用.jpg",
+      "details_url": "https://www.green-palace.jp/event-info/#event-info-852",
+      "source": "グリーンパレス",
+      "source_urls": [
+        "https://www.green-palace.jp/event-info/#event-info-852"
+      ],
+      "priority": 2,
+      "description": "本館1階ロビーにて、クリスマスツリーを展示しています。 リボンのついた短冊に願いごとを書いて、クリスマスツリーに飾ってください。 たくさんのカラフルな短冊でクリスマスツリーを彩ります。 皆さまの願いごとがかないますように..."
+    },
+    {
       "id": "bc17c8dd4e1b36998785548e883ce3f9@edogawa-events.local",
       "title": "一之江抹香亭江戸園芸植物展示「春の七草展」",
       "category": "区公式",
@@ -1331,7 +1004,8 @@
       "details_url": "https://www.city.edogawa.tokyo.jp/event/261220fooddrive.html",
       "source": "江戸川区公式イベントカレンダー",
       "source_urls": [
-        "https://www.city.edogawa.tokyo.jp/event/261220fooddrive.html"
+        "https://www.city.edogawa.tokyo.jp/event/261220fooddrive.html",
+        "https://www.shinozaki-bunkaplaza.com/event/detail2104"
       ],
       "priority": 1,
       "description": "更新日:2026年12月4日\nフードドライブ(しのざき文化プラザ)\nご家庭や企業で余っている食品をお持ちください。\n食料が必要な方への支援事業に活用します。\nぜひご参加ください。\n開催日時\n2026年12月20日(日曜日)10時00分から15時00分\n申し込み\n不要\n場所\nしのざき文化プラザ\n住所\n江戸川区篠崎町7丁目20番地19号\n費用\n無料\n問合せ\nしのざき文化プラザ\n電話:03-3676-9071\n主催\nしのざき文化プラザ"
@@ -1742,6 +1416,33 @@
       ],
       "priority": 3,
       "description": "対象:中学生以上、定員:80名、要予約"
+    },
+    {
+      "id": "bc223b21301ae25bd8e8bcce99f17c2c@edogawa-events.local",
+      "title": "木目込み干支飾りを作ろう「未」",
+      "category": "区内文化",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "start_time": null,
+      "end_time": null,
+      "all_day": true,
+      "timezone": "Asia/Tokyo",
+      "venue": "篠崎文化プラザ",
+      "address": "東京都江戸川区篠崎町7丁目20番19号",
+      "latitude": 35.705451,
+      "longitude": 139.902921,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_5d49f431",
+      "image_url": "https://www.shinozaki-bunkaplaza.com/img/pc/information/detail/main-visual.png",
+      "details_url": "https://www.shinozaki-bunkaplaza.com/event/detail2103",
+      "source": "しのざき文化プラザ",
+      "source_urls": [
+        "https://www.shinozaki-bunkaplaza.com/event/detail2103"
+      ],
+      "priority": 2,
+      "description": "木目込み干支飾りを作ろう「未」 | イベント情報 | 江戸川区 篠崎駅直結 複合施設 図書館 カフェ「しのざき文化プラザ」 HOME イベント情報 木目込み干支飾りを作ろう「未」 講座 2026年12月20日 木目込み干支飾りを作ろう「未」 講 師:堀木香代子(人形美術協会)、他 日 時:12月20日(日)14:00~16:00 参加費:2,800円【 前払い制 】 ※注意:キャンセル規定あり 定 員:30名 <ピンク15個・白15個 どちらか1個お選びください【先着順】> ※小学生以下は保護者同伴 会 場:しのざき文化プラザ 3階 講義室 申 込:【先着順】 12月3日(木)14時から電話またはHPにて受付 03-3676-9071 ※しのざき文化プラザ事務局まで 1220 木目込み.pdf 記事をSNSで共有 一覧へ戻る 次の記事へ 前のページ 次のページ 一覧へ戻る"
     },
     {
       "id": "0492c9b3003b79819af819baa7272513@edogawa-events.local",
@@ -4155,6 +3856,33 @@
       "description": "更新日:2026年7月23日\n個別のリハビリ・運動相談 中央健康サポートセンター(予約制)\n健診で運動習慣の見直しが必要とされた方、運動不足での体力低下やフレイルが気になるなど体力に不安がある方に、理学療法士(PT)、作業療法士(OT)が運動の相談に応じます。\n開催日時\n2026年4月10日(金曜日)9時15分から11時15分\n2026年7月10日(金曜日)9時15分から11時15分\n2026年9月3日(木曜日)9時15分から11時15分\n2026年10月2日(金曜日)9時15分から11時15分\n2026年12月24日(木曜日)9時15分から11時15分\n2027年1月8日(金曜日)9時15分から11時15分\n相談時間(予約制)・9時15分・10時15分・11時15分\n申し込み\n必要\n申込開始日時:相談日の前月16日9時より(4月分申込みのみ4月2日9時から)\n(注)16日が土曜日・日曜日・祝日の場合は以降の平日9時より\n詳しくは以下の「個別のリハビリ・運動相談」ページをご覧ください\n申し込み方法\n会場へ電話でお申し込みください\n場所\n中央健康サポートセンター\n住所\n江戸川区中央4丁目24番19号\nホームページ\n個別のリハビリ・運動相談\n対象\n江戸川区民\n定員\n各日3名(申込順)\n費用\n無料\n持ち物\n動きやすい服装でお越しください\n問合せ\n中央健康サポートセンター\n電話:03-5661-2467\n主催\n江戸川区\n関連資料\nみんなで筋トレ(今からはじめる!からだメンテナンス)\n運動を習慣に"
     },
     {
+      "id": "3fddc70776df03b87ad65da5b1b6892b@edogawa-events.local",
+      "title": "フードドライブ",
+      "category": "区内文化",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-08",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "篠崎文化プラザ",
+      "address": "東京都江戸川区篠崎町7丁目20番19号",
+      "latitude": 35.705451,
+      "longitude": 139.902921,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_5d49f431",
+      "image_url": "https://www.shinozaki-bunkaplaza.com/img/pc/information/detail/main-visual.png",
+      "details_url": "https://www.shinozaki-bunkaplaza.com/event/detail2110",
+      "source": "しのざき文化プラザ",
+      "source_urls": [
+        "https://www.shinozaki-bunkaplaza.com/event/detail2110"
+      ],
+      "priority": 2,
+      "description": "フードドライブ | イベント情報 | 江戸川区 篠崎駅直結 複合施設 図書館 カフェ「しのざき文化プラザ」 HOME イベント情報 フードドライブ その他 2027年1月8日 フードドライブ ご家庭や企業で余っている食品をお持ちください。食料が必要な方への支援事業に活用します。 開催時間 14:00~15:30 記事をSNSで共有 一覧へ戻る 次の記事へ 前のページ 次のページ 一覧へ戻る"
+    },
+    {
       "id": "b3ad2c59b5c05b7fcce5c0818ef7a59e@edogawa-events.local",
       "title": "六人廻し トリネタを研鑽する会",
       "category": "区公式",
@@ -4181,33 +3909,6 @@
       ],
       "priority": 2,
       "description": "更新日:2026年12月4日\n六人廻し トリネタを研鑽する会\n落語芸術協会所属の若手6人による会です。6人のうち2人ずつ出演します。\nぜひご来館いただき、落語と講談をお楽しみください。\n開催日時\n2027年1月8日(金曜日)14時00分から15時30分\n2027年1月22日(金曜日)14時00分から15時30分\n開場は開演の30分前です。\n申し込み\n必要\n申し込み期間\n12月16日(水曜日)13時30分からひらい圓藏亭で電話受付開始\n申し込み方法\nひらい圓藏亭に電話で申込み\n場所\nひらい圓藏亭\n住所\n江戸川区平井3丁目21番24号\n定員\n30名\n出演者(講師)\n8日(金曜日):春風亭橋蔵、瀧川鯉舟\n22日(金曜日):神田紅純、春風亭昇市\n費用\n有料\n1,000円\n問合せ\nひらい圓藏亭\n電話:03-5626-3242(月曜休館、ただし祝休日の場合は開館)\n13時30分から17時まで\n協力\nひらい圓藏亭"
-    },
-    {
-      "id": "2375335ef62b0db539063cef31233583@edogawa-events.local",
-      "title": "メジャーリーグ選手会公認ボードゲーム大会",
-      "category": "まいぷれ",
-      "start_date": "2027-01-08",
-      "end_date": "2027-01-08",
-      "start_time": "16:00",
-      "end_time": "18:00",
-      "all_day": false,
-      "timezone": "Asia/Tokyo",
-      "venue": "ひげぞーのもぐもぐカフェ",
-      "address": "東京都江戸川区南葛西4-9-9",
-      "latitude": 35.650677,
-      "longitude": 139.872925,
-      "map_ready": true,
-      "multi_venue": false,
-      "coordinate_quality": "geocoded_GSI",
-      "place_id": null,
-      "image_url": "http://img2.mypl.net/image.php?id=364475&p=bti&s=1000_1000&op=",
-      "details_url": "https://edogawa.mypl.net/event/00000480549/",
-      "source": "江戸川まいぷれ",
-      "source_urls": [
-        "https://edogawa.mypl.net/event/00000480549/"
-      ],
-      "priority": 9,
-      "description": "メジャーリーグ選手会公認ボードゲーム大会\nシェア\nmypl_edogawa\n掲載ご希望の方はこちら\nメジャーリーグ選手会公認ボードゲーム大会\nMLB(メジャーリーグベースボール)選手会公認の放課後プログラム STEM LEAGUEが葛西でも開講!\n野球のボードゲームを通じて、世界中の子どもたちと交流できる機会につなげる!\n葛西での体験会に複数回参加すると、2027年1月29日の関東大会への出場権が得られ、そこで好成績を収めると、豪華な特典があります。\n都内インターナショナルスクールでしか体験できないイベントが葛西で参加できます!\n大会参加資格は10歳から中学3年生ですが、体験会には高校生も大人も参加できます。是非ご参加ください!\nカテゴリ\nゲームイベント\n開催日\n2026年11月20日(金), 12月4日(金), 12月18日(金), 2027年1月8日(金), 1月22日(金)\n16:00~18:00\n開催場所\nひげぞーのもぐもぐカフェ\n東京都江戸川区南葛西4-9-9 総合レクリエーション公園フラワーガーデン\n【バスをご利用の場合(一番おすすめ)】\n都営バス:「総合レクリエーション公園前」バス停から徒歩約2分\n東京メトロ東西線「葛西駅」から、都バス(葛西25系統など)に乗車し「総合レクリエーション公園前」で下車\n【徒歩をご利用の場合】\n東京メトロ東西線「葛西駅」(地下鉄博物館口2 または 南口)から徒歩約19分\nJR京葉線「葛西臨海公園駅」(東口)から徒歩約21分(または駅からバス)\n料金\n初回無料(ワンドリンク制)\n*参加者全員にTOPPS MLBカード贈呈\nイベントの公式URL(PC)\nhttps://online-afterschool.org/info/6606633\nホームページ\nhttps://www.instagram.com/p/De7_Kety_un/\n定員\n10名\nお問い合わせ先\nひげぞーのもぐもぐカフェ\nTEL:0367686030\nnakazawa.r@shirohige.clinic"
     },
     {
       "id": "89d9acb0b8b2a598863e517bdc4f7bda@edogawa-events.local",
@@ -4339,7 +4040,8 @@
       "details_url": "https://www.city.edogawa.tokyo.jp/event/270109rakugo.html",
       "source": "江戸川区公式イベントカレンダー",
       "source_urls": [
-        "https://www.city.edogawa.tokyo.jp/event/270109rakugo.html"
+        "https://www.city.edogawa.tokyo.jp/event/270109rakugo.html",
+        "https://www.shinozaki-bunkaplaza.com/event/detail2113"
       ],
       "priority": 1,
       "description": "更新日:2026年12月4日\nしのプラ亭落語会\nしのプラ亭落語会\n社会人落語会で楽しいひとときをお過ごしください。\nどなたでもご参加いただけます。\n開催日時\n2027年1月9日(土曜日)13時30分から15時30分\n申し込み\n必要\n申し込み期間\n2026年12月16日(水曜日)14時から\n申し込み方法\n申込フォームまたは電話で\n申し込む\n場所\n篠崎文化プラザ\n住所\n江戸川区篠崎町7丁目20番9号\n定員\n90人(申込順)\n出演者(講師)\n三崎家桜の輔 ほか\n費用\n無料\n問合せ\nしのざき文化プラザ\n電話:03-3676-9071\n主催\n篠崎文化プラザ"
@@ -4447,9 +4149,10 @@
       "details_url": "https://www.city.edogawa.tokyo.jp/event/26art.html",
       "source": "江戸川区公式イベントカレンダー",
       "source_urls": [
-        "https://www.city.edogawa.tokyo.jp/event/26art.html"
+        "https://www.city.edogawa.tokyo.jp/event/26art.html",
+        "https://www.shinozaki-bunkaplaza.com/event/detail2105"
       ],
-      "priority": 9,
+      "priority": 2,
       "description": "更新日:2026年11月12日\n西洋美術史への扉\n西洋美術史への扉 連続講座です。\n全5回の講座になります。\nぜひ、お気軽にご参加ください。\n開催日時\n2026年12月12日(土曜日)14時00分から15時15分\n2027年1月9日(土曜日)17時00分から18時15分\n2027年1月23日(土曜日)14時00分から15時15分\n2027年2月13日(土曜日)14時00分から15時15分\n2027年3月6日(土曜日)14時00分から15時15分\n申し込み\n必要\n申し込み方法\n申込フォームまたは窓口で受け付け\n申し込む\n場所\nしのざき文化プラザ\n住所\n江戸川区篠崎町7丁目20番9号\n定員\n24人(申込順)\n出演者(講師)\n長谷川浩一(美術史研究家)\n費用\n有料\n10,000円\n問合せ\nしのざき文化プラザ\n電話:03-3676-9071\n主催\nしのざき文化プラザ"
     },
     {
@@ -4613,6 +4316,33 @@
       ],
       "priority": 1,
       "description": "更新日:2026年11月15日\n男性限定 初めてのリズム運動教室(南小岩コミュニティ会館)\nリズム運動は、マンボやジルバといった社交ダンスのステップを基本とした軽運動です。\n男女ともに長く楽しめて、くすのきクラブなどで親しまれています。\nこの教室は、男性を対象にしたやさしい内容となっており、まずは相手と組まずに基本のステップから学ぶことができます。\n音楽に合わせて体を動かす楽しさを体感してください。\n開催日時\n2027年1月10日(日曜日)\n2027年1月17日(日曜日)\n2027年1月24日(日曜日)\n2027年1月31日(日曜日)\n2027年2月7日(日曜日)\n2027年2月14日(日曜日)\n2027年2月21日(日曜日)\n2027年2月28日(日曜日)\n2027年3月7日(日曜日)\n2027年3月21日(日曜日)\n時間:13時~15時\n3月14日を除く毎週日曜日 10回コース\n申し込み\n必要\n申し込み期間\n2026年11月16日(月曜日)から2027年3月20日(土曜日)\n申し込み方法\n申込フォームまたは電話で\n福祉推進課生きがい係 電話:03-5662-0039\n申し込む\n場所\n南小岩コミュニティ会館 集会室1・2\n住所\n江戸川区南小岩7丁目17番10号\nホームページ\n男性限定 初めてのリズム運動教室\n対象\n区内在住の60歳以上の男性でリズム運動未経験の方\n(令和10年4月1日までに60歳になる方を含みます)\n定員\n30人\n費用\n無料\n問合せ\n福祉推進課生きがい係 電話:03-5662-0039\n主催\n江戸川区\n関連資料\nリズム運動の概要\n関連リンク\nリズム運動体験教室 参加者募集中!"
+    },
+    {
+      "id": "959f20c2fdd312c11fb3d638219bc03e@edogawa-events.local",
+      "title": "新春お箏の調べ",
+      "category": "区内文化",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "start_time": "13:00",
+      "end_time": "14:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "篠崎文化プラザ",
+      "address": "東京都江戸川区篠崎町7丁目20番19号",
+      "latitude": 35.705451,
+      "longitude": 139.902921,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_5d49f431",
+      "image_url": "https://www.shinozaki-bunkaplaza.com/img/pc/information/detail/main-visual.png",
+      "details_url": "https://www.shinozaki-bunkaplaza.com/event/detail2111",
+      "source": "しのざき文化プラザ",
+      "source_urls": [
+        "https://www.shinozaki-bunkaplaza.com/event/detail2111"
+      ],
+      "priority": 2,
+      "description": "新春お箏の調べ | イベント情報 | 江戸川区 篠崎駅直結 複合施設 図書館 カフェ「しのざき文化プラザ」 HOME イベント情報 新春お箏の調べ その他 2027年1月10日 新春お箏の調べ 観覧無料・予約不要。小さなお子様からお楽しみいただけます。 優雅なお箏の音色で新年をお祝いしましょう。 日時:1月10日(日)13:00~14:00 場所:篠崎文化プラザ 1階ロビー 出演:華琴会 1月10日(日)新春箏の調べ チラシ.pdf 記事をSNSで共有 一覧へ戻る 次の記事へ 前のページ 次のページ 一覧へ戻る"
     },
     {
       "id": "d76623f0977723ef09f079fa1cfc3fce@edogawa-events.local",
@@ -5644,6 +5374,33 @@
       "description": "更新日:2026年10月1日\n総合相談会~生きるのに悩んでいる、あなたへ~\n生活上のさまざまな相談に弁護士・ハローワーク職員・保健師などの各分野の専門家が応じます。\n開催日時\n2027年1月15日(金曜日)\n申し込み\n不要\n場所\n小岩健康サポートセンター\n住所\n江戸川区東小岩三丁目23番3号\n内容\n「借金が返せない」「仕事が見つからない」「誰にも相談できない」「眠れない」「生活が苦しい」「生きるのがつらい」など悩みや不安を、最近お持ちではありませんか?大切ないのちを守る、生きる支援として、「総合相談会」を実施しております。弁護士、ハローワーク、保健師などの専門家によるワンストップの無料相談会です。\n費用\n無料\n問合せ\nいのちの支援係 電話:03-5661-2478\n主催\n江戸川区"
     },
     {
+      "id": "8110c010e6c35d6bca01288e66c6ed4c@edogawa-events.local",
+      "title": "ともだちつくろう!(松島コミュニティ会館)",
+      "category": "区公式",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "start_time": null,
+      "end_time": null,
+      "all_day": true,
+      "timezone": "Asia/Tokyo",
+      "venue": "松島コミュニティ会館キッズルーム",
+      "address": "江戸川区松島4丁目25番6号",
+      "latitude": 35.711252,
+      "longitude": 139.858227,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_03b133f5",
+      "image_url": "https://www.city.edogawa.tokyo.jp/images/48659/r8-789tomodachi.jpg",
+      "details_url": "https://www.city.edogawa.tokyo.jp/event/c_matsushima.html",
+      "source": "江戸川区公式イベントカレンダー",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/event/c_matsushima.html"
+      ],
+      "priority": 9,
+      "description": "更新日:2026年12月19日\nともだちつくろう!(松島コミュニティ会館)\n毎月第3金曜日に、キッズルームでイベントを開催しています!\nみんなで楽しくあそんで、おともだちの輪を広げてみませんか?\n開催日時\n2027年1月15日(金曜日)10時30分から\n2027年2月19日(金曜日)10時30分から\n2027年3月19日(金曜日)10時30分から\n(注)開催日は、毎月第3金曜日です。\n申し込み\n不要\n場所\n松島コミュニティ会館キッズルーム\n住所\n江戸川区松島4丁目25番6号\n内容\n手あそび・えほんの読み聞かせなど\n対象\n3歳以下のお子さまと保護者の方\n費用\n無料\n問合せ\n松島コミュニティ会館\n電話:03-3655-5070\n主催\n松島コミュニティ会館\n関連リンク\n松島コミュニティ会館"
+    },
+    {
       "id": "cc45b36a33a28c33a7e56600b5d3feca@edogawa-events.local",
       "title": "小岩健康サポートセンター 駐車場で大型プラスチックボックス臨時回収を行います。",
       "category": "区公式",
@@ -6129,6 +5886,33 @@
       ],
       "priority": 1,
       "description": "更新日:2026年12月15日\n「オリジナルシューティングゲーム」をつくろう\n「当たり判定」のしくみを学びながら、シューティングゲームを作ります。\n考える→試す→直すを繰り返しながら自分だけのゲームを作ってみましょう。\n開催日時\n2027年1月17日(日曜日)10時00分から12時30分\n申し込み\n必要\n申し込み方法などくわしくは、下記リンク先「事前申し込みの講座の応募方法」をご覧ください。\n申し込み期間\n2026年12月11日(金曜日)から2027年1月5日(火曜日)\n上記期間はウェブサイトのしめきりです。\n往復はがきでのお申し込みはウェブサイトのしめきり前日までに子ども未来館に着くようにご投函ください。\n場所\n子ども未来館\n住所\n江戸川区篠崎町三丁目12番10号\n内容\n小学校1年生から3年生まで\n対象\n小学校1年生から3年生まで\n定員\n20人(抽選)\n出演者(講師)\nとうきょうとこどもクリエィティブラボ\n費用\n無料\n問合せ\n子ども未来館(電話)03-5243-4011\n主催\n子ども未来館\n関連資料\nアカデミー通信1月号(PDF:4,944KB)\n関連リンク\n事前申し込みの講座の応募方法"
+    },
+    {
+      "id": "d7c72ce763bb57cd8ac7dbc648e3a3a6@edogawa-events.local",
+      "title": "フードドライブ",
+      "category": "区内文化",
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "start_time": "10:00",
+      "end_time": "15:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "篠崎文化プラザ",
+      "address": "東京都江戸川区篠崎町7丁目20番19号",
+      "latitude": 35.705451,
+      "longitude": 139.902921,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_5d49f431",
+      "image_url": "https://www.shinozaki-bunkaplaza.com/img/pc/information/detail/main-visual.png",
+      "details_url": "https://www.shinozaki-bunkaplaza.com/event/detail2114",
+      "source": "しのざき文化プラザ",
+      "source_urls": [
+        "https://www.shinozaki-bunkaplaza.com/event/detail2114"
+      ],
+      "priority": 2,
+      "description": "フードドライブ | イベント情報 | 江戸川区 篠崎駅直結 複合施設 図書館 カフェ「しのざき文化プラザ」 HOME イベント情報 フードドライブ その他 2027年1月17日 フードドライブ ご家庭や企業で余っている食品をお持ちください。食料が必要な方への支援事業に活用します。 開催時間 10:00~15:00 記事をSNSで共有 一覧へ戻る 次の記事へ 前のページ 次のページ 一覧へ戻る"
     },
     {
       "id": "c2ef663bf2eee9030189232998ff1003@edogawa-events.local",
@@ -6808,33 +6592,6 @@
       "description": "更新日:2026年12月4日\n六人廻し トリネタを研鑽する会\n落語芸術協会所属の若手6人による会です。6人のうち2人ずつ出演します。\nぜひご来館いただき、落語と講談をお楽しみください。\n開催日時\n2027年1月8日(金曜日)14時00分から15時30分\n2027年1月22日(金曜日)14時00分から15時30分\n開場は開演の30分前です。\n申し込み\n必要\n申し込み期間\n12月16日(水曜日)13時30分からひらい圓藏亭で電話受付開始\n申し込み方法\nひらい圓藏亭に電話で申込み\n場所\nひらい圓藏亭\n住所\n江戸川区平井3丁目21番24号\n定員\n30名\n出演者(講師)\n8日(金曜日):春風亭橋蔵、瀧川鯉舟\n22日(金曜日):神田紅純、春風亭昇市\n費用\n有料\n1,000円\n問合せ\nひらい圓藏亭\n電話:03-5626-3242(月曜休館、ただし祝休日の場合は開館)\n13時30分から17時まで\n協力\nひらい圓藏亭"
     },
     {
-      "id": "5345fef113b23fbbb6cf02e544a14bc3@edogawa-events.local",
-      "title": "メジャーリーグ選手会公認ボードゲーム大会",
-      "category": "まいぷれ",
-      "start_date": "2027-01-22",
-      "end_date": "2027-01-22",
-      "start_time": "16:00",
-      "end_time": "18:00",
-      "all_day": false,
-      "timezone": "Asia/Tokyo",
-      "venue": "ひげぞーのもぐもぐカフェ",
-      "address": "東京都江戸川区南葛西4-9-9",
-      "latitude": 35.650677,
-      "longitude": 139.872925,
-      "map_ready": true,
-      "multi_venue": false,
-      "coordinate_quality": "geocoded_GSI",
-      "place_id": null,
-      "image_url": "http://img2.mypl.net/image.php?id=364475&p=bti&s=1000_1000&op=",
-      "details_url": "https://edogawa.mypl.net/event/00000480549/",
-      "source": "江戸川まいぷれ",
-      "source_urls": [
-        "https://edogawa.mypl.net/event/00000480549/"
-      ],
-      "priority": 9,
-      "description": "メジャーリーグ選手会公認ボードゲーム大会\nシェア\nmypl_edogawa\n掲載ご希望の方はこちら\nメジャーリーグ選手会公認ボードゲーム大会\nMLB(メジャーリーグベースボール)選手会公認の放課後プログラム STEM LEAGUEが葛西でも開講!\n野球のボードゲームを通じて、世界中の子どもたちと交流できる機会につなげる!\n葛西での体験会に複数回参加すると、2027年1月29日の関東大会への出場権が得られ、そこで好成績を収めると、豪華な特典があります。\n都内インターナショナルスクールでしか体験できないイベントが葛西で参加できます!\n大会参加資格は10歳から中学3年生ですが、体験会には高校生も大人も参加できます。是非ご参加ください!\nカテゴリ\nゲームイベント\n開催日\n2026年11月20日(金), 12月4日(金), 12月18日(金), 2027年1月8日(金), 1月22日(金)\n16:00~18:00\n開催場所\nひげぞーのもぐもぐカフェ\n東京都江戸川区南葛西4-9-9 総合レクリエーション公園フラワーガーデン\n【バスをご利用の場合(一番おすすめ)】\n都営バス:「総合レクリエーション公園前」バス停から徒歩約2分\n東京メトロ東西線「葛西駅」から、都バス(葛西25系統など)に乗車し「総合レクリエーション公園前」で下車\n【徒歩をご利用の場合】\n東京メトロ東西線「葛西駅」(地下鉄博物館口2 または 南口)から徒歩約19分\nJR京葉線「葛西臨海公園駅」(東口)から徒歩約21分(または駅からバス)\n料金\n初回無料(ワンドリンク制)\n*参加者全員にTOPPS MLBカード贈呈\nイベントの公式URL(PC)\nhttps://online-afterschool.org/info/6606633\nホームページ\nhttps://www.instagram.com/p/De7_Kety_un/\n定員\n10名\nお問い合わせ先\nひげぞーのもぐもぐカフェ\nTEL:0367686030\nnakazawa.r@shirohige.clinic"
-    },
-    {
       "id": "5442d68fa5b6dab8bd6f6d1666734e4d@edogawa-events.local",
       "title": "五代目円楽一門会若手落語会",
       "category": "区公式",
@@ -7052,6 +6809,34 @@
       "description": "更新日:2026年12月1日\n精神保健福祉施設でボランティアしませんか\n障害に関するセミナー、ボランティア希望者と施設のマッチングを行います。\n(注)セミナーのみの参加も可。\n開催日時\n2027年1月23日(土曜日)14時00分から16時00分\n申し込み\n必要\n申し込み方法\n1月15日(金曜日)までに電話で\n地域活動支援センターこいわ 電話:03-5655-9100\n場所\nタワーホール船堀402会議室\n住所\n江戸川区船堀4丁目1番1号\n定員\n25人(申込順)\n費用\n無料\n問合せ\n地域活動支援センターこいわ 電話:03-5655-9100\n月曜日・水曜日・金曜日・土曜日:10時~17時\n火曜日:12時~17時(祝日、年末年始を除く)\n主催\n地域活動支援センターこいわ\n地域活動支援センターえどがわ\n協力\n江戸川区内地域活動支援センター1型\n関連リンク\n地域活動支援センターこいわ"
     },
     {
+      "id": "bd62dac15e3d86c1fd24f196afaf82d9@edogawa-events.local",
+      "title": "西洋美術史への扉",
+      "category": "区公式",
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "start_time": "14:00",
+      "end_time": "15:15",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "しのざき文化プラザ",
+      "address": "江戸川区篠崎町7丁目20番9号",
+      "latitude": 35.705451,
+      "longitude": 139.902921,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_5d49f431",
+      "image_url": "https://www.city.edogawa.tokyo.jp/images/75186/shinozaki_p_1.jpg",
+      "details_url": "https://www.city.edogawa.tokyo.jp/event/26art.html",
+      "source": "江戸川区公式イベントカレンダー",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/event/26art.html",
+        "https://www.shinozaki-bunkaplaza.com/event/detail2105"
+      ],
+      "priority": 2,
+      "description": "更新日:2026年11月12日\n西洋美術史への扉\n西洋美術史への扉 連続講座です。\n全5回の講座になります。\nぜひ、お気軽にご参加ください。\n開催日時\n2026年12月12日(土曜日)14時00分から15時15分\n2027年1月9日(土曜日)17時00分から18時15分\n2027年1月23日(土曜日)14時00分から15時15分\n2027年2月13日(土曜日)14時00分から15時15分\n2027年3月6日(土曜日)14時00分から15時15分\n申し込み\n必要\n申し込み方法\n申込フォームまたは窓口で受け付け\n申し込む\n場所\nしのざき文化プラザ\n住所\n江戸川区篠崎町7丁目20番9号\n定員\n24人(申込順)\n出演者(講師)\n長谷川浩一(美術史研究家)\n費用\n有料\n10,000円\n問合せ\nしのざき文化プラザ\n電話:03-3676-9071\n主催\nしのざき文化プラザ"
+    },
+    {
       "id": "332fdfc76bceec77fa6e9f9dca21745f@edogawa-events.local",
       "title": "おはなし会合同スペシャル1",
       "category": "図書館",
@@ -7104,33 +6889,6 @@
       ],
       "priority": 3,
       "description": "対象:中学生以上 人数:30名 受付:12月20日(日)15:00から電話または窓口"
-    },
-    {
-      "id": "bd62dac15e3d86c1fd24f196afaf82d9@edogawa-events.local",
-      "title": "西洋美術史への扉",
-      "category": "区公式",
-      "start_date": "2027-01-23",
-      "end_date": "2027-01-23",
-      "start_time": "14:00",
-      "end_time": "15:15",
-      "all_day": false,
-      "timezone": "Asia/Tokyo",
-      "venue": "しのざき文化プラザ",
-      "address": "江戸川区篠崎町7丁目20番9号",
-      "latitude": 35.705451,
-      "longitude": 139.902921,
-      "map_ready": true,
-      "multi_venue": false,
-      "coordinate_quality": "edogawa_places_verified",
-      "place_id": "ep_5d49f431",
-      "image_url": "https://www.city.edogawa.tokyo.jp/images/75186/shinozaki_p_1.jpg",
-      "details_url": "https://www.city.edogawa.tokyo.jp/event/26art.html",
-      "source": "江戸川区公式イベントカレンダー",
-      "source_urls": [
-        "https://www.city.edogawa.tokyo.jp/event/26art.html"
-      ],
-      "priority": 9,
-      "description": "更新日:2026年11月12日\n西洋美術史への扉\n西洋美術史への扉 連続講座です。\n全5回の講座になります。\nぜひ、お気軽にご参加ください。\n開催日時\n2026年12月12日(土曜日)14時00分から15時15分\n2027年1月9日(土曜日)17時00分から18時15分\n2027年1月23日(土曜日)14時00分から15時15分\n2027年2月13日(土曜日)14時00分から15時15分\n2027年3月6日(土曜日)14時00分から15時15分\n申し込み\n必要\n申し込み方法\n申込フォームまたは窓口で受け付け\n申し込む\n場所\nしのざき文化プラザ\n住所\n江戸川区篠崎町7丁目20番9号\n定員\n24人(申込順)\n出演者(講師)\n長谷川浩一(美術史研究家)\n費用\n有料\n10,000円\n問合せ\nしのざき文化プラザ\n電話:03-3676-9071\n主催\nしのざき文化プラザ"
     },
     {
       "id": "1889103a6e6604a6c08217e83b75ca57@edogawa-events.local",
@@ -7378,6 +7136,33 @@
       "description": "更新日:2026年12月9日\n一之江抹香亭「苔玉づくり講座」\nケヤキやカエデなどの苔玉を作り、小さな緑の世界を楽しみませんか。\n開催日時\n2027年1月24日(日曜日)10時00分\n2027年1月24日(日曜日)13時30分\n申し込み\n必要\n申し込み期間\n2027年1月4日(月曜日)\n9時から\n申し込み方法\n電話で一之江抹香亭へ\n電話:03-3654-0095\n場所\n一之江抹香亭\n住所\n江戸川区一之江5丁目13番16号\n内容\nケヤキやカエデなどの苔玉を作り、小さな緑の世界を楽しみませんか。\n定員\n各10人(申込順)\n小学生以下は保護者同伴\n出演者(講師)\n玉木恭介<たまききょうすけ>(園芸研究家)\n費用\n有料\n1,000円\n問合せ\n一之江抹香亭、電話:03-3654-0095\n主催\n一之江抹香亭"
     },
     {
+      "id": "ca0b2caf46d06dfad16e6d7cdbe1eda1@edogawa-events.local",
+      "title": "2027年1月24日(日)韓国語オープンキャンパス",
+      "category": "区内文化",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "start_time": null,
+      "end_time": null,
+      "all_day": true,
+      "timezone": "Asia/Tokyo",
+      "venue": "篠崎文化プラザ",
+      "address": "東京都江戸川区篠崎町7丁目20番19号",
+      "latitude": 35.705451,
+      "longitude": 139.902921,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_5d49f431",
+      "image_url": "https://www.shinozaki-bunkaplaza.com/img/pc/information/detail/main-visual.png",
+      "details_url": "https://www.shinozaki-bunkaplaza.com/event/detail2125",
+      "source": "しのざき文化プラザ",
+      "source_urls": [
+        "https://www.shinozaki-bunkaplaza.com/event/detail2125"
+      ],
+      "priority": 2,
+      "description": "2027年1月24日(日)韓国語オープンキャンパス | イベント情報 | 江戸川区 篠崎駅直結 複合施設 図書館 カフェ「しのざき文化プラザ」 HOME イベント情報 2027年1月24日(日)韓国語オープンキャンパス 講座 2027年1月24日 2027年1月24日(日)韓国語オープンキャンパス 初めてでも気軽に参加できる体験講座を開催します! まずはオープンキャンパスで、金先生と一緒に韓国語を体験してみませんか? 講 師:金 ウノ(キムウノ)氏 日 時:1月24日(日)16:00~17:15 定 員:36名【予約申込先着順】 対 象:高校生(18歳)以上 持ち物:筆記用具 申 込:12月1日(火)13:00~窓口または申込フォームにて受付 ※ オープンキャンパス内容、定員数等は変更する場合がございます。 ※ 韓国語講座(通常回)は、(平日)木曜日の18:30開講を予定しております。 ▼韓国語オープンキャンパスチラシはこちら(PDF) 2027.1.24(日)韓国語オープンキャンパス.pdf 記事をSNSで共有 一覧へ戻る 次の記事へ 前のページ 次のページ 一覧へ戻る"
+    },
+    {
       "id": "f09da3292784effb16b7cb91cc9fadd0@edogawa-events.local",
       "title": "地下鉄博物館で広報活動",
       "category": "防犯・防災",
@@ -7395,7 +7180,7 @@
       "multi_venue": false,
       "coordinate_quality": "edogawa_places_verified",
       "place_id": "ep_c6d6b1fb",
-      "image_url": "https://www.tfd.metro.tokyo.lg.jp/content/000041800.jpg",
+      "image_url": "https://www.tfd.metro.tokyo.lg.jp/content/000054496.png",
       "details_url": "https://www.tfd.metro.tokyo.lg.jp/fs/kasai/index.html",
       "source": "AI告知文: 葛西消防署",
       "source_urls": [
@@ -7403,6 +7188,33 @@
       ],
       "priority": 3,
       "description": ""
+    },
+    {
+      "id": "374cbf799eec91710574c69f8421e62b@edogawa-events.local",
+      "title": "しのプラコンサート",
+      "category": "区内文化",
+      "start_date": "2027-01-25",
+      "end_date": "2027-01-25",
+      "start_time": "12:30",
+      "end_time": "13:30",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "篠崎文化プラザ",
+      "address": "東京都江戸川区篠崎町7丁目20番19号",
+      "latitude": 35.705451,
+      "longitude": 139.902921,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_5d49f431",
+      "image_url": "https://www.shinozaki-bunkaplaza.com/img/pc/information/detail/main-visual.png",
+      "details_url": "https://www.shinozaki-bunkaplaza.com/event/detail2115",
+      "source": "しのざき文化プラザ",
+      "source_urls": [
+        "https://www.shinozaki-bunkaplaza.com/event/detail2115"
+      ],
+      "priority": 2,
+      "description": "しのプラコンサート | イベント情報 | 江戸川区 篠崎駅直結 複合施設 図書館 カフェ「しのざき文化プラザ」 HOME イベント情報 しのプラコンサート その他 2027年1月25日 しのプラコンサート 日時:1月25日(月)12:30~13:30 会場:篠崎文化プラザ 3階ラウンジ 出演:芝沼美湖(ソプラノ)、深野理恵(ピアノ) 1月しのプラコンサート.pdf 記事をSNSで共有 一覧へ戻る 次の記事へ 前のページ 次のページ 一覧へ戻る"
     },
     {
       "id": "af056566ca07a84ab89fdd8a8f0f4149@edogawa-events.local",
@@ -7700,6 +7512,33 @@
       ],
       "priority": 1,
       "description": "更新日:2026年12月10日\nほっとワークえどがわ就職面接会\n就業場所が区内中心の求人事業所の人事担当者と直接面接・相談ができます。\n面接会は予約制となります。面接会への参加申し込みは、各ハローワークの職業相談窓口経由で船堀ワークプラザへお申し込みください。\n開催日時\n2027年1月29日(金曜日)13時30分から16時30分\n申し込み\n必要\n申し込み方法\n2027年1月8日(金曜日)9時から電話または窓口で\nハローワーク木場 船堀ワークプラザ 電話:03-5659-8609\n場所\n船堀コミュニティ会館 集会室1・2\n住所\n江戸川区船堀1丁目3番1号\n定員\n1事業所につき最大6~9名まで(申込順)\n費用\n無料\n問合せ\n船堀ワークプラザ 電話:03-5659-8609\n主催\nハローワーク木場"
+    },
+    {
+      "id": "980f30b124c1bf4562706749e4a407c7@edogawa-events.local",
+      "title": "東京ニューヨーク(入浴)寄席",
+      "category": "区公式",
+      "start_date": "2027-01-29",
+      "end_date": "2027-01-29",
+      "start_time": "14:00",
+      "end_time": "15:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "一心湯",
+      "address": "江戸川区松島四丁目9番8号",
+      "latitude": 35.713822,
+      "longitude": 139.85648,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_afc4bbab",
+      "image_url": "https://www.city.edogawa.tokyo.jp/images/76063/koudan_man.png",
+      "details_url": "https://www.city.edogawa.tokyo.jp/event/nyuyokuyose0129.html",
+      "source": "江戸川区公式イベントカレンダー",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/event/nyuyokuyose0129.html"
+      ],
+      "priority": 1,
+      "description": "更新日:2026年12月18日\n東京ニューヨーク(入浴)寄席\n区内公衆浴場で講談が楽しめる「東京ニューヨーク(入浴)寄席」を実施いたします。\n是非ご参加ください。\n開催日時\n2027年1月29日(金曜日)14時00分から15時00分\n申し込み\n必要\n申し込み期間\n2027年1月4日(月曜日)\nから受け付け開始。定員に達し次第受付終了\n申し込み方法\n電話で\n孝行係 電話:03-5662-0314\n場所\n一心湯\n住所\n江戸川区松島四丁目9番8号\n定員\n25人(申込順)\n出演者(講師)\n田辺鶴遊(たなべかくゆう)ほか\n費用\n無料\n問合せ\n福祉推進課孝行係\n電話:03-5662-0314\n共催\n江戸川区・東京都公衆浴場業生活衛生同業組合江戸川支部"
     },
     {
       "id": "900b462a203857b947b9681ca39cc1d5@edogawa-events.local",
@@ -8079,6 +7918,33 @@
       ],
       "priority": 1,
       "description": "更新日:2026年12月17日\n開運!お相撲さんと遊ぼう\n新春恒例!今年も新川さくら館にお相撲さんがやってきます!\n中村部屋の親方・力士を迎え、土俵入りや四股、迫力満点の取組など、相撲の魅力を間近で楽しめるパフォーマンスを披露します。\nまた、力士と一緒に相撲を体験できる「ちびっこ相撲体験」や、親方・力士と赤ちゃんの記念撮影会など、楽しい企画も盛りだくさん!ちゃんこ鍋の販売や開運和船もお楽しみいただけます。ご家族そろって、ぜひお越しください!\n開催日時\n2027年1月31日(日曜日)10時00分から15時00分\n【相撲パフォーマンス】\n午前の部:10時15分~10時35分\n午後の部:13時00分~13時20分\n【ちびっこ相撲体験(事前予約制)】\n10時45分~11時45分\n【赤ちゃん抱っこ撮影会(事前予約制)】\n13時30分~14時30分\n申し込み\n必要\nちびっこ相撲体験・赤ちゃん抱っこ撮影会は事前予約制となります。\n申し込み方法\nお電話または新川さくら館窓口にてお申し込みください。\n電話:03-3804-0314\n(注)ホームページからのお申し込みはできません。\n(注)当日受付はございません。事前予約された方のみご参加いただけます。\n(注)定員に達し次第、受付を終了します(キャンセル等により再開する場合があります)。\n場所\n新川さくら館\n住所\n江戸川区船堀7丁目15番12号\n内容\n【相撲パフォーマンス】\n土俵入りや四股、取組の実演など、力士ならではの迫力あるパフォーマンスをお楽しみください。\n親方・力士による解説やトークも予定しています。\n【ちびっこ相撲体験(事前予約制)】\n力士と一緒に押し相撲や四股、すり足などを体験してみよう!\n対象:4歳以上~小学6年生以下\n参加料:おひとり200円\n定員:100名程度\n【赤ちゃん抱っこ撮影会(事前予約制)】\n親方・力士が赤ちゃんを抱っこして記念撮影!親子での撮影もお楽しみいただけます。\n対象:生後6か月以上2歳未満\n参加料:1組200円\n定員:50組程度\n(注)撮影は時間の都合上、スタッフが代わりに行います。また、撮影に使用できる機器はスマートフォンのみとなります。一眼レフカメラなどでの撮影はお断りいたします。\nホームページ\n【公式】新川さくら館ホームページ\n費用\n有料\nちびっこ相撲体験・赤ちゃん抱っこ撮影会は有料となります。\n問合せ\n新川さくら館 電話:03-3804-0314\n主催\n新川さくら館\n協力\n中村部屋"
+    },
+    {
+      "id": "72e2cea84b456f4a3a4cd378cfdb649d@edogawa-events.local",
+      "title": "(日)『しのプラ市(マルシェ)』開催予定のお知らせ",
+      "category": "区内文化",
+      "start_date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "start_time": "10:00",
+      "end_time": "16:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "篠崎文化プラザ",
+      "address": "東京都江戸川区篠崎町7丁目20番19号",
+      "latitude": 35.705451,
+      "longitude": 139.902921,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_5d49f431",
+      "image_url": "https://www.shinozaki-bunkaplaza.com/img/pc/information/detail/main-visual.png",
+      "details_url": "https://www.shinozaki-bunkaplaza.com/event/detail2116",
+      "source": "しのざき文化プラザ",
+      "source_urls": [
+        "https://www.shinozaki-bunkaplaza.com/event/detail2116"
+      ],
+      "priority": 2,
+      "description": "1月31日(日)『しのプラ市(マルシェ)』開催予定のお知らせ | イベント情報 | 江戸川区 篠崎駅直結 複合施設 図書館 カフェ「しのざき文化プラザ」 HOME イベント情報 1月31日(日)『しのプラ市(マルシェ)』開催予定のお知らせ その他 2027年1月31日 1月31日(日)『しのプラ市(マルシェ)』開催予定のお知らせ 14thしのプラ市開催! 《江戸川区の魅力が盛りだくさん!》 これまで、江戸川区やその他の地域より、たくさんの皆さまにご来場いただき誠にありがとうございます。 ★しのプラ市は、江戸川区の「いいもの・いいこと・いい情報」を「見て・知って・体感できる」マーケット(マルシェ)です。区内のグルメや工芸品、友好都市の特産品が勢ぞろいいたします! ★開催日時:1月31日(日)10:00~16:00 ★開催会場:篠崎文化プラザ 1階ロビー ★チラシ:14thしのプラ市開催予告広告は コチラ(PDF) ぜひ、江戸川区、近隣地域また遠方のご家族の皆さまをお誘いいただき、マルシェをお楽しみください!! (出品予定:旬の朝採れ野菜、お休みの日のスイーツに適した食品、お子さまが楽しめるおもちゃ、午後のひとときに嬉しいおやつ、などなど) 🔶しのざき文化プラザアクセス🔶 ■都営新宿線「篠崎」駅西口直結・徒歩2分(※雨でも安心、駅の地下通路からご来場いただけます。) ■住所:東京都江戸川区篠崎7-20-19(※1・2階サミットストア篠崎ツインプレイス店) ■TEL:03-3676-9071 記事をSNSで共有 一覧へ戻る 次の記事へ 前のページ 次のページ 一覧へ戻る"
     },
     {
       "id": "30ab6922082cf60181b710be9f13f262@edogawa-events.local",
@@ -8569,6 +8435,33 @@
       "description": "更新日:2026年12月11日\n就職準備セミナー\n強みを見つけて自分らしい働き方を考えよう\n開催日時\n2027年2月5日(金曜日)13時30分から15時30分\n申し込み\n必要\n申し込み期間\n2027年1月4日(月曜日)から2027年1月29日(金曜日)\n申し込み方法\n申込フォームまたは電話\n生活就労支援係 電話:03-5662-0976\n申し込む\n場所\n船堀コミュニティ会館(集会室5)\n内容\n1.経験の振り返りから強みを見つける\n2.行動の癖・得意な動きを見つける\n3.自分らしい働き方を整理する\n定員\n10名(先着順)\n費用\n無料\n問合せ\n生活就労支援係 電話:03-5662-0976\n主催\n江戸川区"
     },
     {
+      "id": "6e7a7d3ea2adf9397f61127c5f883b59@edogawa-events.local",
+      "title": "フードドライブ",
+      "category": "区内文化",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-05",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "篠崎文化プラザ",
+      "address": "東京都江戸川区篠崎町7丁目20番19号",
+      "latitude": 35.705451,
+      "longitude": 139.902921,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_5d49f431",
+      "image_url": "https://www.shinozaki-bunkaplaza.com/img/pc/information/detail/main-visual.png",
+      "details_url": "https://www.shinozaki-bunkaplaza.com/event/detail2117",
+      "source": "しのざき文化プラザ",
+      "source_urls": [
+        "https://www.shinozaki-bunkaplaza.com/event/detail2117"
+      ],
+      "priority": 2,
+      "description": "フードドライブ | イベント情報 | 江戸川区 篠崎駅直結 複合施設 図書館 カフェ「しのざき文化プラザ」 HOME イベント情報 フードドライブ その他 2027年2月5日 フードドライブ ご家庭や企業で余っている食品をお持ちください。食料が必要な方への支援事業に活用します。 開催時間 14:00~15:30 記事をSNSで共有 一覧へ戻る 次の記事へ 前のページ 次のページ 一覧へ戻る"
+    },
+    {
       "id": "eedfe7a615717cd579551b057065a32b@edogawa-events.local",
       "title": "リズム運動体験教室(葛西区民館・土曜)",
       "category": "区公式",
@@ -8702,6 +8595,33 @@
       ],
       "priority": 4,
       "description": "NTT ジャパンラグビー リーグワン(キックオフ 14:30)。会場: スピアーズえどりくフィールド(江戸川区陸上競技場)"
+    },
+    {
+      "id": "d0e667f5178406ed3ddd5b8aa3dd38c5@edogawa-events.local",
+      "title": "第70回しのプラ亭落語会",
+      "category": "区内文化",
+      "start_date": "2027-02-07",
+      "end_date": "2027-02-07",
+      "start_time": "13:30",
+      "end_time": "15:30",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "篠崎文化プラザ",
+      "address": "東京都江戸川区篠崎町7丁目20番19号",
+      "latitude": 35.705451,
+      "longitude": 139.902921,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_5d49f431",
+      "image_url": "https://www.shinozaki-bunkaplaza.com/img/pc/information/detail/main-visual.png",
+      "details_url": "https://www.shinozaki-bunkaplaza.com/event/detail2118",
+      "source": "しのざき文化プラザ",
+      "source_urls": [
+        "https://www.shinozaki-bunkaplaza.com/event/detail2118"
+      ],
+      "priority": 2,
+      "description": "第70回しのプラ亭落語会 | イベント情報 | 江戸川区 篠崎駅直結 複合施設 図書館 カフェ「しのざき文化プラザ」 HOME イベント情報 第70回しのプラ亭落語会 その他 2027年2月7日 第70回しのプラ亭落語会 出演:三崎家桜の輔 ほか 日時:2月7日(日)13:30~15:30 費用:無料 定員:90名様(申込順) 会場:しのざき文化プラザ3階 講義室 申込:1月18日(月)14:00~電話または申込フォームにて受付 TEL 03-3676-9071 ※しのざき文化プラザ事務局まで 記事をSNSで共有 一覧へ戻る 次の記事へ 前のページ 次のページ 一覧へ戻る"
     },
     {
       "id": "763f9af8bf2b725f320a235a726941b9@edogawa-events.local",
@@ -8914,9 +8834,10 @@
       "details_url": "https://www.city.edogawa.tokyo.jp/event/26art.html",
       "source": "江戸川区公式イベントカレンダー",
       "source_urls": [
-        "https://www.city.edogawa.tokyo.jp/event/26art.html"
+        "https://www.city.edogawa.tokyo.jp/event/26art.html",
+        "https://www.shinozaki-bunkaplaza.com/event/detail2105"
       ],
-      "priority": 9,
+      "priority": 2,
       "description": "更新日:2026年11月12日\n西洋美術史への扉\n西洋美術史への扉 連続講座です。\n全5回の講座になります。\nぜひ、お気軽にご参加ください。\n開催日時\n2026年12月12日(土曜日)14時00分から15時15分\n2027年1月9日(土曜日)17時00分から18時15分\n2027年1月23日(土曜日)14時00分から15時15分\n2027年2月13日(土曜日)14時00分から15時15分\n2027年3月6日(土曜日)14時00分から15時15分\n申し込み\n必要\n申し込み方法\n申込フォームまたは窓口で受け付け\n申し込む\n場所\nしのざき文化プラザ\n住所\n江戸川区篠崎町7丁目20番9号\n定員\n24人(申込順)\n出演者(講師)\n長谷川浩一(美術史研究家)\n費用\n有料\n10,000円\n問合せ\nしのざき文化プラザ\n電話:03-3676-9071\n主催\nしのざき文化プラザ"
     },
     {
@@ -8999,6 +8920,33 @@
       ],
       "priority": 1,
       "description": "更新日:2026年10月20日\n一般社団法人江戸川ろう者協会 創立75周年記念大会\n区内の聴覚障害者の福祉向上を目的とする当協会の活動の一つとして、区民の皆さんと一緒に「創立75周年記念大会」を開催する。\n開催日時\n2027年2月14日(日曜日)\n【第一部】記念式典 12時00分~12時40分\n【第二部】アトラクション 13時00分~15時15分\n申し込み\n必要\n申し込み期間\n2026年11月2日(月曜日)から2027年2月4日(木曜日)\n申し込み方法\nFAX 03-6661-3002\n電子メール 75edo@edodeaf.com\n二次元コード 江戸川区後援催しもの情報12月号もしくは下記に掲載のチラシをご覧ください。\nWeb 下記申し込みページ\n申し込む\n場所\nタワーホール船堀5階 大ホール\n住所\n江戸川区船堀4丁目1番地1号\n内容\n【第一部】記念式典\n【第二部】アトラクション(手話ニュースキャスターのトークショー)\n定員\n500人\n出演者(講師)\nNHK手話ニュースキャスター\n那須英彰氏、小野寺善子氏、加藤小夜里氏\n費用\n有料\n3,500円(当日券4,000円)\n小学生以下無料(小学生以下は無料ですが、座席確保のため、お申込み手続きは必要です)\n問合せ\n一般社団法人江戸川ろう者協会\n・FAX 03-6661-3002\n・電話 03-6661-3004\nEメール\n75edo@edodeaf.com\n主催\n一般社団法人江戸川ろう者協会\n後援\n江戸川区、江戸川区社会福祉協議会、江戸川さんしょうがいフォーラム\n関連資料\n75周年記念大会チラシ(PDF:544KB)"
+    },
+    {
+      "id": "b4b8f83f875f36e3bd8bcfb26ea37ec9@edogawa-events.local",
+      "title": "朗読会「泥棒と若殿」山本周五郎作の人情時代劇",
+      "category": "区内文化",
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-14",
+      "start_time": "14:00",
+      "end_time": "15:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "篠崎文化プラザ",
+      "address": "東京都江戸川区篠崎町7丁目20番19号",
+      "latitude": 35.705451,
+      "longitude": 139.902921,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_5d49f431",
+      "image_url": "https://www.shinozaki-bunkaplaza.com/img/pc/information/detail/main-visual.png",
+      "details_url": "https://www.shinozaki-bunkaplaza.com/event/detail2119",
+      "source": "しのざき文化プラザ",
+      "source_urls": [
+        "https://www.shinozaki-bunkaplaza.com/event/detail2119"
+      ],
+      "priority": 2,
+      "description": "朗読会「泥棒と若殿」山本周五郎作の人情時代劇 | イベント情報 | 江戸川区 篠崎駅直結 複合施設 図書館 カフェ「しのざき文化プラザ」 HOME イベント情報 朗読会「泥棒と若殿」山本周五郎作の人情時代劇 その他 2027年2月14日 朗読会「泥棒と若殿」山本周五郎作の人情時代劇 出演:岡崎ちか子(朗読の森) 他 日時:2月14日(日)14:00~15:00 会場:しのざき文化プラザ 3階 講義室 費用:無料 定員:40名(申込順)※中学生以下保護者同伴 申込:1月20日(水)14:00~ 電話または申込フォームにて受付 TEL 03-3676-9071 ※しのざき文化プラザ事務局まで 記事をSNSで共有 一覧へ戻る 次の記事へ 前のページ 次のページ 一覧へ戻る"
     },
     {
       "id": "7696f1d5a4d7fb15bf88df9fc7461f0e@edogawa-events.local",
@@ -9242,18 +9190,99 @@
       ],
       "priority": 1,
       "description": "更新日:2026年4月27日\nBlue Sky Market~ミラクル×都立白鷺特別支援学校が船堀駅前で販売会をします~\nBlueSkyMarketは江戸川区と江戸川区就労支援ネットワークミラクル、都立白鷺特別支援学校による障害理解啓発事業です。障害のある方の手作り雑貨などの自主生産品の販売会を開催します。ぜひお気軽にお立ち寄りください。お待ちしております!(悪天候の場合は中止となります)\n開催日時\n2027年2月16日(火曜日)11時00分から14時00分\n申し込み\n不要\n場所\n船堀駅北口駅前広場\n内容\n白鷺特別支援学校(クッキー・パウンドケーキ・皮製品・陶器製品・ガラス製品など)\n江戸川区立みんなの家(レジン製品・バスボム・サシェ・シール)\nエスプリドゥ(調理パン・焼き菓子・雑貨など)\nトリコローレ(パラコードを使用したリース・キーホルダーなど)\n江東園ケアセンターつばきえぽっく(ポップコーン・ドリップパックコーヒー・アクセサリーなど)\n費用\n無料\n問合せ\n江戸川区就労支援ネットワークミラクル(未来×くる)\n(江戸川区立障害者就労支援センター)\n担当:橋本\n電話:03-5622-6050\n主催\n江戸川区"
+    },
+    {
+      "id": "924e12716334625904c28760c871452e@edogawa-events.local",
+      "title": "障害者施設でデコパージュ体験をしよう",
+      "category": "区公式",
+      "start_date": "2027-02-17",
+      "end_date": "2027-02-17",
+      "start_time": "10:00",
+      "end_time": "11:30",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "江戸川かもめ第一事業所",
+      "address": "東京都江戸川区中葛西2丁目8番1号",
+      "latitude": 35.672966,
+      "longitude": 139.872055,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "geocoded_GSI",
+      "place_id": null,
+      "image_url": "https://www.city.edogawa.tokyo.jp/images/74968/kamome.jpg",
+      "details_url": "https://www.city.edogawa.tokyo.jp/event/08kamome.html",
+      "source": "江戸川区公式イベントカレンダー",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/event/08kamome.html"
+      ],
+      "priority": 1,
+      "description": "更新日:2026年12月15日\n障害者施設でデコパージュ体験をしよう\n障害者施設「江戸川かもめ第一事業所」の利用者と一緒にデコパージュ体験をしませんか\n開催日時\n2027年2月17日(水曜日)10時00分から11時30分\n申し込み\n必要\n(注)応募者多数の場合は抽選となります。\n申し込み期間\n2026年12月15日(火曜日)から2027年1月15日(金曜日)\n申し込み方法\n申込フォームまたはお電話にてお申し込みください。\n電話番号:03-5662-1993(江戸川区役所障害者福祉課権利擁護係)\n時間:8時30分~17時(土曜日・日曜日・祝日は除く)\n申し込む\n場所\n江戸川かもめ第一事業所\n住所\n東京都江戸川区中葛西2丁目8番1号\n内容\nデコパージュ体験\n対象\n区内在住の方\n定員\n4名\n費用\n有料\n300円\n(注)料金のお支払いは当日、会場にて承ります。\n持ち物\n室内履き\n問合せ\n障害者福祉課権利擁護係\n電話:03-5662-1993(8時30分~17時・土曜日・日曜日・祝日は除く)\n主催\n江戸川区\n協力\n江戸川かもめ第一事業所\n関連資料\n障害者施設でデコパージュ体験をしよう(PDF:730KB)"
+    },
+    {
+      "id": "bbe11be5428c172c5bedd78bbb4f69b3@edogawa-events.local",
+      "title": "ミラクルマルシェ松島コミュニティ会館",
+      "category": "商店街・地域",
+      "start_date": "2027-02-17",
+      "end_date": "2027-02-17",
+      "start_time": "11:00",
+      "end_time": "14:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "松島コミュニティ会館",
+      "address": "江戸川区松島4-25-6",
+      "latitude": 35.711252,
+      "longitude": 139.858227,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_03b133f5",
+      "image_url": null,
+      "details_url": "https://www.city.edogawa.tokyo.jp/documents/39771/r8miracle_1.pdf",
+      "source": "AI資料: ミラクルマルシェ（障害者就労支援事業所の販売会）",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/documents/39771/r8miracle_1.pdf"
+      ],
+      "priority": 4,
+      "description": "味噌工房わくわく・ぐろーりーでいず"
+    },
+    {
+      "id": "82a845f9723ae47e877c3a2264eaa46e@edogawa-events.local",
+      "title": "リズム運動体験教室(船堀コミュニティ会館)",
+      "category": "区公式",
+      "start_date": "2027-02-17",
+      "end_date": "2027-02-17",
+      "start_time": "15:00",
+      "end_time": "16:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "船堀コミュニティ会館 集会室4",
+      "address": "江戸川区船堀1丁目3番1号",
+      "latitude": 35.686219,
+      "longitude": 139.862137,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_4a0f6eec",
+      "image_url": "https://www.city.edogawa.tokyo.jp/images/73237/img_5170.jpg",
+      "details_url": "https://www.city.edogawa.tokyo.jp/event/r8taiken4.html",
+      "source": "江戸川区公式イベントカレンダー",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/event/r8taiken4.html"
+      ],
+      "priority": 9,
+      "description": "更新日:2026年9月1日\nリズム運動体験教室(船堀コミュニティ会館)\n日々の生活の中で、健康に不安を感じることはありませんか。\n体験教室ではリズム運動はもちろん、準備運動で行うストレッチや脳トレも好評をいただいています。運動不足の解消にもなる「リズム運動」をこの機会にぜひ始めてみませんか。\nリズム運動とは、マンボやジルバといった社交ダンスのステップを基本とした江戸川区オリジナルの軽運動で、45年にわたって区内の高齢者に親しまれています。\n現在、区内200カ所で、7,000人以上の方が参加されています。\n開催日時\n2026年10月21日(水曜日)\n2026年11月18日(水曜日)\n2026年12月16日(水曜日)\n2027年1月20日(水曜日)\n2027年2月17日(水曜日)\n2027年3月17日(水曜日)\n時間:15時~16時\n申し込み\n必要\n申し込み方法\n参加希望日の前日までに、電話または申請フォームでお申し込みください。\n福祉推進課生きがい係 電話:03-5662-0039\n申し込む\n場所\n船堀コミュニティ会館 集会室4\n住所\n江戸川区船堀1丁目3番1号\nホームページ\nリズム運動体験教室\n対象\n区内在住のおおむね60歳以上で、リズム運動未経験の方\n定員\n30人(申込順)\n費用\n無料\n持ち物\n当日は運動ができる服装で、ヒールのない上履き及びお飲み物を持参しご参加ください。\n問合せ\n福祉推進課生きがい係 電話:03-5662-0039\n主催\n江戸川区\n関連リンク\nリズム運動の概要"
     }
   ],
   "map_summary": {
-    "total_events": 341,
-    "events_with_coordinates": 339,
+    "total_events": 342,
+    "events_with_coordinates": 340,
     "events_without_coordinates": 2
   },
   "source_status": {
     "app_version": "3.2.39",
     "mode": "live",
     "coverage_complete": false,
-    "generated_at": "2026-12-18T09:07:19.256403+09:00",
+    "generated_at": "2026-12-19T09:06:15.035311+09:00",
     "timezone": "Asia/Tokyo",
     "months_requested": 12,
     "scope": "江戸川区内の開催場所を確認できたイベントのみ",
@@ -9961,7 +9990,7 @@
             "site_label": "江戸川区公式",
             "type": 1,
             "http_status": 200,
-            "bytes": 56106,
+            "bytes": 56065,
             "error": null
           },
           {
@@ -9971,7 +10000,7 @@
             "site_label": "江戸川区公式",
             "type": 2,
             "http_status": 200,
-            "bytes": 74444,
+            "bytes": 74414,
             "error": null
           },
           {
@@ -10021,7 +10050,7 @@
             "site_label": "江戸川区公式",
             "type": 1,
             "http_status": 200,
-            "bytes": 59198,
+            "bytes": 59490,
             "error": null
           },
           {
@@ -10031,7 +10060,7 @@
             "site_label": "江戸川区公式",
             "type": 2,
             "http_status": 200,
-            "bytes": 76399,
+            "bytes": 76336,
             "error": null
           },
           {
@@ -10081,7 +10110,7 @@
             "site_label": "江戸川区公式",
             "type": 1,
             "http_status": 200,
-            "bytes": 51082,
+            "bytes": 51358,
             "error": null
           },
           {
@@ -10091,7 +10120,7 @@
             "site_label": "江戸川区公式",
             "type": 2,
             "http_status": 200,
-            "bytes": 67440,
+            "bytes": 67352,
             "error": null
           },
           {
@@ -10141,7 +10170,7 @@
             "site_label": "江戸川区公式",
             "type": 1,
             "http_status": 200,
-            "bytes": 44555,
+            "bytes": 44831,
             "error": null
           },
           {
@@ -10151,7 +10180,7 @@
             "site_label": "江戸川区公式",
             "type": 2,
             "http_status": 200,
-            "bytes": 57346,
+            "bytes": 57600,
             "error": null
           },
           {
@@ -10677,19 +10706,19 @@
         ],
         "candidate_urls": 207,
         "detail_success": 206,
-        "accepted": 220,
+        "accepted": 215,
         "rejected": {
           "location_unverified": 18,
           "outside_address": 1,
           "address_conflicts_or_incomplete": 4
         },
         "calendar_view_links": 0,
-        "list_view_links": 923,
+        "list_view_links": 924,
         "calendar_months_successful": 12,
         "calendar_months_requested": 12,
-        "day_detail_pages_requested": 211,
-        "day_detail_pages_success": 211,
-        "day_detail_event_links": 1004,
+        "day_detail_pages_requested": 210,
+        "day_detail_pages_success": 210,
+        "day_detail_event_links": 993,
         "day_detail_page_failures": 0,
         "day_detail_coverage_ratio": 1.0,
         "site_coverage": {
@@ -10710,7 +10739,7 @@
           }
         },
         "detail_failed": 1,
-        "previous_accepted": 225,
+        "previous_accepted": 220,
         "diagnosis": {
           "verdict": "ok",
           "reason": "",
@@ -10787,17 +10816,17 @@
         "name": "江戸川区イベントカレンダーCSV",
         "url": "https://www.city.edogawa.tokyo.jp/shared/system/event_csv/event_info.csv",
         "http_status": 200,
-        "bytes": 424853,
+        "bytes": 425632,
         "error": null,
         "attempts": 1,
         "cache_hit": false,
         "status": "ok",
-        "candidate_rows": 401,
+        "candidate_rows": 402,
         "accepted": 32,
-        "detail_lookups": 274,
+        "detail_lookups": 280,
         "rejected": {
-          "past_event": 207,
-          "official_html_has_same_detail_url": 127,
+          "past_event": 212,
+          "official_html_has_same_detail_url": 122,
           "location_unverified:location_unverified": 13,
           "non_event_page": 8,
           "multi_day_performance_without_explicit_sessions": 2
@@ -10868,7 +10897,7 @@
           "start_time": "開始時間",
           "end_time": "終了時間"
         },
-        "suppressed_official_html_rows": 127,
+        "suppressed_official_html_rows": 122,
         "rejected_samples": {
           "past_event": [
             "1655cafe(葛西)",
@@ -10888,11 +10917,11 @@
           "top_rejections": [
             [
               "past_event",
-              207
+              212
             ],
             [
               "official_html_has_same_detail_url",
-              127
+              122
             ],
             [
               "location_unverified:location_unverified",
@@ -10923,7 +10952,7 @@
           {
             "url": "https://edogawa-bunkacenter.jp/calendar/2027/01/",
             "http_status": 200,
-            "bytes": 117531,
+            "bytes": 117563,
             "error": null,
             "attempts": 1,
             "cache_hit": false
@@ -11245,11 +11274,11 @@
         "api_pages": [
           {
             "http_status": 403,
-            "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.green-palace.jp/wp-json/tribe/events/v1/events?start_date=2026-12-18&end_date=2027-02-16&per_page=50&page=1"
+            "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.green-palace.jp/wp-json/tribe/events/v1/events?start_date=2026-12-19&end_date=2027-02-17&per_page=50&page=1"
           }
         ],
         "api_ok": false,
-        "previous_accepted": 3,
+        "previous_accepted": 2,
         "diagnosis": {
           "verdict": "ok",
           "reason": "",
@@ -11259,11 +11288,13 @@
       "しのざき文化プラザ": {
         "name": "しのざき文化プラザ",
         "url": "https://www.shinozaki-bunkaplaza.com/event",
-        "status": "fetch_failed",
-        "candidate_links": 0,
-        "detail_success": 0,
-        "accepted": 0,
-        "rejected": {},
+        "status": "ok",
+        "candidate_links": 26,
+        "detail_success": 23,
+        "accepted": 20,
+        "rejected": {
+          "past_event": 7
+        },
         "month_checks": [
           {
             "month": "2026-12",
@@ -11281,12 +11312,23 @@
             "error": null
           }
         ],
-        "previous_accepted": 21,
-        "regression_warning": true,
+        "rejected_samples": {
+          "past_event": [
+            "フードドライブ",
+            "クリスマス工作と紙芝居",
+            "第68回しのプラ亭落語会"
+          ]
+        },
+        "previous_accepted": 0,
         "diagnosis": {
-          "verdict": "communication_failed",
-          "reason": "fetch_failed",
-          "top_rejections": []
+          "verdict": "ok",
+          "reason": "",
+          "top_rejections": [
+            [
+              "past_event",
+              7
+            ]
+          ]
         }
       },
       "ひらい圓藏亭": {
@@ -11295,9 +11337,9 @@
         "status": "ok",
         "candidate_links": 20,
         "detail_success": 0,
-        "accepted": 20,
+        "accepted": 19,
         "rejected": {
-          "past_event": 10
+          "past_event": 11
         },
         "http": {
           "http_status": 200,
@@ -11317,7 +11359,7 @@
           "top_rejections": [
             [
               "past_event",
-              10
+              11
             ]
           ]
         }
@@ -11328,9 +11370,9 @@
         "status": "ok",
         "candidate_links": 12,
         "detail_success": 0,
-        "accepted": 16,
+        "accepted": 14,
         "rejected": {
-          "past_event": 3,
+          "past_event": 5,
           "no_event_date_or_weekly": 3
         },
         "http": {
@@ -11339,9 +11381,9 @@
         },
         "rejected_samples": {
           "past_event": [
+            "ひらけ!おはなしえほんランド",
             "筋膜リリースセルフケア",
-            "健康enjoyフラダンス教室",
-            "健康enjoyフラダンス教室"
+            "子育てママパパの縫い物ひろば"
           ],
           "no_event_date_or_weekly": [
             "ピックルボール一般公開",
@@ -11349,14 +11391,14 @@
             "みんなのブカツ in 文化スポーツプラザ"
           ]
         },
-        "previous_accepted": 14,
+        "previous_accepted": 16,
         "diagnosis": {
           "verdict": "ok",
           "reason": "",
           "top_rejections": [
             [
               "past_event",
-              3
+              5
             ],
             [
               "no_event_date_or_weekly",
@@ -11368,10 +11410,10 @@
       "タワーホール船堀・主催公演": {
         "name": "タワーホール船堀・主催公演",
         "url": "https://www.towerhall.jp/eventlist/",
-        "status": "zero_valid_events",
+        "status": "ok",
         "candidate_links": 5,
         "detail_success": 0,
-        "accepted": 0,
+        "accepted": 1,
         "rejected": {
           "ended": 4
         },
@@ -11388,16 +11430,15 @@
         },
         "previous_accepted": 0,
         "diagnosis": {
-          "verdict": "filtered_by_rules",
-          "reason": "候補5件が除外ルールで0件（最多: ended x4）",
+          "verdict": "ok",
+          "reason": "",
           "top_rejections": [
             [
               "ended",
               4
             ]
           ]
-        },
-        "unexpected_zero": true
+        }
       },
       "葛西海浜公園": {
         "name": "葛西海浜公園",
@@ -11463,12 +11504,12 @@
         "name": "葛西臨海公園",
         "url": "https://www.tokyo-park.or.jp/park/kasairinkai/news/index.html",
         "http_status": 200,
-        "bytes": 114134,
+        "bytes": 114530,
         "error": null,
         "attempts": 1,
         "cache_hit": false,
         "status": "ok",
-        "total_links": 275,
+        "total_links": 276,
         "same_site_links": 0,
         "candidate_links": 50,
         "detail_success": 50,
@@ -11479,7 +11520,7 @@
         },
         "feed_urls": [],
         "feed_candidates": 0,
-        "skipped_without_event_word": 222,
+        "skipped_without_event_word": 223,
         "skipped_samples": [
           "葛西臨海公園",
           "葛西臨海公園TOPへ戻る",
@@ -11616,7 +11657,7 @@
         "name": "魔法の文学館",
         "url": "https://kikismuseum.jp/category/event/",
         "http_status": 200,
-        "bytes": 75696,
+        "bytes": 75692,
         "error": null,
         "attempts": 1,
         "cache_hit": false,
@@ -11717,7 +11758,7 @@
         "detail_success": 6,
         "accepted": 6,
         "rejected": {
-          "members_only": 2
+          "members_only": 1
         },
         "feed_urls": [
           "https://www.towerhall.jp/events/feed/"
@@ -11736,7 +11777,6 @@
         "truncated_candidates": 0,
         "rejected_samples": {
           "members_only": [
-            "江戸川区退職教職員の会",
             "江戸川区退職教職員の会"
           ]
         },
@@ -11747,7 +11787,7 @@
           "top_rejections": [
             [
               "members_only",
-              2
+              1
             ]
           ]
         }
@@ -11837,7 +11877,7 @@
         "name": "江戸川レクリエーション公園",
         "url": "https://edogawa-recreation.com/event/",
         "http_status": 200,
-        "bytes": 49717,
+        "bytes": 49652,
         "error": null,
         "attempts": 1,
         "cache_hit": false,
@@ -11848,8 +11888,9 @@
         "detail_success": 13,
         "accepted": 1,
         "rejected": {
-          "date_without_year": 9,
-          "no_event_date": 3
+          "date_without_year": 8,
+          "no_event_date": 3,
+          "location_unverified": 1
         },
         "feed_urls": [],
         "feed_candidates": 0,
@@ -11868,6 +11909,9 @@
             "12/12(土)「クリスマス飾りを作ろう!」",
             "11/28(土)ノルディックスローウォーキング",
             "11/15(日)「樹木観察会」"
+          ],
+          "location_unverified": [
+            "(土)「サッカー・フットサル教室」"
           ]
         },
         "previous_accepted": 1,
@@ -11877,11 +11921,15 @@
           "top_rejections": [
             [
               "date_without_year",
-              9
+              8
             ],
             [
               "no_event_date",
               3
+            ],
+            [
+              "location_unverified",
+              1
             ]
           ]
         }
@@ -11955,23 +12003,23 @@
         "name": "江戸川まいぷれ",
         "url": "https://edogawa.mypl.net/event/",
         "http_status": 200,
-        "bytes": 67377,
+        "bytes": 66411,
         "error": null,
         "attempts": 1,
         "cache_hit": false,
         "status": "ok",
-        "total_links": 230,
+        "total_links": 225,
         "same_site_links": 0,
-        "candidate_links": 25,
-        "detail_success": 12,
-        "accepted": 12,
+        "candidate_links": 21,
+        "detail_success": 10,
+        "accepted": 8,
         "rejected": {
-          "no_event_date": 15,
+          "no_event_date": 13,
           "date_without_year": 1
         },
         "feed_urls": [],
         "feed_candidates": 0,
-        "skipped_without_event_word": 156,
+        "skipped_without_event_word": 155,
         "skipped_samples": [
           "居酒屋・ダイニングバー",
           "アジア・エスニック料理",
@@ -11983,25 +12031,25 @@
           "寿司(鮨)"
         ],
         "truncated_candidates": 0,
-        "detail_failed": 13,
+        "detail_failed": 11,
         "rejected_samples": {
           "no_event_date": [
             "パソコン関連・パソコン教室",
             "街のお店・施設",
-            "【特別展】東京メトロ東西線とJR線 相互直通運転60年のあゆみ展 東西線を走ったパープルライン"
+            "【25〜39歳】MBTIをきっかけに、話してみよう☕️ 小岩で恋活・婚活マッチングイベント"
           ],
           "date_without_year": [
             "子育てイベント|はぐ♡すまひろば"
           ]
         },
-        "previous_accepted": 11,
+        "previous_accepted": 12,
         "diagnosis": {
           "verdict": "ok",
           "reason": "",
           "top_rejections": [
             [
               "no_event_date",
-              15
+              13
             ],
             [
               "date_without_year",
@@ -12014,7 +12062,7 @@
         "name": "TRXフリーマーケット",
         "url": "https://trx.jp/",
         "http_status": 200,
-        "bytes": 65942,
+        "bytes": 66449,
         "error": null,
         "attempts": 1,
         "cache_hit": false,
@@ -12221,7 +12269,7 @@
         "name": "都立小岩高校",
         "url": "https://www.metro.ed.jp/koiwa-h/news/index.html",
         "http_status": 200,
-        "bytes": 29840,
+        "bytes": 29873,
         "error": null,
         "attempts": 1,
         "cache_hit": false,
@@ -12232,8 +12280,8 @@
         "detail_success": 77,
         "accepted": 1,
         "rejected": {
-          "date_without_year": 36,
-          "no_event_date": 40
+          "no_event_date": 40,
+          "date_without_year": 36
         },
         "feed_urls": [],
         "feed_candidates": 0,
@@ -12250,15 +12298,15 @@
         ],
         "truncated_candidates": 0,
         "rejected_samples": {
+          "no_event_date": [
+            "令和9年度入学者選抜 インターネットを活用した出願について",
+            "【生徒会】役員が文化祭売上金を寄付しました。",
+            "【大学教授による出張授業】日本画制作"
+          ],
           "date_without_year": [
             "イブニング見学会抽選結果",
             "【男子バスケットボール部】部活動見学会のお知らせ",
             "文化祭の御来場の御礼【10/6写真追加】"
-          ],
-          "no_event_date": [
-            "【生徒会】役員が文化祭売上金を寄付しました。",
-            "【大学教授による出張授業】日本画制作",
-            "第2学年 修学旅行"
           ]
         },
         "previous_accepted": 1,
@@ -12281,19 +12329,19 @@
         "name": "都立葛西南高校",
         "url": "https://www.metro.ed.jp/kasaiminami-h/news/index.html",
         "http_status": 200,
-        "bytes": 187391,
+        "bytes": 187630,
         "error": null,
         "attempts": 1,
         "cache_hit": false,
         "status": "ok",
-        "total_links": 766,
+        "total_links": 767,
         "same_site_links": 0,
-        "candidate_links": 714,
+        "candidate_links": 715,
         "detail_success": 250,
         "accepted": 2,
         "rejected": {
-          "date_without_year": 205,
-          "no_event_date": 42,
+          "date_without_year": 206,
+          "no_event_date": 41,
           "outside_facility_mention:日本科学未来館": 1
         },
         "feed_urls": [],
@@ -12309,12 +12357,12 @@
           "在校生・保護者の方へ",
           "卒業生の方へ"
         ],
-        "truncated_candidates": 464,
+        "truncated_candidates": 465,
         "rejected_samples": {
           "date_without_year": [
+            "【1学年】防災教室がありました",
             "【英語科】英検対策講座の様子1",
-            "【図書館】図書館講演会がありました",
-            "【1学年】球技大会がありました"
+            "【図書館】図書館講演会がありました"
           ],
           "no_event_date": [
             "個別学校見学(9~12月)について",
@@ -12332,11 +12380,11 @@
           "top_rejections": [
             [
               "date_without_year",
-              205
+              206
             ],
             [
               "no_event_date",
-              42
+              41
             ],
             [
               "outside_facility_mention:日本科学未来館",
@@ -12418,19 +12466,19 @@
         "name": "都立篠崎高校",
         "url": "https://www.metro.ed.jp/shinozaki-h/news/index.html",
         "http_status": 200,
-        "bytes": 128737,
+        "bytes": 129022,
         "error": null,
         "attempts": 1,
         "cache_hit": false,
         "status": "zero_valid_events",
-        "total_links": 509,
+        "total_links": 510,
         "same_site_links": 0,
-        "candidate_links": 458,
+        "candidate_links": 459,
         "detail_success": 250,
         "accepted": 0,
         "rejected": {
-          "no_event_date": 80,
-          "date_without_year": 168,
+          "date_without_year": 169,
+          "no_event_date": 79,
           "outside_facility_mention:東京都美術館": 2
         },
         "feed_urls": [],
@@ -12446,17 +12494,17 @@
           "在校生・保護者の方へ",
           "卒業生の方へ"
         ],
-        "truncated_candidates": 208,
+        "truncated_candidates": 209,
         "rejected_samples": {
+          "date_without_year": [
+            "令和9年度入学選抜における、インターネット出願について",
+            "創立50周年記念式典を挙行しました。【第一部】",
+            "【追記あり】1/9(土),16(土)個別相談会について"
+          ],
           "no_event_date": [
             "創立50周年記念品のご紹介",
             "創立50周年記念式典を挙行しました。【第二部】",
             "芸術鑑賞教室を実施しました。"
-          ],
-          "date_without_year": [
-            "創立50周年記念式典を挙行しました。【第一部】",
-            "1/9(土)個別相談会について",
-            "【終了しました】12/5(土)学校説明会を実施します!"
           ],
           "outside_facility_mention:東京都美術館": [
             "【美術部】全国総文祭 香川大会に参加してきました!",
@@ -12466,15 +12514,15 @@
         "previous_accepted": 0,
         "diagnosis": {
           "verdict": "filtered_by_rules",
-          "reason": "候補458件が除外ルールで0件（最多: date_without_year x168）",
+          "reason": "候補459件が除外ルールで0件（最多: date_without_year x169）",
           "top_rejections": [
             [
               "date_without_year",
-              168
+              169
             ],
             [
               "no_event_date",
-              80
+              79
             ],
             [
               "outside_facility_mention:東京都美術館",
@@ -12498,7 +12546,7 @@
         "rejected": {
           "past_event": 10
         },
-        "previous_accepted": 4,
+        "previous_accepted": 3,
         "diagnosis": {
           "verdict": "ok",
           "reason": "",
@@ -12514,7 +12562,7 @@
         "name": "アリオ葛西",
         "url": "https://kasai.ario.jp/event/",
         "http_status": 200,
-        "bytes": 95287,
+        "bytes": 95298,
         "error": null,
         "attempts": 1,
         "cache_hit": false,
@@ -12524,7 +12572,6 @@
         "accepted": 5,
         "rejected": {},
         "skipped_non_event": [
-          "8のつく日はnanacoポイント4倍! 8のつく日",
           "12月めちゃトク祭",
           "アリオ、グランツリー武蔵小杉、プライムツリー赤池、セブンパーク天美で5%戻ってく",
           "SDGsをたのしくまなべるサイト「みらいたうん」の今月のえほんが更新されたよ!",
@@ -12532,6 +12579,7 @@
           "第2・第4土曜日はおトクな請求時5%OFF!",
           "超Pay祭 paypayスクラッチくじ",
           "アリオ葛西限定企画!最大10%戻ってくるPayPayクーポン",
+          "8のつく日はnanacoポイント4倍! 8のつく日",
           "アリオ、グランツリー武蔵小杉、プライムツリー赤池、セブンパーク天美で「夜にお得!",
           "アリオ、グランツリー武蔵小杉、プライムツリー赤池、セブンパーク天美でお得な再来店",
           "特製「来福朱印」をお授け 熊本県山鹿市 彦嶽宮コラボ神社ご祈祷済みの「来福朱印」",
@@ -12565,10 +12613,12 @@
       },
       "クボタスピアーズ（区内イベント）": {
         "name": "クボタスピアーズ（区内イベント）",
-        "status": "ok",
+        "status": "zero_valid_events",
         "candidate_rows": 1,
-        "accepted": 1,
-        "rejected": {},
+        "accepted": 0,
+        "rejected": {
+          "past_event": 1
+        },
         "pages": [
           {
             "url": "https://www.kubota-spears.com/schedule/index.php",
@@ -12587,11 +12637,22 @@
             "cache_hit": false
           }
         ],
+        "rejected_samples": {
+          "past_event": [
+            "葛西警察署防犯イベント"
+          ]
+        },
         "previous_accepted": 1,
+        "regression_warning": true,
         "diagnosis": {
-          "verdict": "ok",
-          "reason": "",
-          "top_rejections": []
+          "verdict": "no_upcoming_or_duplicate",
+          "reason": "候補1件は過去開催・重複・日付なし等の正常な除外のみ",
+          "top_rejections": [
+            [
+              "past_event",
+              1
+            ]
+          ]
         }
       },
       "船堀シネパル（映画）": {
@@ -12643,16 +12704,17 @@
         "tier": "free_only",
         "accepted": 90,
         "rejected": {
-          "past_event": 231,
+          "past_event": 226,
           "regular_service": 2,
-          "date_too_far": 8,
+          "date_too_far": 7,
           "multi_venue_rejected": 1,
-          "evidence_not_in_text": 2,
           "location_unverified:location_unverified": 1,
-          "geocode_failed_or_out_of_bounds": 1
+          "evidence_not_in_text": 1,
+          "geocode_failed_or_out_of_bounds": 1,
+          "duplicate": 1
         },
-        "calls": 5,
-        "cache_hits": 66,
+        "calls": 8,
+        "cache_hits": 65,
         "skipped_budget": 0,
         "documents": [
           {
@@ -12760,9 +12822,9 @@
           {
             "source": "清新町 子育てひろば",
             "url": "https://www.city.edogawa.tokyo.jp/documents/7200/seishincho12.pdf",
-            "accepted": 10,
+            "accepted": 9,
             "rejected": {
-              "past_event": 7
+              "past_event": 8
             },
             "fetch": "ok",
             "cache": "hit",
@@ -12828,10 +12890,10 @@
           {
             "source": "ミラクルマルシェ（障害者就労支援事業所の販売会）",
             "url": "https://www.city.edogawa.tokyo.jp/documents/39771/r8miracle_1.pdf",
-            "accepted": 5,
+            "accepted": 6,
             "rejected": {
               "past_event": 32,
-              "date_too_far": 7
+              "date_too_far": 6
             },
             "fetch": "ok",
             "cache": "hit",
@@ -12856,8 +12918,8 @@
         "pages": [
           {
             "source": "江戸川陸上競技場",
-            "title": "アクセス・周辺多目的トイレ情報",
-            "url": "https://www.edogawa-3field.jp/athletics/access/",
+            "title": "利用案内",
+            "url": "https://www.edogawa-3field.jp/athletics/guidance/",
             "accepted": 0,
             "rejected": {},
             "cache": "hit",
@@ -12865,8 +12927,8 @@
           },
           {
             "source": "江戸川陸上競技場",
-            "title": "利用案内",
-            "url": "https://www.edogawa-3field.jp/athletics/guidance/",
+            "title": "アクセス・周辺多目的トイレ情報",
+            "url": "https://www.edogawa-3field.jp/athletics/access/",
             "accepted": 0,
             "rejected": {},
             "cache": "hit",
@@ -12877,12 +12939,8 @@
             "title": "スピアーズえどりくフィールド",
             "url": "https://www.edogawa-3field.jp/athletics/",
             "accepted": 0,
-            "rejected": {
-              "evidence_not_in_text": 1,
-              "past_event": 12
-            },
-            "cache": "miss",
-            "extracted": 13
+            "rejected": {},
+            "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
           },
           {
             "source": "江戸川陸上競技場",
@@ -13415,7 +13473,7 @@
             "rejected": {
               "past_event": 1
             },
-            "cache": "hit",
+            "cache": "miss",
             "extracted": 1
           },
           {
@@ -13435,12 +13493,12 @@
             "url": "https://www.tfd.metro.tokyo.lg.jp/fs/edogawa/event.html",
             "accepted": 1,
             "rejected": {},
-            "cache": "miss",
+            "cache": "hit",
             "extracted": 1
           },
           {
             "source": "葛西消防署",
-            "title": "葛西消防署",
+            "title": "緊急情報",
             "url": "https://www.tfd.metro.tokyo.lg.jp/fs/kasai/index.html",
             "accepted": 1,
             "rejected": {},
@@ -13449,11 +13507,11 @@
           },
           {
             "source": "小岩消防署",
-            "title": "小岩消防署",
+            "title": "緊急情報",
             "url": "https://www.tfd.metro.tokyo.lg.jp/fs/koiwa/index.html",
             "accepted": 0,
             "rejected": {},
-            "cache": "hit",
+            "cache": "miss",
             "extracted": 0
           },
           {
@@ -13471,9 +13529,9 @@
             "source": "BUSHBASH",
             "title": "SCHEDULE|小岩BUSHBASH|2009年に始まった、東京/小岩にあるMUSIC SPACE",
             "url": "https://bushbash.org/schedule/2026/12/",
-            "accepted": 5,
+            "accepted": 4,
             "rejected": {
-              "past_event": 8
+              "past_event": 9
             },
             "cache": "hit",
             "extracted": 13
@@ -13483,8 +13541,11 @@
             "title": "トップチーム試合日程&結果",
             "url": "https://tokyo23fc.jp/result/",
             "accepted": 0,
-            "rejected": {},
-            "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+            "rejected": {
+              "past_event": 5
+            },
+            "cache": "miss",
+            "extracted": 5
           },
           {
             "source": "東京23FC（えどりく開催）",
@@ -13514,6 +13575,26 @@
             "rejected": {},
             "cache": "hit",
             "extracted": 2
+          },
+          {
+            "source": "関口美術館",
+            "title": "印象派の夜明け前 バルビゾン派 Barbizon",
+            "url": "https://artscape.jp/exhibitions/83203/",
+            "accepted": 1,
+            "rejected": {},
+            "cache": "miss",
+            "extracted": 1
+          },
+          {
+            "source": "関口美術館",
+            "title": "戦後日本を代表する彫刻家「柳原義達の世界・人体」",
+            "url": "https://artscape.jp/exhibitions/81163/",
+            "accepted": 0,
+            "rejected": {
+              "duplicate": 1
+            },
+            "cache": "miss",
+            "extracted": 1
           },
           {
             "source": "KOITTO（小岩駅周辺）",
@@ -13587,9 +13668,9 @@
             "pages": 0,
             "candidates": 0,
             "page_errors": [
-              ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7500637bb6b0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
-              ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2026/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7500637bbf20>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
-              ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7500637bbd10>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))"
+              ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7f0ed0052fc0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
+              ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2026/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7f0ec8051cd0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
+              ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7f0ec80532c0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))"
             ],
             "url_context": 1
           },
@@ -13601,12 +13682,8 @@
           },
           {
             "source": "関口美術館",
-            "pages": 2,
-            "candidates": 1,
-            "page_errors": [
-              ":503",
-              ":503"
-            ]
+            "pages": 4,
+            "candidates": 3
           },
           {
             "source": "KOITTO（小岩駅周辺）",
@@ -13617,18 +13694,18 @@
         "unresolved_venues": [
           "葛西小学校・小岩小学校ほか"
         ],
-        "previous_accepted": 92,
+        "previous_accepted": 90,
         "diagnosis": {
           "verdict": "ok",
           "reason": "",
           "top_rejections": [
             [
               "past_event",
-              231
+              226
             ],
             [
               "date_too_far",
-              8
+              7
             ],
             [
               "regular_service",
@@ -13639,20 +13716,18 @@
       }
     },
     "warnings": [
-      "60日超先のイベントを110件除外しました（開始日が2027-02-16より後）。",
+      "60日超先のイベントを114件除外しました（開始日が2027-02-17より後）。",
       "住所と座標が0.8km以上ずれていたイベント3件の座標を住所から補正しました（詳細: coordinate_validation.samples）。台帳の概算座標の見直しを推奨します。",
       "UID衝突33件を検出し、終了時刻・会場・タイトルで区別して一意化しました（詳細: quality_audit.uid_collision_details）。",
       "えどがわ朝日創業塾（朝日信用金庫公開日程）: communication_failed — HTTPError: 404 Client Error: Not Found for url: https://www.shinkin-sogyo.net/search_seminar/list/detail/id=1454",
       "江戸川区立図書館: communication_failed — SSLError: HTTPSConnectionPool(host='www.library.city.edogawa.tokyo.jp', port=443): Max retries exceeded with url: /toshow/event/ (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
       "江戸川陸上競技場: 候補28件が除外ルールで0件（最多: no_event_date x26）。列対応/フィルター/会場抽出を要確認",
-      "しのざき文化プラザ: 前回21件→今回0件。HTML変更/掲載なし/日付条件を確認",
-      "しのざき文化プラザ: communication_failed — fetch_failed",
-      "タワーホール船堀・主催公演: 候補5件が除外ルールで0件（最多: ended x4）。列対応/フィルター/会場抽出を要確認",
       "篠崎公園: 候補33件が除外ルールで0件（最多: no_event_date x18）。列対応/フィルター/会場抽出を要確認",
       "魔法の文学館: 候補20件が除外ルールで0件（最多: date_without_year x14）。列対応/フィルター/会場抽出を要確認",
       "都立江戸川高校: 候補177件が除外ルールで0件（最多: no_event_date x109）。列対応/フィルター/会場抽出を要確認",
       "都立紅葉川高校: 候補179件が除外ルールで0件（最多: no_event_date x128）。列対応/フィルター/会場抽出を要確認",
-      "都立篠崎高校: 候補458件が除外ルールで0件（最多: date_without_year x168）。列対応/フィルター/会場抽出を要確認"
+      "都立篠崎高校: 候補459件が除外ルールで0件（最多: date_without_year x169）。列対応/フィルター/会場抽出を要確認",
+      "クボタスピアーズ（区内イベント）: 前回1件→今回0件。HTML変更/掲載なし/日付条件を確認"
     ],
     "limitations": [
       "取得元の全ページを網羅できたかはサイト構造・公開範囲に依存します。",
@@ -13671,20 +13746,20 @@
       "samples": []
     },
     "place_links": {
-      "linked": 333,
-      "not_linked": 6,
-      "moved_to_master_coordinates": 17,
+      "linked": 336,
+      "not_linked": 4,
+      "moved_to_master_coordinates": 15,
       "multi_venue_skipped": 2
     },
     "date_window": {
-      "today": "2026-12-18",
-      "max_start_date": "2027-02-16",
+      "today": "2026-12-19",
+      "max_start_date": "2027-02-17",
       "max_lookahead_days": 60,
-      "removed_beyond_window": 110,
+      "removed_beyond_window": 114,
       "policy": "開始日が生成日+60日を超えるイベントを除外。期間イベントの終了日は変更しない。"
     },
     "coordinate_validation": {
-      "events_checked": 313,
+      "events_checked": 315,
       "addresses_queried": 67,
       "unverifiable_addresses": 1,
       "corrected": 3,
@@ -13731,30 +13806,30 @@
       ]
     },
     "geocoding": {
-      "cache_hits": 98,
-      "gsi_queries": 3,
+      "cache_hits": 92,
+      "gsi_queries": 4,
       "nominatim_queries": 1,
-      "success": 1,
+      "success": 2,
       "failed": 2,
       "outside": 0
     },
     "totals": {
-      "raw_records": 460,
-      "unique_events_before_date_window": 451,
+      "raw_records": 468,
+      "unique_events_before_date_window": 456,
       "image_backfill": {
-        "attempted": 12,
-        "pages_with_image": 7,
-        "events_filled": 7
+        "attempted": 21,
+        "pages_with_image": 17,
+        "events_filled": 17
       },
-      "removed_beyond_60_days": 110,
-      "unique_events": 341,
-      "deduplicated_records": 119,
-      "with_coordinates": 339,
+      "removed_beyond_60_days": 114,
+      "unique_events": 342,
+      "deduplicated_records": 126,
+      "with_coordinates": 340,
       "without_coordinates": 2,
       "strict_edogawa_only": true
     },
     "quality_audit": {
-      "unique_uid_count": 341,
+      "unique_uid_count": 342,
       "duplicate_uid_count": 0,
       "uid_collisions_resolved": 33,
       "uid_collision_details": [
@@ -14125,7 +14200,7 @@
       "multi_venue_without_single_point": 2,
       "invalid_date_ranges": 0,
       "outside_or_unverified_locations": 0,
-      "events_checked": 341
+      "events_checked": 342
     },
     "primary_source_health": {
       "event_csv_schema_recognized": true,
@@ -14145,11 +14220,11 @@
           "top_rejections": [
             [
               "past_event",
-              207
+              212
             ],
             [
               "official_html_has_same_detail_url",
-              127
+              122
             ],
             [
               "location_unverified:location_unverified",
@@ -14177,6 +14252,6 @@
         }
       }
     },
-    "execution_id": "7fb8e13ee43df34c"
+    "execution_id": "221f57f41b7a713c"
   }
 }
