@@ -742,5 +742,11 @@
     "lon": 139.856491,
     "municipality": "江戸川区",
     "provider": "GSI"
+  },
+  "東京都江戸川区西葛西6-29-9": {
+    "lat": 35.663601,
+    "lon": 139.863953,
+    "municipality": "江戸川区",
+    "provider": "GSI"
   }
 }
