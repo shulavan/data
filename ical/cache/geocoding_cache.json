@@ -748,5 +748,11 @@
     "lon": 139.863953,
     "municipality": "江戸川区",
     "provider": "GSI"
+  },
+  "東京都江戸川区清新町2-10-1": {
+    "lat": 35.655083,
+    "lon": 139.857574,
+    "municipality": "江戸川区",
+    "provider": "GSI"
   }
 }

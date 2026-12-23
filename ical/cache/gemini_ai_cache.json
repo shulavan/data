@@ -4627,45 +4627,6 @@
    }
   ]
  },
- "389f1829993fb4a48ae966a2718370cf1e715601016d21bf162ce41bbae454df": {
-  "events": [
-   {
-    "date": "2026-11-14",
-    "end_date": "",
-    "title": "葛西署 かさいやさしいまちづくりふぇすた",
-    "start_time": "10:00",
-    "end_time": "15:00",
-    "venue": "アリオ葛西店ウエストコート",
-    "address": "東京都江戸川区東葛西9丁目3番3号",
-    "kind": "event",
-    "notes": "事前申し込み不要。ステージ発表や警察車両展示などを実施。",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "令和8年11月14日(土曜)"
-   }
-  ]
- },
- "7f1635f54c940e4f6ff23107a88afccb6bc851abee5ec7cc44ab501bfc7e79b7": {
-  "events": [
-   {
-    "date": "2026-11-07",
-    "end_date": "",
-    "title": "小松川署 二輪車実技教室(サタデーバイクスクール)",
-    "start_time": "10:00",
-    "end_time": "12:00",
-    "venue": "江戸川河川敷(二輪車訓練場)",
-    "address": "東京都江戸川区東小岩3番24",
-    "kind": "event",
-    "notes": "定員30名。電話予約制。参加費無料、傷害保険加入料200円",
-    "weekday": "土",
-    "confidence": 0.95,
-    "evidence": "令和8年11月7日(土曜)"
-   }
-  ]
- },
- "6d751c19f63e9d22a55b8d2a461d27b4f29475d22959ca05a4a835a04ef11dc6": {
-  "events": []
- },
  "c6d7056c197ef71415270151108655e97fe8c980f257635e02fffabdbb42b3b1": {
   "events": [
    {
@@ -4774,5 +4735,62 @@
     "evidence": "2027/2/13 イベント綾瀬車両基地 5000系見学会"
    }
   ]
+ },
+ "0a709956c6cc03fe35701f9d532c71f4af46068f8ba4d856de83890e6c43c8b1": {
+  "events": [
+   {
+    "date": "2026-11-14",
+    "end_date": "",
+    "title": "葛西署 かさいやさしいまちづくりふぇすた",
+    "start_time": "10:00",
+    "end_time": "15:00",
+    "venue": "アリオ葛西店ウエストコート",
+    "address": "東京都江戸川区東葛西9丁目3番3号",
+    "kind": "event",
+    "notes": "事前申し込みは不要です。直接会場へお越しください。",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "令和8年11月14日(土曜)"
+   }
+  ]
+ },
+ "dabadaafaf2ab285f5135dd3135062c666ef2cd3e497a646ebfdfb6f5ba7241d": {
+  "events": [
+   {
+    "date": "2026-11-07",
+    "end_date": "",
+    "title": "小松川署 二輪車実技教室(サタデーバイクスクール)",
+    "start_time": "10:00",
+    "end_time": "12:00",
+    "venue": "江戸川河川敷(二輪車訓練場)",
+    "address": "東京都江戸川区東小岩3番24",
+    "kind": "event",
+    "notes": "電話予約制、定員30名、参加費無料(傷害保険加入料200円)",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "令和8年11月7日(土曜)"
+   }
+  ]
+ },
+ "65ea08c79dc418a32906614ba71d24df30e373058dbb7d99552c787241e841fc": {
+  "events": [
+   {
+    "date": "2027-01-24",
+    "end_date": "",
+    "title": "地下鉄博物館での広報活動",
+    "start_time": "",
+    "end_time": "",
+    "venue": "地下鉄博物館",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "日",
+    "confidence": 0.9,
+    "evidence": "令和9年1月24日(日)に地下鉄博物館で広報活動を実施します!"
+   }
+  ]
+ },
+ "4c76ec8403debaecb60170a6daab8f8b5f50831d1de3c88e8cae1d3e2717ffea": {
+  "events": []
  }
 }
