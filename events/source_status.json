@@ -2,7 +2,7 @@
   "app_version": "3.2.39",
   "mode": "live",
   "coverage_complete": false,
-  "generated_at": "2026-12-24T10:07:24.080673+09:00",
+  "generated_at": "2026-12-25T10:04:22.536055+09:00",
   "timezone": "Asia/Tokyo",
   "months_requested": 12,
   "scope": "江戸川区内の開催場所を確認できたイベントのみ",
@@ -830,7 +830,7 @@
           "site_label": "江戸川区公式",
           "type": 1,
           "http_status": 200,
-          "bytes": 51358,
+          "bytes": 52137,
           "error": null
         },
         {
@@ -840,7 +840,7 @@
           "site_label": "江戸川区公式",
           "type": 2,
           "http_status": 200,
-          "bytes": 67352,
+          "bytes": 67618,
           "error": null
         },
         {
@@ -1424,21 +1424,21 @@
           "error": null
         }
       ],
-      "candidate_urls": 210,
-      "detail_success": 209,
-      "accepted": 201,
+      "candidate_urls": 212,
+      "detail_success": 211,
+      "accepted": 200,
       "rejected": {
         "location_unverified": 18,
         "outside_address": 1,
         "address_conflicts_or_incomplete": 2
       },
       "calendar_view_links": 0,
-      "list_view_links": 925,
+      "list_view_links": 926,
       "calendar_months_successful": 12,
       "calendar_months_requested": 12,
-      "day_detail_pages_requested": 199,
-      "day_detail_pages_success": 199,
-      "day_detail_event_links": 916,
+      "day_detail_pages_requested": 198,
+      "day_detail_pages_success": 198,
+      "day_detail_event_links": 911,
       "day_detail_page_failures": 0,
       "day_detail_coverage_ratio": 1.0,
       "site_coverage": {
@@ -1459,7 +1459,7 @@
         }
       },
       "detail_failed": 1,
-      "previous_accepted": 202,
+      "previous_accepted": 201,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
@@ -1536,17 +1536,17 @@
       "name": "江戸川区イベントカレンダーCSV",
       "url": "https://www.city.edogawa.tokyo.jp/shared/system/event_csv/event_info.csv",
       "http_status": 200,
-      "bytes": 433973,
+      "bytes": 436327,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
       "status": "ok",
-      "candidate_rows": 411,
+      "candidate_rows": 413,
       "accepted": 26,
       "detail_lookups": 293,
       "rejected": {
         "past_event": 228,
-        "official_html_has_same_detail_url": 118,
+        "official_html_has_same_detail_url": 120,
         "location_unverified:location_unverified": 10,
         "non_event_page": 8,
         "multi_day_performance_without_explicit_sessions": 2
@@ -1617,7 +1617,7 @@
         "start_time": "開始時間",
         "end_time": "終了時間"
       },
-      "suppressed_official_html_rows": 118,
+      "suppressed_official_html_rows": 120,
       "rejected_samples": {
         "past_event": [
           "1655cafe(葛西)",
@@ -1630,7 +1630,7 @@
           "えどさと里親説明会"
         ]
       },
-      "previous_accepted": 27,
+      "previous_accepted": 26,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
@@ -1641,7 +1641,7 @@
           ],
           [
             "official_html_has_same_detail_url",
-            118
+            120
           ],
           [
             "location_unverified:location_unverified",
@@ -1672,7 +1672,7 @@
         {
           "url": "https://edogawa-bunkacenter.jp/calendar/2027/01/",
           "http_status": 200,
-          "bytes": 122985,
+          "bytes": 122909,
           "error": null,
           "attempts": 1,
           "cache_hit": false
@@ -1833,22 +1833,22 @@
       "name": "江戸川陸上競技場",
       "url": "https://www.edogawa-3field.jp/athletics/category/athletics-news/",
       "status": "ok",
-      "candidate_links": 28,
-      "detail_success": 28,
+      "candidate_links": 29,
+      "detail_success": 29,
       "accepted": 1,
       "rejected": {
-        "no_event_date": 26,
+        "no_event_date": 27,
         "date_without_year": 1
       },
       "http_status": 200,
-      "bytes": 86582,
+      "bytes": 88114,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
       "feed_check": {
         "url": "https://www.edogawa-3field.jp/athletics/category/athletics-news/feed/",
         "http_status": 200,
-        "bytes": 35912,
+        "bytes": 34264,
         "error": null,
         "attempts": 1,
         "cache_hit": false
@@ -1858,8 +1858,8 @@
       "rejected_samples": {
         "no_event_date": [
           "陸上トラック部分補修工事の実施",
-          "【江戸川区】当面取り組むスポーツ施設整備事業",
-          "1月からの教室のお知らせ(ママとベビーの体操教室・親子体操教室)"
+          "edogawa長距離トライアル",
+          "年末年始休館のお知らせ"
         ],
         "date_without_year": [
           "プライバシーポリシー"
@@ -1872,7 +1872,7 @@
         "top_rejections": [
           [
             "no_event_date",
-            26
+            27
           ],
           [
             "date_without_year",
@@ -1992,7 +1992,7 @@
       "api_pages": [
         {
           "http_status": 403,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.green-palace.jp/wp-json/tribe/events/v1/events?start_date=2026-12-24&end_date=2027-02-22&per_page=50&page=1"
+          "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.green-palace.jp/wp-json/tribe/events/v1/events?start_date=2026-12-25&end_date=2027-02-23&per_page=50&page=1"
         }
       ],
       "api_ok": false,
@@ -2109,7 +2109,7 @@
           "みんなのブカツ in 文化スポーツプラザ"
         ]
       },
-      "previous_accepted": 14,
+      "previous_accepted": 13,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
@@ -2379,12 +2379,12 @@
       "error": null,
       "attempts": 1,
       "cache_hit": false,
-      "status": "zero_valid_events",
+      "status": "ok",
       "total_links": 42,
       "same_site_links": 0,
-      "candidate_links": 20,
-      "detail_success": 20,
-      "accepted": 0,
+      "candidate_links": 21,
+      "detail_success": 21,
+      "accepted": 1,
       "rejected": {
         "date_without_year": 14,
         "no_event_date": 6
@@ -2394,12 +2394,12 @@
         "https://kikismuseum.jp/comments/feed/",
         "https://kikismuseum.jp/category/event/feed/"
       ],
-      "feed_candidates": 12,
+      "feed_candidates": 13,
       "feed_checks": [
         {
           "url": "https://kikismuseum.jp/feed/",
           "http_status": 200,
-          "bytes": 42021,
+          "bytes": 41569,
           "error": null,
           "attempts": 1,
           "cache_hit": false
@@ -2446,8 +2446,8 @@
       },
       "previous_accepted": 0,
       "diagnosis": {
-        "verdict": "filtered_by_rules",
-        "reason": "候補20件が除外ルールで0件（最多: date_without_year x14）",
+        "verdict": "ok",
+        "reason": "",
         "top_rejections": [
           [
             "date_without_year",
@@ -2458,8 +2458,7 @@
             6
           ]
         ]
-      },
-      "unexpected_zero": true
+      }
     },
     "タワーホール船堀": {
       "name": "タワーホール船堀",
@@ -2491,7 +2490,7 @@
         }
       ],
       "truncated_candidates": 0,
-      "previous_accepted": 7,
+      "previous_accepted": 8,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
@@ -2586,11 +2585,11 @@
       "total_links": 37,
       "same_site_links": 0,
       "candidate_links": 13,
-      "detail_success": 13,
+      "detail_success": 12,
       "accepted": 2,
       "rejected": {
-        "date_without_year": 8,
-        "no_event_date": 3
+        "date_without_year": 7,
+        "no_event_date": 4
       },
       "feed_urls": [],
       "feed_candidates": 0,
@@ -2607,10 +2606,11 @@
         ],
         "no_event_date": [
           "12/12(土)「クリスマス飾りを作ろう!」",
-          "11/28(土)ノルディックスローウォーキング",
-          "11/15(日)「樹木観察会」"
+          "【※中止】12/20(日)「かけっこ教室」",
+          "11/28(土)ノルディックスローウォーキング"
         ]
       },
+      "detail_failed": 1,
       "previous_accepted": 2,
       "diagnosis": {
         "verdict": "ok",
@@ -2618,11 +2618,11 @@
         "top_rejections": [
           [
             "date_without_year",
-            8
+            7
           ],
           [
             "no_event_date",
-            3
+            4
           ]
         ]
       }
@@ -2696,22 +2696,22 @@
       "name": "江戸川まいぷれ",
       "url": "https://edogawa.mypl.net/event/",
       "http_status": 200,
-      "bytes": 62381,
+      "bytes": 62140,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
       "status": "ok",
       "total_links": 209,
       "same_site_links": 0,
-      "candidate_links": 12,
-      "detail_success": 8,
-      "accepted": 6,
+      "candidate_links": 13,
+      "detail_success": 9,
+      "accepted": 9,
       "rejected": {
         "no_event_date": 7
       },
       "feed_urls": [],
       "feed_candidates": 0,
-      "skipped_without_event_word": 148,
+      "skipped_without_event_word": 146,
       "skipped_samples": [
         "居酒屋・ダイニングバー",
         "アジア・エスニック料理",
@@ -2842,7 +2842,7 @@
       "truncated_candidates": 0,
       "rejected_samples": {
         "date_without_year": [
-          "【締切間近!】子ども向けティーボール・野球教室ご案内",
+          "【当日参加可】子ども向けティーボール・野球教室ご案内",
           "江戸川高校インターネットを活用した出願について",
           "ダンス発表会(1学年)"
         ],
@@ -2873,14 +2873,14 @@
       "name": "都立小松川高校",
       "url": "https://www.metro.ed.jp/komatsugawa-h/news/index.html",
       "http_status": 200,
-      "bytes": 109848,
+      "bytes": 110104,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
       "status": "ok",
-      "total_links": 457,
+      "total_links": 458,
       "same_site_links": 0,
-      "candidate_links": 403,
+      "candidate_links": 404,
       "detail_success": 250,
       "accepted": 2,
       "rejected": {
@@ -2904,12 +2904,12 @@
         "在校生・保護者の方へ",
         "卒業生の方へ"
       ],
-      "truncated_candidates": 153,
+      "truncated_candidates": 154,
       "rejected_samples": {
         "date_without_year": [
+          "2学年 総合的な探究の時間 中間発表会『ポスター発表』",
           "TIPSフォーラム2026に参加しました。",
-          "令和9年度小松川高等学校入学者選抜におけるインターネット出願について",
-          "令和8年度 防災訓練を実施しました!"
+          "令和9年度小松川高等学校入学者選抜におけるインターネット出願について"
         ],
         "no_event_date": [
           "110期通信 2026年11月 修学旅行特大号 アップロードしました。",
@@ -2954,19 +2954,19 @@
       "name": "都立小岩高校",
       "url": "https://www.metro.ed.jp/koiwa-h/news/index.html",
       "http_status": 200,
-      "bytes": 30104,
+      "bytes": 30355,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
       "status": "zero_valid_events",
-      "total_links": 129,
+      "total_links": 130,
       "same_site_links": 0,
-      "candidate_links": 78,
-      "detail_success": 78,
+      "candidate_links": 79,
+      "detail_success": 79,
       "accepted": 0,
       "rejected": {
-        "no_event_date": 43,
-        "date_without_year": 35
+        "date_without_year": 36,
+        "no_event_date": 43
       },
       "feed_urls": [],
       "feed_candidates": 0,
@@ -2983,21 +2983,21 @@
       ],
       "truncated_candidates": 0,
       "rejected_samples": {
+        "date_without_year": [
+          "TIPSフォーラム2026・総合探究発表会(第2学年)",
+          "第2学年 学年行事",
+          "文化祭の御来場の御礼【10/6写真追加】"
+        ],
         "no_event_date": [
           "「命の大切さを学ぶ授業」",
           "【生徒会】校内にクリスマスツリーが登場!🎄",
           "令和9年度入学者選抜 インターネットを活用した出願について"
-        ],
-        "date_without_year": [
-          "イブニング見学会抽選結果",
-          "文化祭の御来場の御礼【10/6写真追加】",
-          "科目選択説明会(2年生)を行いました"
         ]
       },
       "previous_accepted": 0,
       "diagnosis": {
         "verdict": "filtered_by_rules",
-        "reason": "候補78件が除外ルールで0件（最多: no_event_date x43）",
+        "reason": "候補79件が除外ルールで0件（最多: no_event_date x43）",
         "top_rejections": [
           [
             "no_event_date",
@@ -3005,7 +3005,7 @@
           ],
           [
             "date_without_year",
-            35
+            36
           ]
         ]
       },
@@ -3015,14 +3015,14 @@
       "name": "都立葛西南高校",
       "url": "https://www.metro.ed.jp/kasaiminami-h/news/index.html",
       "http_status": 200,
-      "bytes": 189124,
+      "bytes": 189363,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
       "status": "ok",
-      "total_links": 773,
+      "total_links": 774,
       "same_site_links": 0,
-      "candidate_links": 721,
+      "candidate_links": 722,
       "detail_success": 250,
       "accepted": 1,
       "rejected": {
@@ -3043,12 +3043,12 @@
         "在校生・保護者の方へ",
         "卒業生の方へ"
       ],
-      "truncated_candidates": 471,
+      "truncated_candidates": 472,
       "rejected_samples": {
         "date_without_year": [
+          "【3学年】情報処理講座の様子2",
           "12/18(金)芸術鑑賞教室がありました",
-          "【軽音楽部】クリスマスライブ",
-          "【3学年】卒業制作"
+          "【軽音楽部】クリスマスライブ"
         ],
         "no_event_date": [
           "個別学校見学(9~12月)について",
@@ -3248,7 +3248,7 @@
       "name": "アリオ葛西",
       "url": "https://kasai.ario.jp/event/",
       "http_status": 200,
-      "bytes": 103255,
+      "bytes": 104213,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
@@ -3260,10 +3260,10 @@
       "skipped_non_event": [
         "超Pay祭 paypayスクラッチくじ",
         "SDGsをたのしくまなべるサイト「みらいたうん」の今月のえほんが更新されたよ!",
+        "アリオ、グランツリー武蔵小杉、プライムツリー赤池、セブンパーク天美で「夜にお得!",
         "セブンカード・プラス/セブンカードのクレジットご利用合計20,000円(税込)以",
         "第2・第4土曜日はおトクな請求時5%OFF!",
         "8のつく日はnanacoポイント4倍! 8のつく日",
-        "アリオ、グランツリー武蔵小杉、プライムツリー赤池、セブンパーク天美で「夜にお得!",
         "アリオ、グランツリー武蔵小杉、プライムツリー赤池、セブンパーク天美でお得な再来店",
         "特製「来福朱印」をお授け 熊本県山鹿市 彦嶽宮コラボ神社ご祈祷済みの「来福朱印」",
         "福を招く!絵馬くじチャレンジ"
@@ -3341,26 +3341,21 @@
       "name": "船堀シネパル（映画）",
       "url": "https://www.towerhall.jp/movie/",
       "http_status": 200,
-      "bytes": 83812,
+      "bytes": 79509,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
       "status": "ok",
-      "candidate_rows": 4,
-      "accepted": 4,
+      "candidate_rows": 2,
+      "accepted": 2,
       "rejected": {},
       "period_texts": [
-        "【 12月4日(金)~12 月24日(木) 】",
-        "【 12月4日(金)~12 月24日(木) 】",
-        "【 11月3日(火)~12月24日(木) 】",
         "【 12月25日(金)~1月14日(木) 】",
         "【 12月25日(金)~1月14日(木) 】"
       ],
       "films": [
         "SUKIYAKI 上を向いて歩こう",
-        "わたしの知らない子どもたち",
-        "ゴジラ-0.0",
-        "太陽を盗んだ男/4Kデジタルリマスター"
+        "ゴジラ-0.0"
       ],
       "previous_accepted": 4,
       "diagnosis": {
@@ -3387,16 +3382,16 @@
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "tier": "free_only",
-      "accepted": 67,
+      "accepted": 85,
       "rejected": {
-        "past_event": 252,
+        "past_event": 255,
         "regular_service": 2,
         "date_too_far": 5,
         "evidence_not_in_text": 1,
         "duplicate": 1
       },
-      "calls": 5,
-      "cache_hits": 66,
+      "calls": 10,
+      "cache_hits": 63,
       "skipped_budget": 0,
       "documents": [
         {
@@ -3498,16 +3493,18 @@
         {
           "source": "船堀コミュニティ会館 子育てひろば",
           "url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
-          "accepted": 0,
+          "accepted": 12,
           "rejected": {},
-          "fetch": "not_found"
+          "fetch": "ok",
+          "cache": "miss",
+          "extracted": 12
         },
         {
           "source": "清新町 子育てひろば",
           "url": "https://www.city.edogawa.tokyo.jp/documents/7200/seishincho12.pdf",
-          "accepted": 5,
+          "accepted": 3,
           "rejected": {
-            "past_event": 12
+            "past_event": 14
           },
           "fetch": "ok",
           "cache": "hit",
@@ -3516,9 +3513,11 @@
         {
           "source": "清新町 子育てひろば",
           "url": "https://www.city.edogawa.tokyo.jp/documents/7200/seishincho1.pdf",
-          "accepted": 0,
+          "accepted": 8,
           "rejected": {},
-          "fetch": "not_found"
+          "fetch": "ok",
+          "cache": "miss",
+          "extracted": 8
         },
         {
           "source": "江戸川区立図書館 イベント情報",
@@ -3573,9 +3572,9 @@
         {
           "source": "ミラクルマルシェ（障害者就労支援事業所の販売会）",
           "url": "https://www.city.edogawa.tokyo.jp/documents/39771/r8miracle_1.pdf",
-          "accepted": 7,
+          "accepted": 6,
           "rejected": {
-            "past_event": 32,
+            "past_event": 33,
             "date_too_far": 5
           },
           "fetch": "ok",
@@ -3597,8 +3596,8 @@
       "pages": [
         {
           "source": "江戸川陸上競技場",
-          "title": "アクセス・周辺多目的トイレ情報",
-          "url": "https://www.edogawa-3field.jp/athletics/access/",
+          "title": "利用案内",
+          "url": "https://www.edogawa-3field.jp/athletics/guidance/",
           "accepted": 0,
           "rejected": {},
           "cache": "hit",
@@ -3606,8 +3605,8 @@
         },
         {
           "source": "江戸川陸上競技場",
-          "title": "利用案内",
-          "url": "https://www.edogawa-3field.jp/athletics/guidance/",
+          "title": "アクセス・周辺多目的トイレ情報",
+          "url": "https://www.edogawa-3field.jp/athletics/access/",
           "accepted": 0,
           "rejected": {},
           "cache": "hit",
@@ -3991,17 +3990,6 @@
         },
         {
           "source": "江戸川レクリエーション公園",
-          "title": "【※中止】12/20(日)「かけっこ教室」",
-          "url": "https://edogawa-recreation.com/event/12-20%ef%bc%88%e6%97%a5%ef%bc%89%e3%80%8c%e3%81%8b%e3%81%91%e3%81%a3%e3%81%93%e6%95%99%e5%ae%a4%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b",
-          "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
-        },
-        {
-          "source": "江戸川レクリエーション公園",
           "title": "12/26(土)「ミニ門松を作ろう!」",
           "url": "https://edogawa-recreation.com/event/12-26%e5%9c%9f%e3%80%8c%e3%83%9f%e3%83%8b%e9%96%80%e6%9d%be%e3%82%92%e4%bd%9c%e3%82%8d%e3%81%86%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b",
           "accepted": 2,
@@ -4029,6 +4017,17 @@
             "past_event": 1
           },
           "cache": "hit",
+          "extracted": 1
+        },
+        {
+          "source": "江戸川レクリエーション公園",
+          "title": "11/22(日)「星空観察会~秋の星座と月土星~」",
+          "url": "https://edogawa-recreation.com/event/11-29%ef%bc%88%e5%9c%9f%ef%bc%89%e3%80%8c%e6%98%9f%e7%a9%ba%e8%a6%b3%e5%af%9f%e4%bc%9a%ef%bd%9e%e6%9c%88%e3%81%a8%e7%a7%8b%e3%81%ae%e6%98%9f%e5%ba%a7%ef%bd%9e%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae-2-2",
+          "accepted": 0,
+          "rejected": {
+            "past_event": 1
+          },
+          "cache": "miss",
           "extracted": 1
         },
         {
@@ -4132,7 +4131,7 @@
           "rejected": {
             "past_event": 1
           },
-          "cache": "hit",
+          "cache": "miss",
           "extracted": 1
         },
         {
@@ -4159,9 +4158,10 @@
           "source": "葛西消防署",
           "title": "緊急情報",
           "url": "https://www.tfd.metro.tokyo.lg.jp/fs/kasai/index.html",
-          "accepted": 0,
+          "accepted": 1,
           "rejected": {},
-          "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+          "cache": "miss",
+          "extracted": 1
         },
         {
           "source": "小岩消防署",
@@ -4231,7 +4231,7 @@
           "url": "http://www.bbcc.co.jp/",
           "accepted": 2,
           "rejected": {},
-          "cache": "hit",
+          "cache": "miss",
           "extracted": 2
         },
         {
@@ -4326,9 +4326,9 @@
           "pages": 0,
           "candidates": 0,
           "page_errors": [
-            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7f8420515a00>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
-            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2026/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7f8420514bc0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
-            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7f8420517da0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))"
+            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7f7bec3305f0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
+            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2026/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7f7bec3333b0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
+            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7f7bec332780>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))"
           ],
           "url_context": 1
         },
@@ -4352,14 +4352,14 @@
       "stale_documents": [
         "https://www.city.edogawa.tokyo.jp/documents/7192/funabori12.pdf"
       ],
-      "previous_accepted": 73,
+      "previous_accepted": 67,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
         "top_rejections": [
           [
             "past_event",
-            252
+            255
           ],
           [
             "date_too_far",
@@ -4374,15 +4374,14 @@
     }
   },
   "warnings": [
-    "60日超先のイベントを110件除外しました（開始日が2027-02-22より後）。",
+    "60日超先のイベントを107件除外しました（開始日が2027-02-23より後）。",
     "住所と座標が0.8km以上ずれていたイベント3件の座標を住所から補正しました（詳細: coordinate_validation.samples）。台帳の概算座標の見直しを推奨します。",
     "UID衝突23件を検出し、終了時刻・会場・タイトルで区別して一意化しました（詳細: quality_audit.uid_collision_details）。",
     "えどがわ朝日創業塾（朝日信用金庫公開日程）: communication_failed — HTTPError: 503 Server Error: Service Unavailable for url: https://www.shinkin-sogyo.net/search_seminar/list/detail/id=1454",
     "江戸川区立図書館: communication_failed — SSLError: HTTPSConnectionPool(host='www.library.city.edogawa.tokyo.jp', port=443): Max retries exceeded with url: /toshow/event/ (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))",
     "篠崎公園: 候補33件が除外ルールで0件（最多: no_event_date x18）。列対応/フィルター/会場抽出を要確認",
-    "魔法の文学館: 候補20件が除外ルールで0件（最多: date_without_year x14）。列対応/フィルター/会場抽出を要確認",
     "都立江戸川高校: 候補177件が除外ルールで0件（最多: no_event_date x109）。列対応/フィルター/会場抽出を要確認",
-    "都立小岩高校: 候補78件が除外ルールで0件（最多: no_event_date x43）。列対応/フィルター/会場抽出を要確認",
+    "都立小岩高校: 候補79件が除外ルールで0件（最多: no_event_date x43）。列対応/フィルター/会場抽出を要確認",
     "都立紅葉川高校: 候補180件が除外ルールで0件（最多: no_event_date x128）。列対応/フィルター/会場抽出を要確認",
     "都立篠崎高校: 候補460件が除外ルールで0件（最多: date_without_year x168）。列対応/フィルター/会場抽出を要確認",
     "前年版のPDFが掲載されたままの可能性があります（曜日・日付が今年と一致しない）: funabori12.pdf"
@@ -4393,33 +4392,33 @@
     "Kintone/KViewerは外部公開APIが別途設定された場合のみ取得します。"
   ],
   "places_master": {
-    "added": 0,
+    "added": 2,
     "alias_added": 2,
     "coords_filled": 0
   },
-  "titles_with_leading_label_moved": 7,
+  "titles_with_leading_label_moved": 10,
   "quality_gate": {
     "removed": 0,
     "reasons": {},
     "samples": []
   },
   "place_links": {
-    "linked": 309,
+    "linked": 329,
     "not_linked": 7,
-    "moved_to_master_coordinates": 18,
+    "moved_to_master_coordinates": 17,
     "multi_venue_skipped": 2
   },
   "date_window": {
-    "today": "2026-12-24",
-    "max_start_date": "2027-02-22",
+    "today": "2026-12-25",
+    "max_start_date": "2027-02-23",
     "max_lookahead_days": 60,
-    "removed_beyond_window": 110,
+    "removed_beyond_window": 107,
     "policy": "開始日が生成日+60日を超えるイベントを除外。期間イベントの終了日は変更しない。"
   },
   "coordinate_validation": {
-    "events_checked": 295,
-    "addresses_queried": 65,
-    "unverifiable_addresses": 1,
+    "events_checked": 315,
+    "addresses_queried": 66,
+    "unverifiable_addresses": 2,
     "corrected": 3,
     "samples": [
       {
@@ -4465,38 +4464,38 @@
   },
   "geocoding": {
     "cache_hits": 90,
-    "gsi_queries": 1,
+    "gsi_queries": 3,
     "nominatim_queries": 0,
-    "success": 0,
-    "failed": 1,
+    "success": 1,
+    "failed": 2,
     "outside": 0
   },
   "totals": {
-    "raw_records": 427,
-    "unique_events_before_date_window": 428,
+    "raw_records": 446,
+    "unique_events_before_date_window": 445,
     "image_backfill": {
-      "attempted": 22,
-      "pages_with_image": 18,
-      "events_filled": 18
+      "attempted": 24,
+      "pages_with_image": 20,
+      "events_filled": 20
     },
-    "removed_beyond_60_days": 110,
-    "unique_events": 318,
-    "deduplicated_records": 109,
-    "with_coordinates": 316,
+    "removed_beyond_60_days": 107,
+    "unique_events": 338,
+    "deduplicated_records": 108,
+    "with_coordinates": 336,
     "without_coordinates": 2,
     "strict_edogawa_only": true
   },
   "quality_audit": {
-    "unique_uid_count": 318,
+    "unique_uid_count": 338,
     "duplicate_uid_count": 0,
     "uid_collisions_resolved": 23,
     "uid_collision_details": [
       {
-        "base_uid": "04587e212b0d8db00ce2dd5b03839d17@edogawa-events.local",
+        "base_uid": "3f7a30035a2dad2d45aa010ca825cc0b@edogawa-events.local",
         "events": [
           {
-            "title": "わたしの知らない子どもたち",
-            "start_date": "2026-12-04",
+            "title": "SUKIYAKI 上を向いて歩こう",
+            "start_date": "2026-12-25",
             "start_time": null,
             "end_time": null,
             "venue": "船堀シネパル(タワーホール船堀)",
@@ -4504,36 +4503,13 @@
             "source": "船堀シネパル（映画）"
           },
           {
-            "title": "太陽を盗んだ男/4Kデジタルリマスター",
-            "start_date": "2026-12-04",
+            "title": "ゴジラ-0.0",
+            "start_date": "2026-12-25",
             "start_time": null,
             "end_time": null,
             "venue": "船堀シネパル(タワーホール船堀)",
             "url": "https://www.towerhall.jp/movie/",
             "source": "船堀シネパル（映画）"
-          }
-        ]
-      },
-      {
-        "base_uid": "270321ee9ebfc4de0d01638f55b903c2@edogawa-events.local",
-        "events": [
-          {
-            "title": "よつばクラブ",
-            "start_date": "2026-12-24",
-            "start_time": null,
-            "end_time": null,
-            "venue": "清新町子育てひろば",
-            "url": "https://www.city.edogawa.tokyo.jp/documents/7200/seishincho12.pdf",
-            "source": "AI資料: 清新町 子育てひろば"
-          },
-          {
-            "title": "クリスマスウィーク",
-            "start_date": "2026-12-24",
-            "start_time": null,
-            "end_time": null,
-            "venue": "清新町子育てひろば",
-            "url": "https://www.city.edogawa.tokyo.jp/documents/7200/seishincho12.pdf",
-            "source": "AI資料: 清新町 子育てひろば"
           }
         ]
       },
@@ -4589,6 +4565,29 @@
             "venue": "中央図書館 4階視聴覚ホール",
             "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
             "source": "AI資料: 江戸川区立図書館 イベント情報"
+          }
+        ]
+      },
+      {
+        "base_uid": "e4e7e6901362a1b993b1c54397249a87@edogawa-events.local",
+        "events": [
+          {
+            "title": "ひろば プチ講座",
+            "start_date": "2027-01-12",
+            "start_time": "10:30",
+            "end_time": "11:00",
+            "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
+            "source": "AI資料: 船堀コミュニティ会館 子育てひろば"
+          },
+          {
+            "title": "保健師プチ講座",
+            "start_date": "2027-01-12",
+            "start_time": "10:30",
+            "end_time": "11:00",
+            "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+            "url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
+            "source": "AI資料: 船堀コミュニティ会館 子育てひろば"
           }
         ]
       },
@@ -4748,7 +4747,7 @@
     "multi_venue_without_single_point": 2,
     "invalid_date_ranges": 0,
     "outside_or_unverified_locations": 0,
-    "events_checked": 318
+    "events_checked": 338
   },
   "primary_source_health": {
     "event_csv_schema_recognized": true,
@@ -4772,7 +4771,7 @@
           ],
           [
             "official_html_has_same_detail_url",
-            118
+            120
           ],
           [
             "location_unverified:location_unverified",
@@ -4800,5 +4799,5 @@
       }
     }
   },
-  "execution_id": "db57f207e131a074"
+  "execution_id": "a4be3f8d4bdc7f83"
 }

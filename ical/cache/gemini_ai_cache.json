@@ -2823,38 +2823,6 @@
    }
   ]
  },
- "d49093e8f43f3e606521509b00534e1cc36538d87c428d467aa269832ffae71d": {
-  "events": [
-   {
-    "date": "2026-10-31",
-    "end_date": "2027-03-14",
-    "title": "戦後日本を代表する彫刻家 「柳原義達の世界・人体」",
-    "start_time": "",
-    "end_time": "",
-    "venue": "関口美術館 本館",
-    "address": "東京都江戸川区中葛西6-7-12",
-    "kind": "event",
-    "notes": "休館日 月曜日",
-    "weekday": "",
-    "confidence": 0.95,
-    "evidence": "10.31-2027.3.14"
-   },
-   {
-    "date": "2026-11-14",
-    "end_date": "2027-03-14",
-    "title": "印象派の夜明け前 バルビゾン派",
-    "start_time": "",
-    "end_time": "",
-    "venue": "関口美術館 東館",
-    "address": "東京都江戸川区中葛西6-7-12",
-    "kind": "event",
-    "notes": "休館日 月曜日",
-    "weekday": "土",
-    "confidence": 0.95,
-    "evidence": "11.14(土)-2027. 3.14(日)"
-   }
-  ]
- },
  "e9d925887482bc053d50047f305077b07e950cf4f88d8f6e27f1fcdf04e00cb6": {
   "events": [
    {
@@ -4267,24 +4235,6 @@
    }
   ]
  },
- "322c65767881b14a8091e150916f81ced550abdcd435bbf89ca77b6610b55d2a": {
-  "events": [
-   {
-    "date": "2026-12-20",
-    "end_date": "",
-    "title": "【※中止】12/20(日)「かけっこ教室」",
-    "start_time": "",
-    "end_time": "",
-    "venue": "ファミリースポーツ広場トラックレーンエリア",
-    "address": "",
-    "kind": "event",
-    "notes": "雨天予報のため中止",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "12月20日(日)の開催となります。"
-   }
-  ]
- },
  "d15019a353a99439a5bc7fec5f687380772c3fce1ded1883a02db96e58c8952d": {
   "events": [
    {
@@ -4574,25 +4524,331 @@
    }
   ]
  },
- "0a709956c6cc03fe35701f9d532c71f4af46068f8ba4d856de83890e6c43c8b1": {
+ "bf65a236335277cb78273b0abed137b50543cedd12a8b1cd7e86faca07855dc0": {
+  "events": [
+   {
+    "date": "2027-01-04",
+    "end_date": "2027-01-11",
+    "title": "お正月あそび",
+    "start_time": "",
+    "end_time": "",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "福笑いや雪だるま落としなど",
+    "weekday": "",
+    "confidence": 1.0,
+    "evidence": "お正月あそび 1月4日(月)～1月11日(月)"
+   },
+   {
+    "date": "2027-01-12",
+    "end_date": "",
+    "title": "ひろば プチ講座",
+    "start_time": "10:30",
+    "end_time": "11:00",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "予約不要、冬の風邪のホームケアについて",
+    "weekday": "火",
+    "confidence": 1.0,
+    "evidence": "ひろば プチ講座 1月12日(火) 10:30～11:00"
+   },
+   {
+    "date": "2027-01-12",
+    "end_date": "",
+    "title": "保健師プチ講座",
+    "start_time": "10:30",
+    "end_time": "11:00",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "",
+    "weekday": "火",
+    "confidence": 0.9,
+    "evidence": "保健師 プチ講座 10:30～11:00"
+   },
+   {
+    "date": "2027-01-13",
+    "end_date": "",
+    "title": "ほっこりベビーマッサージ",
+    "start_time": "10:30",
+    "end_time": "11:00",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "★印は予約制イベントです。2週間前からひろばで直接予約",
+    "weekday": "水",
+    "confidence": 1.0,
+    "evidence": "★ほっこりベビーマッサージ 10:30～11:00"
+   },
+   {
+    "date": "2027-01-14",
+    "end_date": "",
+    "title": "産後ピラティス",
+    "start_time": "10:30",
+    "end_time": "11:00",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "★印は予約制イベントです。2週間前からひろばで直接予約",
+    "weekday": "木",
+    "confidence": 1.0,
+    "evidence": "★産後 ピラティス 10:30～11:00"
+   },
+   {
+    "date": "2027-01-15",
+    "end_date": "",
+    "title": "おはなしたまてばこ",
+    "start_time": "10:30",
+    "end_time": "11:00",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "",
+    "weekday": "金",
+    "confidence": 1.0,
+    "evidence": "おはなし たまてばこ 10:30～11:00"
+   },
+   {
+    "date": "2027-01-19",
+    "end_date": "",
+    "title": "英語でおはなし会",
+    "start_time": "11:00",
+    "end_time": "11:30",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "★印は予約制イベントです。2週間前からひろばで直接予約",
+    "weekday": "火",
+    "confidence": 1.0,
+    "evidence": "★英語で おはなし会 11:00～11:30"
+   },
+   {
+    "date": "2027-01-21",
+    "end_date": "",
+    "title": "心理士巡回訪問",
+    "start_time": "10:00",
+    "end_time": "12:00",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "（予約不要）心理士の加藤が担当します。",
+    "weekday": "木",
+    "confidence": 1.0,
+    "evidence": "心理士 巡回訪問 10:00～12:00"
+   },
+   {
+    "date": "2027-01-23",
+    "end_date": "",
+    "title": "ぱぱらんど☆",
+    "start_time": "10:30",
+    "end_time": "11:00",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "☆ぱぱらんど☆ 10:30～11:00"
+   },
+   {
+    "date": "2027-01-25",
+    "end_date": "",
+    "title": "ほっこりベビーマッサージ",
+    "start_time": "14:00",
+    "end_time": "14:30",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "★印は予約制イベントです。2週間前からひろばで直接予約",
+    "weekday": "月",
+    "confidence": 1.0,
+    "evidence": "★ほっこり ベビーマッサージ 14:00～14:30"
+   },
+   {
+    "date": "2027-01-26",
+    "end_date": "",
+    "title": "Hi♪ベイビーズ",
+    "start_time": "09:30",
+    "end_time": "11:00",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "（予約不要）対象：生後1か月頃から1歳のお誕生月までの親子",
+    "weekday": "火",
+    "confidence": 1.0,
+    "evidence": "Hi♪ ベイビーズ 9:30～11:00"
+   },
+   {
+    "date": "2027-02-19",
+    "end_date": "",
+    "title": "赤ちゃんマッサージでハッピーコミュニケーション",
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "venue": "コミュニティ会館３階 集会室第５",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "対象：３～６か月のお子さんと保護者、1月19日(水)予約開始 ※電話でもご予約承ります。",
+    "weekday": "金",
+    "confidence": 1.0,
+    "evidence": "２月１９日(金) １０：００～１１：００"
+   }
+  ]
+ },
+ "5e11df31ebd315ca508c0289667b27680dfdbdc7a9149fe1b89d3da9b99d3426": {
+  "events": [
+   {
+    "date": "2027-01-01",
+    "end_date": "2027-01-31",
+    "title": "🎵お正月遊び🎵",
+    "start_time": "",
+    "end_time": "",
+    "venue": "清新町 子育てひろば",
+    "address": "清新町１－４－１－１０７",
+    "kind": "event",
+    "notes": "(１月中実施)",
+    "weekday": "",
+    "confidence": 0.9,
+    "evidence": "(１月中実施)"
+   },
+   {
+    "date": "2027-01-12",
+    "end_date": "",
+    "title": "心理士巡回",
+    "start_time": "10:00",
+    "end_time": "12:00",
+    "venue": "清新町 子育てひろば",
+    "address": "清新町１－４－１－１０７",
+    "kind": "event",
+    "notes": "1月は心理士の加藤が担当します。",
+    "weekday": "火",
+    "confidence": 1.0,
+    "evidence": "1月１２日(火)10：00～12：00"
+   },
+   {
+    "date": "2027-01-14",
+    "end_date": "",
+    "title": "赤ちゃんマッサージ",
+    "start_time": "10:00",
+    "end_time": "",
+    "venue": "清新町 子育てひろば",
+    "address": "清新町１－４－１－１０７",
+    "kind": "event",
+    "notes": "対象：生後２か月～８ヶ月、定員：先着１２組",
+    "weekday": "木",
+    "confidence": 1.0,
+    "evidence": "実施日時：１月１４日(木)１０：００～"
+   },
+   {
+    "date": "2027-01-18",
+    "end_date": "",
+    "title": "オリジナルの名札作り",
+    "start_time": "09:30",
+    "end_time": "",
+    "venue": "清新町 子育てひろば",
+    "address": "清新町１－４－１－１０７",
+    "kind": "event",
+    "notes": "定員：先着３名（３０分程度）",
+    "weekday": "月",
+    "confidence": 1.0,
+    "evidence": "実施日時：１月１８日(月)"
+   },
+   {
+    "date": "2027-01-21",
+    "end_date": "",
+    "title": "ほっこりベビーマッサージ",
+    "start_time": "10:30",
+    "end_time": "",
+    "venue": "清新町 子育てひろば",
+    "address": "清新町１－４－１－１０７",
+    "kind": "event",
+    "notes": "対象：生後２か月～８ヶ月、定員：先着８組",
+    "weekday": "木",
+    "confidence": 1.0,
+    "evidence": "実施日：１月２１日(木)"
+   },
+   {
+    "date": "2027-02-04",
+    "end_date": "",
+    "title": "ほっこりベビーマッサージ",
+    "start_time": "10:30",
+    "end_time": "",
+    "venue": "清新町 子育てひろば",
+    "address": "清新町１－４－１－１０７",
+    "kind": "event",
+    "notes": "対象：生後２か月～８ヶ月、定員：先着８組",
+    "weekday": "木",
+    "confidence": 1.0,
+    "evidence": "実施日：２月４日(木)"
+   },
+   {
+    "date": "2027-01-25",
+    "end_date": "",
+    "title": "Bettyさんのおはなし会",
+    "start_time": "15:30",
+    "end_time": "",
+    "venue": "清新町 子育てひろば",
+    "address": "清新町１－４－１－１０７",
+    "kind": "event",
+    "notes": "予約なしで参加できます",
+    "weekday": "月",
+    "confidence": 1.0,
+    "evidence": "１月２５日(月)１５：３０～"
+   },
+   {
+    "date": "2027-01-29",
+    "end_date": "",
+    "title": "おはなしクレヨンさんのおはなし会",
+    "start_time": "14:00",
+    "end_time": "",
+    "venue": "清新町 子育てひろば",
+    "address": "清新町１－４－１－１０７",
+    "kind": "event",
+    "notes": "予約なしで参加できます",
+    "weekday": "金",
+    "confidence": 1.0,
+    "evidence": "１月２９日(金)１４：００～"
+   }
+  ]
+ },
+ "b4512bf3ff59281e9e7bdf25c07f1daf664d90c66edbe54f4770fa81a9de2f22": {
+  "events": [
+   {
+    "date": "2026-11-22",
+    "end_date": "",
+    "title": "星空観察会~秋の星座と月土星~",
+    "start_time": "18:00",
+    "end_time": "20:00",
+    "venue": "なぎさ公園 展望の丘",
+    "address": "東京都江戸川区南葛西7丁目3番",
+    "kind": "event",
+    "notes": "定員:40家族、参加費:500円(1家族)、対象:小学3年生程度",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "日付 :令和8年11月22日(日)"
+   }
+  ]
+ },
+ "389f1829993fb4a48ae966a2718370cf1e715601016d21bf162ce41bbae454df": {
   "events": [
    {
     "date": "2026-11-14",
     "end_date": "",
-    "title": "葛西署 かさいやさしいまちづくりふぇすた",
+    "title": "かさいやさしいまちづくりふぇすた",
     "start_time": "10:00",
     "end_time": "15:00",
     "venue": "アリオ葛西店ウエストコート",
     "address": "東京都江戸川区東葛西9丁目3番3号",
     "kind": "event",
-    "notes": "事前申し込みは不要です。直接会場へお越しください。",
+    "notes": "事前の申し込みは不要です。直接会場へお越しください。",
     "weekday": "土",
     "confidence": 1.0,
     "evidence": "令和8年11月14日(土曜)"
    }
   ]
  },
- "8446592742ac8a7f5eaf3377c7b33ff9b40aa39f0f8d0333b35a050eaf9545f3": {
+ "dabadaafaf2ab285f5135dd3135062c666ef2cd3e497a646ebfdfb6f5ba7241d": {
   "events": [
    {
     "date": "2026-11-07",
@@ -4603,17 +4859,35 @@
     "venue": "江戸川河川敷(二輪車訓練場)",
     "address": "東京都江戸川区東小岩3番24",
     "kind": "event",
-    "notes": "定員30名。電話予約制。参加費無料、傷害保険加入料200円",
+    "notes": "定員30名。電話予約制。参加費無料(傷害保険加入料200円必要)。各自の二輪車持込",
     "weekday": "土",
-    "confidence": 0.95,
+    "confidence": 1.0,
     "evidence": "令和8年11月7日(土曜)"
    }
   ]
  },
- "27773f40835fc6e3d52a504b9060716e2070587ec7d69ff28221ab56994f3b3e": {
+ "0d3f548dfd59c95b7031fcd99d775c4e9ae8d0a56af4ce0f17967c052e4934fe": {
+  "events": [
+   {
+    "date": "2027-01-24",
+    "end_date": "",
+    "title": "地下鉄博物館で広報活動",
+    "start_time": "",
+    "end_time": "",
+    "venue": "地下鉄博物館",
+    "address": "",
+    "kind": "event",
+    "notes": "広報活動の実施",
+    "weekday": "日",
+    "confidence": 0.9,
+    "evidence": "令和9年1月24日(日)に地下鉄博物館で広報活動"
+   }
+  ]
+ },
+ "db10532caee77bd19b58f5fb702c12719cbcefa160503fdd6a865d8c1d8a8b56": {
   "events": []
  },
- "84b4d70f7171d99fa10ce2432477c693f3c6e51e4a5abc85f679a0d80288c982": {
+ "9e0157e5b130f5ef960d840e48ff37da38e9b62f6209d6e8213aae0768e3ea52": {
   "events": [
    {
     "date": "2026-04-11",
@@ -4687,7 +4961,7 @@
    }
   ]
  },
- "6ba756f14ddd99107e4a22734bab0317c4bb64400cd3706cf44448d165edf0ef": {
+ "d72d5059ee83c14bdf7e9d0d538c28576b1cca66282af33852835f459c0eb221": {
   "events": [
    {
     "date": "2026-04-11",
@@ -4715,7 +4989,7 @@
     "notes": "有料試合",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "5月16日(土) 13:00KO vs東京ユナイテッドFC"
+    "evidence": "5月16日(土) 13:00KO vs東京ユナイテッドFC ★"
    },
    {
     "date": "2026-07-26",
@@ -4729,7 +5003,7 @@
     "notes": "有料試合",
     "weekday": "日",
     "confidence": 1.0,
-    "evidence": "7月26日(日) 17:00KOvsSHIBUYA CITY FC"
+    "evidence": "7月26日(日) 17:00KOvsSHIBUYA CITY FC ★"
    },
    {
     "date": "2026-08-22",
@@ -4743,7 +5017,7 @@
     "notes": "有料試合",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "8月22日(土) 17:00KO vsエリース豊島FC"
+    "evidence": "8月22日(土) 17:00KO vsエリース豊島FC ★"
    },
    {
     "date": "2026-09-05",
@@ -4757,7 +5031,7 @@
     "notes": "有料試合",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "9月5日(土) 17:00KO vs流通経済大学ドラゴンズ龍ヶ崎"
+    "evidence": "9月5日(土) 17:00KO vs流通経済大学ドラゴンズ龍ヶ崎 ★"
    },
    {
     "date": "2026-09-13",
@@ -4771,7 +5045,39 @@
     "notes": "有料試合",
     "weekday": "日",
     "confidence": 1.0,
-    "evidence": "9月13日(日) 17:30KO vs南葛SC"
+    "evidence": "9月13日(日) 17:30KO vs南葛SC ★"
+   }
+  ]
+ },
+ "1281a70039b3eb8a33a9b05e59e7d05008b825e0b018853232774643be6ebfd1": {
+  "events": [
+   {
+    "date": "2026-10-31",
+    "end_date": "2027-03-14",
+    "title": "戦後日本を代表する彫刻家 「柳原義達の世界・人体」",
+    "start_time": "",
+    "end_time": "",
+    "venue": "関口美術館 本館",
+    "address": "東京都江戸川区中葛西6-7-12",
+    "kind": "event",
+    "notes": "現在「人体」を鑑賞していただけます。",
+    "weekday": "",
+    "confidence": 0.95,
+    "evidence": "10.31-2027. 3.14"
+   },
+   {
+    "date": "2026-11-14",
+    "end_date": "2027-03-14",
+    "title": "印象派の夜明け前 バルビゾン派",
+    "start_time": "",
+    "end_time": "",
+    "venue": "関口美術館 東館",
+    "address": "東京都江戸川区中葛西6-7-12",
+    "kind": "event",
+    "notes": "本館・東館2館共通チケットあり",
+    "weekday": "土",
+    "confidence": 0.95,
+    "evidence": "11.14(土)-2027. 3.14(日)"
    }
   ]
  }

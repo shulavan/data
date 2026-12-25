@@ -754,5 +754,11 @@
     "lon": 139.857574,
     "municipality": "江戸川区",
     "provider": "GSI"
+  },
+  "江戸川区船堀1-3-1": {
+    "lat": 35.686188,
+    "lon": 139.862045,
+    "municipality": "江戸川区",
+    "provider": "GSI"
   }
 }
