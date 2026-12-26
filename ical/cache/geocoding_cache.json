@@ -760,5 +760,29 @@
     "lon": 139.862045,
     "municipality": "江戸川区",
     "provider": "GSI"
+  },
+  "江戸川区瑞江4丁目11番5号": {
+    "lat": 35.693783,
+    "lon": 139.891083,
+    "municipality": "江戸川区",
+    "provider": "GSI"
+  },
+  "東京都江戸川区北葛西2-11-39": {
+    "lat": 35.672775,
+    "lon": 139.85672,
+    "municipality": "江戸川区",
+    "provider": "GSI"
+  },
+  "東京都江戸川区平井7-1-6": {
+    "lat": 35.711594,
+    "lon": 139.839493,
+    "municipality": "江戸川区",
+    "provider": "GSI"
+  },
+  "東京都江戸川区瑞江4-11-5": {
+    "lat": 35.693783,
+    "lon": 139.891083,
+    "municipality": "江戸川区",
+    "provider": "GSI"
   }
 }
