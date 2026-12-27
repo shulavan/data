@@ -2977,24 +2977,6 @@
    }
   ]
  },
- "5053c58fd54731782fb29151f32a7c105d0c0dcd9e475cfa44bae5103496d776": {
-  "events": [
-   {
-    "date": "2026-11-21",
-    "end_date": "2026-12-25",
-    "title": "冬ざくらイルミネーション",
-    "start_time": "16:30",
-    "end_time": "21:30",
-    "venue": "新川さくら館 広場",
-    "address": "東京都江戸川区船堀7丁目15番12号",
-    "kind": "event",
-    "notes": "",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "[開催期間]11月21(土)~12月25(金)"
-   }
-  ]
- },
  "2f53999d49c1dbbb9ed66700719987122deea45274f1450df94f1d6b9b5ee18b": {
   "events": [
    {
@@ -4812,42 +4794,6 @@
    }
   ]
  },
- "b4512bf3ff59281e9e7bdf25c07f1daf664d90c66edbe54f4770fa81a9de2f22": {
-  "events": [
-   {
-    "date": "2026-11-22",
-    "end_date": "",
-    "title": "星空観察会~秋の星座と月土星~",
-    "start_time": "18:00",
-    "end_time": "20:00",
-    "venue": "なぎさ公園 展望の丘",
-    "address": "東京都江戸川区南葛西7丁目3番",
-    "kind": "event",
-    "notes": "定員:40家族、参加費:500円(1家族)、対象:小学3年生程度",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "日付 :令和8年11月22日(日)"
-   }
-  ]
- },
- "389f1829993fb4a48ae966a2718370cf1e715601016d21bf162ce41bbae454df": {
-  "events": [
-   {
-    "date": "2026-11-14",
-    "end_date": "",
-    "title": "かさいやさしいまちづくりふぇすた",
-    "start_time": "10:00",
-    "end_time": "15:00",
-    "venue": "アリオ葛西店ウエストコート",
-    "address": "東京都江戸川区東葛西9丁目3番3号",
-    "kind": "event",
-    "notes": "事前の申し込みは不要です。直接会場へお越しください。",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "令和8年11月14日(土曜)"
-   }
-  ]
- },
  "1281a70039b3eb8a33a9b05e59e7d05008b825e0b018853232774643be6ebfd1": {
   "events": [
    {
@@ -4895,101 +4841,6 @@
     "weekday": "土",
     "confidence": 0.95,
     "evidence": "令和8年11月7日(土曜)"
-   }
-  ]
- },
- "224b1a9e476ee9e53e89c8960a67e31bc4a36ca59f8aa2907db78c3b1ad7273c": {
-  "events": [
-   {
-    "date": "2027-01-24",
-    "end_date": "",
-    "title": "地下鉄博物館で広報活動",
-    "start_time": "",
-    "end_time": "",
-    "venue": "地下鉄博物館",
-    "address": "",
-    "kind": "event",
-    "notes": "広報活動",
-    "weekday": "日",
-    "confidence": 0.9,
-    "evidence": "令和9年1月24日(日)に地下鉄博物館で広報活動を実施します!"
-   }
-  ]
- },
- "61cfd72203f6b0cceaa01ad5254101bfd7af913fbbf8c9ac5dd835b6d03dd81a": {
-  "events": []
- },
- "d047d28ac4c178a2f75971b4e02496615c7f23590b8202dbd0e94934e6dfa580": {
-  "events": [
-   {
-    "date": "2026-04-11",
-    "end_date": "",
-    "title": "東京23FC vs 東邦チタニウム（第60回関東サッカーリーグ1部）",
-    "start_time": "13:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "4月11日(土)\n1:00 PM\n東京23FC\n東邦チタニウム\nスピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-05-16",
-    "end_date": "",
-    "title": "東京23FC vs 東京ユナイテッドFC（第60回関東サッカーリーグ1部）",
-    "start_time": "13:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "5月16日(土)\n1:00 PM\n東京23FC\n東京ユナイテッドFC\nスピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-07-26",
-    "end_date": "",
-    "title": "東京23FC vs SHIBUYA CITY FC（第60回関東サッカーリーグ1部）",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "7月26日(日)\n5:00 PM\n東京23FC\nSHIBUYA CITY FC\nスピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-09-05",
-    "end_date": "",
-    "title": "東京23FC vs 流通経済大学ドラゴンズ龍ヶ崎（第60回関東サッカーリーグ1部）",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "9月5日(土)\n5:00 PM\n東京23FC\n流通経済大学ドラゴンズ龍ヶ崎\nスピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-09-13",
-    "end_date": "",
-    "title": "東京23FC vs 南葛SC（第60回関東サッカーリーグ1部）",
-    "start_time": "17:30",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "9月13日(日)\n5:30 PM\n東京23FC\n南葛SC\nスピアーズえどりくフィールド"
    }
   ]
  },
@@ -5078,6 +4929,155 @@
     "weekday": "日",
     "confidence": 1.0,
     "evidence": "9月13日(日) 17:30KO vs南葛SC"
+   }
+  ]
+ },
+ "d02cd241080d92d066e0fd85405309c4d4d7c88f6835bb27499c6187ce3bf98f": {
+  "events": [
+   {
+    "date": "2026-12-26",
+    "end_date": "",
+    "title": "ノルディックスローウォーキング",
+    "start_time": "10:00",
+    "end_time": "12:00",
+    "venue": "ファミリースポーツ広場 総合レクリエーション公園サービスセンター前",
+    "address": "東京都江戸川区南葛西3丁目17番1号",
+    "kind": "event",
+    "notes": "対象:60歳以上 男女、定員:15名、参加費:1,000円",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "2026年12月26日(土)に「ノルディックスローウォーキング」を開催いたします。"
+   }
+  ]
+ },
+ "b511c5883a55f373511f085f78bdbd7d8d97c6bfbd88904e3a2cbf7960b0cc46": {
+  "events": [
+   {
+    "date": "2026-11-21",
+    "end_date": "2026-12-25",
+    "title": "冬ざくらイルミネーション",
+    "start_time": "16:30",
+    "end_time": "21:30",
+    "venue": "新川さくら館 広場",
+    "address": "東京都江戸川区船堀7丁目15番12号",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "[開催期間]11月21日(土)~12月25日(金)"
+   }
+  ]
+ },
+ "9c6aaa920bd08759f9cf032166c0141f00ca939432923095c879f8797dcc3846": {
+  "events": [
+   {
+    "date": "2026-11-14",
+    "end_date": "",
+    "title": "葛西署 かさいやさしいまちづくりふぇすた",
+    "start_time": "10:00",
+    "end_time": "15:00",
+    "venue": "アリオ葛西店ウエストコート",
+    "address": "東京都江戸川区東葛西9丁目3番3号",
+    "kind": "event",
+    "notes": "事前申込不要。ステージ発表、警察車両展示、キャラクターふれあい等",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "令和8年11月14日(土曜) 午前10時00分から午後3時00分までの間"
+   }
+  ]
+ },
+ "e5b035d8b02b0ee044cc62a3b4451af1099fe2a9f89e04b7a244523c81e60e78": {
+  "events": [
+   {
+    "date": "2027-01-24",
+    "end_date": "",
+    "title": "地下鉄博物館で広報活動",
+    "start_time": "",
+    "end_time": "",
+    "venue": "地下鉄博物館",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "日",
+    "confidence": 0.9,
+    "evidence": "令和9年1月24日(日)に地下鉄博物館で広報活動"
+   }
+  ]
+ },
+ "4fa4cab4ede881060f4961417b4281cbe179a761aea4cb384a97f709851dfbec": {
+  "events": []
+ },
+ "b4eb4560e11085a84c8837d2db8f9e67221d4837ff2795f04ca57518f2bc80ad": {
+  "events": [
+   {
+    "date": "2026-04-11",
+    "end_date": "",
+    "title": "東京23FC vs 東邦チタニウム（第60回関東サッカーリーグ1部）",
+    "start_time": "13:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "4月11(土)\n1:00 PM\n東京23FC\n0\n0\n東邦チタニウム\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-05-16",
+    "end_date": "",
+    "title": "東京23FC vs 東京ユナイテッドFC（第60回関東サッカーリーグ1部）",
+    "start_time": "13:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "5月16日(土)\n1:00 PM\n東京23FC\n1\n1\n東京ユナイテッドFC\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-07-26",
+    "end_date": "",
+    "title": "東京23FC vs SHIBUYA CITY FC（第60回関東サッカーリーグ1部）",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "7月26日(日)\n5:00 PM\n東京23FC\n1\n4\nSHIBUYA CITY FC\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-09-05",
+    "end_date": "",
+    "title": "東京23FC vs 流通経済大学ドラゴンズ龍ヶ崎（第60回関東サッカーリーグ1部）",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "9月5日(土)\n5:00 PM\n東京23FC\n4\n1\n流通経済大学ドラゴンズ龍ヶ崎\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-09-13",
+    "end_date": "",
+    "title": "東京23FC vs 南葛SC（第60回関東サッカーリーグ1部）",
+    "start_time": "17:30",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "9月13日(日)\n5:30 PM\n東京23FC\n2\n0\n南葛SC\nスピアーズえどりくフィールド"
    }
   ]
  }
