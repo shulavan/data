@@ -4249,38 +4249,6 @@
    }
   ]
  },
- "4c380a8c74f2328af67711d063dc4cd0537de96755e6b5a37138301df0b155fc": {
-  "events": [
-   {
-    "date": "2026-12-16",
-    "end_date": "",
-    "title": "クリスマス特別企画!英語でベビー&ママヨガ",
-    "start_time": "09:30",
-    "end_time": "10:15",
-    "venue": "総合レクリエーション公園ファミリースポーツ広場 サービスセンター内屋内ひろば",
-    "address": "東京都江戸川区南葛西3-17-1",
-    "kind": "event",
-    "notes": "首が座った赤ちゃん~1人で自由に歩けるお子様、定員各回親子8組、参加費1,500円",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日 付:2026年12月16日(水)"
-   },
-   {
-    "date": "2026-12-16",
-    "end_date": "",
-    "title": "クリスマス特別企画!英語でベビー&ママヨガ",
-    "start_time": "10:30",
-    "end_time": "11:15",
-    "venue": "総合レクリエーション公園ファミリースポーツ広場 サービスセンター内屋内ひろば",
-    "address": "東京都江戸川区南葛西3-17-1",
-    "kind": "event",
-    "notes": "1人で自由に歩ける・未就学児までのお子様、定員各回親子8組、参加費1,500円",
-    "weekday": "水",
-    "confidence": 0.9,
-    "evidence": "日 付:2026年12月16日(水)"
-   }
-  ]
- },
  "251b11e9c8437c19c5d66326b381b2fc68144773170f21158ed3de0369cd5cf4": {
   "events": [
    {
@@ -4464,45 +4432,6 @@
     "weekday": "火",
     "confidence": 1.0,
     "evidence": "2026年12月29日(火)\nDISTRO DAY year end special"
-   }
-  ]
- },
- "2d0f5454541112162ba95cc2ceb461d184dfeea55c2c91dd264c6ac4baf41f15": {
-  "events": [
-   {
-    "date": "2026-11-28",
-    "end_date": "",
-    "title": "ノルディックスローウォーキング",
-    "start_time": "10:00",
-    "end_time": "12:00",
-    "venue": "ファミリースポーツ広場 総合レクリエーション公園サービスセンター前",
-    "address": "東京都江戸川区南葛西3丁目17番1号",
-    "kind": "event",
-    "notes": "定員:15名 参加費:1,000円 対象:60歳以上",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "2026年11月28日(土)に「ノルディックスローウォーキング」を開催いたします。"
-   }
-  ]
- },
- "682578d0c7273f7f21f436e4b7b66dac285c5b8dcf2ac06f44383097e95ad830": {
-  "events": [
-   {
-    "title": "綾瀬車両基地 5000系見学会",
-    "date": "2027-02-13",
-    "end_date": "",
-    "time": "",
-    "weekday": "",
-    "venue": "地下鉄博物館",
-    "address": "東京都江戸川区東葛西六丁目3番1号",
-    "target": "",
-    "cost": "",
-    "capacity": "",
-    "deadline": "",
-    "url": "https://www.chikahaku.jp/event/",
-    "kind": "event",
-    "confidence": 1.0,
-    "evidence": "2027/2/13 イベント綾瀬車両基地 5000系見学会"
    }
   ]
  },
@@ -4826,24 +4755,6 @@
    }
   ]
  },
- "6cbc1c8f98160509d59bcc410b1036fce27c881d6c8bd4b7277dbb733634c070": {
-  "events": [
-   {
-    "date": "2026-11-07",
-    "end_date": "",
-    "title": "小松川署 二輪車実技教室(サタデーバイクスクール)",
-    "start_time": "10:00",
-    "end_time": "12:00",
-    "venue": "江戸川河川敷(二輪車訓練場)",
-    "address": "東京都江戸川区東小岩3番24",
-    "kind": "event",
-    "notes": "定員30名。電話予約制。参加費無料、傷害保険加入料200円",
-    "weekday": "土",
-    "confidence": 0.95,
-    "evidence": "令和8年11月7日(土曜)"
-   }
-  ]
- },
  "2ad31ebebec949d6695d9eda1496f28fb5e977ed302bfe18f751d4e7336f9975": {
   "events": [
    {
@@ -4968,25 +4879,79 @@
    }
   ]
  },
- "9c6aaa920bd08759f9cf032166c0141f00ca939432923095c879f8797dcc3846": {
+ "322c65767881b14a8091e150916f81ced550abdcd435bbf89ca77b6610b55d2a": {
+  "events": [
+   {
+    "date": "2026-12-20",
+    "end_date": "",
+    "title": "かけっこ教室",
+    "start_time": "",
+    "end_time": "",
+    "venue": "ファミリースポーツ広場トラックレーンエリア",
+    "address": "",
+    "kind": "event",
+    "notes": "【※中止】雨天予報のため中止",
+    "weekday": "日",
+    "confidence": 0.9,
+    "evidence": "12月20日(日)の開催となります。"
+   }
+  ]
+ },
+ "f50aa115256657d083bacdd3f4dca064ac68288e118fc5365163d04b02d3c4da": {
+  "events": [
+   {
+    "date": "2027-01-31",
+    "end_date": "",
+    "title": "かけっこ教室",
+    "start_time": "",
+    "end_time": "",
+    "venue": "ファミリースポーツ広場トラックレーンエリア",
+    "address": "",
+    "kind": "event",
+    "notes": "テーマは「走って、つないで、競争しよう! 」2部制",
+    "weekday": "日",
+    "confidence": 0.95,
+    "evidence": "1月31日(日)の開催となります。"
+   }
+  ]
+ },
+ "d3418ba15373ab1f0b92c518e9b13745fb77011d9b6f43e1bd9f37a59edf530c": {
   "events": [
    {
     "date": "2026-11-14",
     "end_date": "",
-    "title": "葛西署 かさいやさしいまちづくりふぇすた",
+    "title": "かさいやさしいまちづくりふぇすた",
     "start_time": "10:00",
     "end_time": "15:00",
     "venue": "アリオ葛西店ウエストコート",
     "address": "東京都江戸川区東葛西9丁目3番3号",
     "kind": "event",
-    "notes": "事前申込不要。ステージ発表、警察車両展示、キャラクターふれあい等",
+    "notes": "事前申込不要。ステージ発表や警察車両展示、キャラクターふれあい等",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "令和8年11月14日(土曜) 午前10時00分から午後3時00分までの間"
+    "evidence": "令和8年11月14日(土曜)"
    }
   ]
  },
- "e5b035d8b02b0ee044cc62a3b4451af1099fe2a9f89e04b7a244523c81e60e78": {
+ "dabadaafaf2ab285f5135dd3135062c666ef2cd3e497a646ebfdfb6f5ba7241d": {
+  "events": [
+   {
+    "date": "2026-11-07",
+    "end_date": "",
+    "title": "小松川署 二輪車実技教室(サタデーバイクスクール)",
+    "start_time": "10:00",
+    "end_time": "12:00",
+    "venue": "江戸川河川敷(二輪車訓練場)",
+    "address": "東京都江戸川区東小岩3番24",
+    "kind": "event",
+    "notes": "電話予約制（定員30名）、保険料200円、要二輪車持参",
+    "weekday": "土",
+    "confidence": 0.95,
+    "evidence": "令和8年11月7日(土曜)"
+   }
+  ]
+ },
+ "224b1a9e476ee9e53e89c8960a67e31bc4a36ca59f8aa2907db78c3b1ad7273c": {
   "events": [
    {
     "date": "2027-01-24",
@@ -4997,17 +4962,17 @@
     "venue": "地下鉄博物館",
     "address": "",
     "kind": "event",
-    "notes": "",
+    "notes": "広報活動の実施",
     "weekday": "日",
     "confidence": 0.9,
     "evidence": "令和9年1月24日(日)に地下鉄博物館で広報活動"
    }
   ]
  },
- "4fa4cab4ede881060f4961417b4281cbe179a761aea4cb384a97f709851dfbec": {
+ "61cfd72203f6b0cceaa01ad5254101bfd7af913fbbf8c9ac5dd835b6d03dd81a": {
   "events": []
  },
- "b4eb4560e11085a84c8837d2db8f9e67221d4837ff2795f04ca57518f2bc80ad": {
+ "b22b7900509b982e8490c2c0c61c3a472f4fd25824702f3ec0051187ae7855c4": {
   "events": [
    {
     "date": "2026-04-11",
@@ -5021,7 +4986,7 @@
     "notes": "",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "4月11(土)\n1:00 PM\n東京23FC\n0\n0\n東邦チタニウム\nスピアーズえどりくフィールド"
+    "evidence": "4月11日(土)\n1:00 PM\n東京23FC\n東邦チタニウム\nスピアーズえどりくフィールド"
    },
    {
     "date": "2026-05-16",
@@ -5035,7 +5000,7 @@
     "notes": "",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "5月16日(土)\n1:00 PM\n東京23FC\n1\n1\n東京ユナイテッドFC\nスピアーズえどりくフィールド"
+    "evidence": "5月16日(土)\n1:00 PM\n東京23FC\n東京ユナイテッドFC\nスピアーズえどりくフィールド"
    },
    {
     "date": "2026-07-26",
@@ -5049,7 +5014,7 @@
     "notes": "",
     "weekday": "日",
     "confidence": 1.0,
-    "evidence": "7月26日(日)\n5:00 PM\n東京23FC\n1\n4\nSHIBUYA CITY FC\nスピアーズえどりくフィールド"
+    "evidence": "7月26日(日)\n5:00 PM\n東京23FC\nSHIBUYA CITY FC\nスピアーズえどりくフィールド"
    },
    {
     "date": "2026-09-05",
@@ -5063,7 +5028,7 @@
     "notes": "",
     "weekday": "土",
     "confidence": 1.0,
-    "evidence": "9月5日(土)\n5:00 PM\n東京23FC\n4\n1\n流通経済大学ドラゴンズ龍ヶ崎\nスピアーズえどりくフィールド"
+    "evidence": "9月5日(土)\n5:00 PM\n東京23FC\n流通経済大学ドラゴンズ龍ヶ崎\nスピアーズえどりくフィールド"
    },
    {
     "date": "2026-09-13",
@@ -5077,7 +5042,28 @@
     "notes": "",
     "weekday": "日",
     "confidence": 1.0,
-    "evidence": "9月13日(日)\n5:30 PM\n東京23FC\n2\n0\n南葛SC\nスピアーズえどりくフィールド"
+    "evidence": "9月13日(日)\n5:30 PM\n東京23FC\n南葛SC\nスピアーズえどりくフィールド"
+   }
+  ]
+ },
+ "56bdafadd390ebe2b0bf505ada0b6470f3060df4ad912a75f68a17263a107b42": {
+  "events": [
+   {
+    "title": "綾瀬車両基地 5000系見学会",
+    "date": "2027-02-13",
+    "end_date": "",
+    "start_time": "",
+    "end_time": "",
+    "weekday": "",
+    "location": "地下鉄博物館",
+    "address": "東京都江戸川区東葛西六丁目3番1号東京メトロ東西線葛西駅高架下",
+    "target": "",
+    "cost": "",
+    "capacity": "",
+    "deadline": "",
+    "kind": "event",
+    "confidence": 1.0,
+    "evidence": "2027/2/13 イベント綾瀬車両基地 5000系見学会"
    }
   ]
  }
