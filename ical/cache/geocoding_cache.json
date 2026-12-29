@@ -784,5 +784,29 @@
     "lon": 139.891083,
     "municipality": "江戸川区",
     "provider": "GSI"
+  },
+  "江戸川区東松本二丁目14番12号": {
+    "lat": 35.720634,
+    "lon": 139.88205,
+    "municipality": "江戸川区",
+    "provider": "GSI"
+  },
+  "東京都江戸川区東松本2-14-12": {
+    "lat": 35.720634,
+    "lon": 139.88205,
+    "municipality": "江戸川区",
+    "provider": "GSI"
+  },
+  "東京都江戸川区東葛西6-5-19": {
+    "lat": 35.662586,
+    "lon": 139.874023,
+    "municipality": "江戸川区",
+    "provider": "GSI"
+  },
+  "東京都江戸川区臨海町4-1-2": {
+    "lat": 35.647411,
+    "lon": 139.85994,
+    "municipality": "江戸川区",
+    "provider": "GSI"
   }
 }
