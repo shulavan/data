@@ -4827,24 +4827,6 @@
    }
   ]
  },
- "fc2b64aa38f2fb493ed563bf42dfddeca19f185d429324aad25324259d27bfe8": {
-  "events": [
-   {
-    "date": "2026-11-14",
-    "end_date": "",
-    "title": "かさいやさしいまちづくりふぇすた",
-    "start_time": "10:00",
-    "end_time": "15:00",
-    "venue": "アリオ葛西店ウエストコート",
-    "address": "東京都江戸川区東葛西9丁目3番3号",
-    "kind": "event",
-    "notes": "事前申込不要。ステージ発表、警察車両展示、キャラクターふれあい等",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "令和8年11月14日(土曜)"
-   }
-  ]
- },
  "cb4514c23f7bab9e0bbaad49b3f2e5698238099c2aba6cb0227f1775dcf9ee28": {
   "events": [
    {
@@ -4878,83 +4860,6 @@
     "weekday": "",
     "confidence": 1.0,
     "evidence": "2026年10月31日~2027年03月14日"
-   }
-  ]
- },
- "7b21c5429a164b34eedb0efd5491df5507a168a3d79fd22456fbdba0e821bcdf": {
-  "events": []
- },
- "b22b7900509b982e8490c2c0c61c3a472f4fd25824702f3ec0051187ae7855c4": {
-  "events": [
-   {
-    "date": "2026-04-11",
-    "end_date": "",
-    "title": "東京23FC vs 東邦チタニウム（第60回関東サッカーリーグ1部）",
-    "start_time": "13:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "4月11日(土)\n1:00 PM\n東京23FC\n東邦チタニウム\nスピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-05-16",
-    "end_date": "",
-    "title": "東京23FC vs 東京ユナイテッドFC（第60回関東サッカーリーグ1部）",
-    "start_time": "13:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "5月16日(土)\n1:00 PM\n東京23FC\n東京ユナイテッドFC\nスピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-07-26",
-    "end_date": "",
-    "title": "東京23FC vs SHIBUYA CITY FC（第60回関東サッカーリーグ1部）",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "7月26日(日)\n5:00 PM\n東京23FC\nSHIBUYA CITY FC\nスピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-09-05",
-    "end_date": "",
-    "title": "東京23FC vs 流通経済大学ドラゴンズ龍ヶ崎（第60回関東サッカーリーグ1部）",
-    "start_time": "17:00",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "土",
-    "confidence": 1.0,
-    "evidence": "9月5日(土)\n5:00 PM\n東京23FC\n流通経済大学ドラゴンズ龍ヶ崎\nスピアーズえどりくフィールド"
-   },
-   {
-    "date": "2026-09-13",
-    "end_date": "",
-    "title": "東京23FC vs 南葛SC（第60回関東サッカーリーグ1部）",
-    "start_time": "17:30",
-    "end_time": "",
-    "venue": "スピアーズえどりくフィールド",
-    "address": "",
-    "kind": "event",
-    "notes": "",
-    "weekday": "日",
-    "confidence": 1.0,
-    "evidence": "9月13日(日)\n5:30 PM\n東京23FC\n南葛SC\nスピアーズえどりくフィールド"
    }
   ]
  },
@@ -5043,6 +4948,119 @@
     "weekday": "日",
     "confidence": 1.0,
     "evidence": "9月13日(日) 17:30KO vs南葛SC"
+   }
+  ]
+ },
+ "5cb9b01c7ea5d0137060a42502e7b6d73e7ca24ab495f6e8206f71f544a75748": {
+  "events": [
+   {
+    "date": "2026-11-07",
+    "end_date": "",
+    "title": "小松川署 二輪車実技教室(サタデーバイクスクール)",
+    "start_time": "10:00",
+    "end_time": "12:00",
+    "venue": "江戸川河川敷(二輪車訓練場)",
+    "address": "東京都江戸川区東小岩3番24",
+    "kind": "event",
+    "notes": "定員30名。電話予約制。参加費無料(傷害保険加入料200円必要)。各自の二輪車持込",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "令和8年11月7日(土曜)"
+   }
+  ]
+ },
+ "829d6b1de361fa6d31318d75c49e3151e5244bd5e0c80711177e257c30e8bb83": {
+  "events": [
+   {
+    "date": "2027-01-24",
+    "end_date": "",
+    "title": "地下鉄博物館での広報活動",
+    "start_time": "",
+    "end_time": "",
+    "venue": "地下鉄博物館",
+    "address": "",
+    "kind": "event",
+    "notes": "広報活動",
+    "weekday": "日",
+    "confidence": 0.9,
+    "evidence": "令和9年1月24日(日)に地下鉄博物館で広報活動を実施します!"
+   }
+  ]
+ },
+ "3f0b2cc0eb35fce02a7efe40b272f2b432c7a3bd1accbbb7687276ff3c46a7d0": {
+  "events": []
+ },
+ "0984910f48c5e3da9d9e02a1ae9d4f62596c9b36edd0cfbd414fc94188a2245a": {
+  "events": [
+   {
+    "date": "2026-04-11",
+    "end_date": "",
+    "title": "東京23FC vs 東邦チタニウム（第60回関東サッカーリーグ1部）",
+    "start_time": "13:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "4月11日(土)\n1:00 PM\n東京23FC\n0\n0\n東邦チタニウム\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-05-16",
+    "end_date": "",
+    "title": "東京23FC vs 東京ユナイテッドFC（第60回関東サッカーリーグ1部）",
+    "start_time": "13:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "5月16日(土)\n1:00 PM\n東京23FC\n1\n1\n東京ユナイテッドFC\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-07-26",
+    "end_date": "",
+    "title": "東京23FC vs SHIBUYA CITY FC（第60回関東サッカーリーグ1部）",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "7月26日(日)\n5:00 PM\n東京23FC\n1\n4\nSHIBUYA CITY FC\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-09-05",
+    "end_date": "",
+    "title": "東京23FC vs 流通経済大学ドラゴンズ龍ヶ崎（第60回関東サッカーリーグ1部）",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "9月5日(土)\n5:00 PM\n東京23FC\n4\n1\n流通経済大学ドラゴンズ龍ヶ崎\nスピアーズえどりくフィールド"
+   },
+   {
+    "date": "2026-09-13",
+    "end_date": "",
+    "title": "東京23FC vs 南葛SC（第60回関東サッカーリーグ1部）",
+    "start_time": "17:30",
+    "end_time": "",
+    "venue": "スピアーズえどりくフィールド",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "9月13日(日)\n5:30 PM\n東京23FC\n2\n0\n南葛SC\nスピアーズえどりくフィールド"
    }
   ]
  }
