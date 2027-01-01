@@ -2,7 +2,7 @@
   "app_version": "3.2.39",
   "mode": "live",
   "coverage_complete": false,
-  "generated_at": "2026-12-31T10:32:14.408309+09:00",
+  "generated_at": "2027-01-01T10:51:17.647288+09:00",
   "timezone": "Asia/Tokyo",
   "months_requested": 12,
   "scope": "江戸川区内の開催場所を確認できたイベントのみ",
@@ -704,73 +704,13 @@
       "status": "ok",
       "months": [
         {
-          "year": 2026,
-          "month": 12,
-          "siteid": 6,
-          "site_label": "江戸川区公式",
-          "type": 1,
-          "http_status": 200,
-          "bytes": 55784,
-          "error": null
-        },
-        {
-          "year": 2026,
-          "month": 12,
-          "siteid": 6,
-          "site_label": "江戸川区公式",
-          "type": 2,
-          "http_status": 200,
-          "bytes": 74427,
-          "error": null
-        },
-        {
-          "year": 2026,
-          "month": 12,
-          "siteid": 7,
-          "site_label": "子ども未来館",
-          "type": 1,
-          "http_status": 200,
-          "bytes": 23614,
-          "error": null
-        },
-        {
-          "year": 2026,
-          "month": 12,
-          "siteid": 7,
-          "site_label": "子ども未来館",
-          "type": 2,
-          "http_status": 200,
-          "bytes": 25886,
-          "error": null
-        },
-        {
-          "year": 2026,
-          "month": 12,
-          "siteid": 8,
-          "site_label": "プロテクトミライ",
-          "type": 1,
-          "http_status": 200,
-          "bytes": 23688,
-          "error": null
-        },
-        {
-          "year": 2026,
-          "month": 12,
-          "siteid": 8,
-          "site_label": "プロテクトミライ",
-          "type": 2,
-          "http_status": 200,
-          "bytes": 25954,
-          "error": null
-        },
-        {
           "year": 2027,
           "month": 1,
           "siteid": 6,
           "site_label": "江戸川区公式",
           "type": 1,
           "http_status": 200,
-          "bytes": 60778,
+          "bytes": 60931,
           "error": null
         },
         {
@@ -780,7 +720,7 @@
           "site_label": "江戸川区公式",
           "type": 2,
           "http_status": 200,
-          "bytes": 76103,
+          "bytes": 75907,
           "error": null
         },
         {
@@ -790,7 +730,7 @@
           "site_label": "子ども未来館",
           "type": 1,
           "http_status": 200,
-          "bytes": 23922,
+          "bytes": 23931,
           "error": null
         },
         {
@@ -800,7 +740,7 @@
           "site_label": "子ども未来館",
           "type": 2,
           "http_status": 200,
-          "bytes": 25539,
+          "bytes": 25568,
           "error": null
         },
         {
@@ -810,7 +750,7 @@
           "site_label": "プロテクトミライ",
           "type": 1,
           "http_status": 200,
-          "bytes": 24006,
+          "bytes": 24015,
           "error": null
         },
         {
@@ -820,7 +760,7 @@
           "site_label": "プロテクトミライ",
           "type": 2,
           "http_status": 200,
-          "bytes": 25619,
+          "bytes": 25648,
           "error": null
         },
         {
@@ -830,7 +770,7 @@
           "site_label": "江戸川区公式",
           "type": 1,
           "http_status": 200,
-          "bytes": 52450,
+          "bytes": 52787,
           "error": null
         },
         {
@@ -840,7 +780,7 @@
           "site_label": "江戸川区公式",
           "type": 2,
           "http_status": 200,
-          "bytes": 67878,
+          "bytes": 67875,
           "error": null
         },
         {
@@ -850,7 +790,7 @@
           "site_label": "子ども未来館",
           "type": 1,
           "http_status": 200,
-          "bytes": 17504,
+          "bytes": 17514,
           "error": null
         },
         {
@@ -860,7 +800,7 @@
           "site_label": "子ども未来館",
           "type": 2,
           "http_status": 200,
-          "bytes": 20463,
+          "bytes": 20495,
           "error": null
         },
         {
@@ -870,7 +810,7 @@
           "site_label": "プロテクトミライ",
           "type": 1,
           "http_status": 200,
-          "bytes": 17680,
+          "bytes": 17690,
           "error": null
         },
         {
@@ -880,7 +820,7 @@
           "site_label": "プロテクトミライ",
           "type": 2,
           "http_status": 200,
-          "bytes": 20663,
+          "bytes": 20695,
           "error": null
         },
         {
@@ -890,7 +830,7 @@
           "site_label": "江戸川区公式",
           "type": 1,
           "http_status": 200,
-          "bytes": 45176,
+          "bytes": 45381,
           "error": null
         },
         {
@@ -900,7 +840,7 @@
           "site_label": "江戸川区公式",
           "type": 2,
           "http_status": 200,
-          "bytes": 57918,
+          "bytes": 58020,
           "error": null
         },
         {
@@ -910,7 +850,7 @@
           "site_label": "子ども未来館",
           "type": 1,
           "http_status": 200,
-          "bytes": 17750,
+          "bytes": 17955,
           "error": null
         },
         {
@@ -920,7 +860,7 @@
           "site_label": "子ども未来館",
           "type": 2,
           "http_status": 200,
-          "bytes": 21332,
+          "bytes": 21434,
           "error": null
         },
         {
@@ -930,7 +870,7 @@
           "site_label": "プロテクトミライ",
           "type": 1,
           "http_status": 200,
-          "bytes": 17919,
+          "bytes": 18124,
           "error": null
         },
         {
@@ -940,7 +880,7 @@
           "site_label": "プロテクトミライ",
           "type": 2,
           "http_status": 200,
-          "bytes": 21523,
+          "bytes": 21625,
           "error": null
         },
         {
@@ -950,7 +890,7 @@
           "site_label": "江戸川区公式",
           "type": 1,
           "http_status": 200,
-          "bytes": 21517,
+          "bytes": 21527,
           "error": null
         },
         {
@@ -960,7 +900,7 @@
           "site_label": "江戸川区公式",
           "type": 2,
           "http_status": 200,
-          "bytes": 35581,
+          "bytes": 35613,
           "error": null
         },
         {
@@ -970,7 +910,7 @@
           "site_label": "子ども未来館",
           "type": 1,
           "http_status": 200,
-          "bytes": 17340,
+          "bytes": 17350,
           "error": null
         },
         {
@@ -980,7 +920,7 @@
           "site_label": "子ども未来館",
           "type": 2,
           "http_status": 200,
-          "bytes": 20704,
+          "bytes": 20736,
           "error": null
         },
         {
@@ -990,7 +930,7 @@
           "site_label": "プロテクトミライ",
           "type": 1,
           "http_status": 200,
-          "bytes": 17516,
+          "bytes": 17526,
           "error": null
         },
         {
@@ -1000,7 +940,7 @@
           "site_label": "プロテクトミライ",
           "type": 2,
           "http_status": 200,
-          "bytes": 20904,
+          "bytes": 20936,
           "error": null
         },
         {
@@ -1010,7 +950,7 @@
           "site_label": "江戸川区公式",
           "type": 1,
           "http_status": 200,
-          "bytes": 21909,
+          "bytes": 21908,
           "error": null
         },
         {
@@ -1020,7 +960,7 @@
           "site_label": "江戸川区公式",
           "type": 2,
           "http_status": 200,
-          "bytes": 36060,
+          "bytes": 36059,
           "error": null
         },
         {
@@ -1030,7 +970,7 @@
           "site_label": "子ども未来館",
           "type": 1,
           "http_status": 200,
-          "bytes": 18060,
+          "bytes": 18059,
           "error": null
         },
         {
@@ -1040,7 +980,7 @@
           "site_label": "子ども未来館",
           "type": 2,
           "http_status": 200,
-          "bytes": 21031,
+          "bytes": 21030,
           "error": null
         },
         {
@@ -1050,7 +990,7 @@
           "site_label": "プロテクトミライ",
           "type": 1,
           "http_status": 200,
-          "bytes": 18236,
+          "bytes": 18235,
           "error": null
         },
         {
@@ -1060,7 +1000,7 @@
           "site_label": "プロテクトミライ",
           "type": 2,
           "http_status": 200,
-          "bytes": 21231,
+          "bytes": 21230,
           "error": null
         },
         {
@@ -1070,7 +1010,7 @@
           "site_label": "江戸川区公式",
           "type": 1,
           "http_status": 200,
-          "bytes": 20828,
+          "bytes": 20838,
           "error": null
         },
         {
@@ -1080,7 +1020,7 @@
           "site_label": "江戸川区公式",
           "type": 2,
           "http_status": 200,
-          "bytes": 30102,
+          "bytes": 30134,
           "error": null
         },
         {
@@ -1090,7 +1030,7 @@
           "site_label": "子ども未来館",
           "type": 1,
           "http_status": 200,
-          "bytes": 17303,
+          "bytes": 17313,
           "error": null
         },
         {
@@ -1100,7 +1040,7 @@
           "site_label": "子ども未来館",
           "type": 2,
           "http_status": 200,
-          "bytes": 20668,
+          "bytes": 20700,
           "error": null
         },
         {
@@ -1110,7 +1050,7 @@
           "site_label": "プロテクトミライ",
           "type": 1,
           "http_status": 200,
-          "bytes": 17479,
+          "bytes": 17489,
           "error": null
         },
         {
@@ -1120,7 +1060,7 @@
           "site_label": "プロテクトミライ",
           "type": 2,
           "http_status": 200,
-          "bytes": 20868,
+          "bytes": 20900,
           "error": null
         },
         {
@@ -1130,7 +1070,7 @@
           "site_label": "江戸川区公式",
           "type": 1,
           "http_status": 200,
-          "bytes": 20620,
+          "bytes": 20619,
           "error": null
         },
         {
@@ -1140,7 +1080,7 @@
           "site_label": "江戸川区公式",
           "type": 2,
           "http_status": 200,
-          "bytes": 24418,
+          "bytes": 24417,
           "error": null
         },
         {
@@ -1150,7 +1090,7 @@
           "site_label": "子ども未来館",
           "type": 1,
           "http_status": 200,
-          "bytes": 17392,
+          "bytes": 17391,
           "error": null
         },
         {
@@ -1160,7 +1100,7 @@
           "site_label": "子ども未来館",
           "type": 2,
           "http_status": 200,
-          "bytes": 20943,
+          "bytes": 20942,
           "error": null
         },
         {
@@ -1170,7 +1110,7 @@
           "site_label": "プロテクトミライ",
           "type": 1,
           "http_status": 200,
-          "bytes": 17568,
+          "bytes": 17567,
           "error": null
         },
         {
@@ -1180,7 +1120,7 @@
           "site_label": "プロテクトミライ",
           "type": 2,
           "http_status": 200,
-          "bytes": 21143,
+          "bytes": 21142,
           "error": null
         },
         {
@@ -1190,7 +1130,7 @@
           "site_label": "江戸川区公式",
           "type": 1,
           "http_status": 200,
-          "bytes": 20620,
+          "bytes": 20619,
           "error": null
         },
         {
@@ -1200,7 +1140,7 @@
           "site_label": "江戸川区公式",
           "type": 2,
           "http_status": 200,
-          "bytes": 24418,
+          "bytes": 24417,
           "error": null
         },
         {
@@ -1210,7 +1150,7 @@
           "site_label": "子ども未来館",
           "type": 1,
           "http_status": 200,
-          "bytes": 17392,
+          "bytes": 17391,
           "error": null
         },
         {
@@ -1220,7 +1160,7 @@
           "site_label": "子ども未来館",
           "type": 2,
           "http_status": 200,
-          "bytes": 20943,
+          "bytes": 20942,
           "error": null
         },
         {
@@ -1230,7 +1170,7 @@
           "site_label": "プロテクトミライ",
           "type": 1,
           "http_status": 200,
-          "bytes": 17568,
+          "bytes": 17567,
           "error": null
         },
         {
@@ -1240,7 +1180,7 @@
           "site_label": "プロテクトミライ",
           "type": 2,
           "http_status": 200,
-          "bytes": 21143,
+          "bytes": 21142,
           "error": null
         },
         {
@@ -1250,7 +1190,7 @@
           "site_label": "江戸川区公式",
           "type": 1,
           "http_status": 200,
-          "bytes": 20605,
+          "bytes": 20615,
           "error": null
         },
         {
@@ -1260,7 +1200,7 @@
           "site_label": "江戸川区公式",
           "type": 2,
           "http_status": 200,
-          "bytes": 24215,
+          "bytes": 24247,
           "error": null
         },
         {
@@ -1270,7 +1210,7 @@
           "site_label": "子ども未来館",
           "type": 1,
           "http_status": 200,
-          "bytes": 17377,
+          "bytes": 17387,
           "error": null
         },
         {
@@ -1280,7 +1220,7 @@
           "site_label": "子ども未来館",
           "type": 2,
           "http_status": 200,
-          "bytes": 20740,
+          "bytes": 20772,
           "error": null
         },
         {
@@ -1290,7 +1230,7 @@
           "site_label": "プロテクトミライ",
           "type": 1,
           "http_status": 200,
-          "bytes": 17553,
+          "bytes": 17563,
           "error": null
         },
         {
@@ -1300,7 +1240,7 @@
           "site_label": "プロテクトミライ",
           "type": 2,
           "http_status": 200,
-          "bytes": 20940,
+          "bytes": 20972,
           "error": null
         },
         {
@@ -1310,7 +1250,7 @@
           "site_label": "江戸川区公式",
           "type": 1,
           "http_status": 200,
-          "bytes": 21213,
+          "bytes": 21212,
           "error": null
         },
         {
@@ -1320,7 +1260,7 @@
           "site_label": "江戸川区公式",
           "type": 2,
           "http_status": 200,
-          "bytes": 24442,
+          "bytes": 24441,
           "error": null
         },
         {
@@ -1330,7 +1270,7 @@
           "site_label": "子ども未来館",
           "type": 1,
           "http_status": 200,
-          "bytes": 17992,
+          "bytes": 17991,
           "error": null
         },
         {
@@ -1340,7 +1280,7 @@
           "site_label": "子ども未来館",
           "type": 2,
           "http_status": 200,
-          "bytes": 20967,
+          "bytes": 20966,
           "error": null
         },
         {
@@ -1350,7 +1290,7 @@
           "site_label": "プロテクトミライ",
           "type": 1,
           "http_status": 200,
-          "bytes": 18168,
+          "bytes": 18167,
           "error": null
         },
         {
@@ -1360,7 +1300,7 @@
           "site_label": "プロテクトミライ",
           "type": 2,
           "http_status": 200,
-          "bytes": 21167,
+          "bytes": 21166,
           "error": null
         },
         {
@@ -1370,7 +1310,7 @@
           "site_label": "江戸川区公式",
           "type": 1,
           "http_status": 200,
-          "bytes": 20622,
+          "bytes": 20632,
           "error": null
         },
         {
@@ -1380,7 +1320,7 @@
           "site_label": "江戸川区公式",
           "type": 2,
           "http_status": 200,
-          "bytes": 24224,
+          "bytes": 24256,
           "error": null
         },
         {
@@ -1390,7 +1330,7 @@
           "site_label": "子ども未来館",
           "type": 1,
           "http_status": 200,
-          "bytes": 17394,
+          "bytes": 17404,
           "error": null
         },
         {
@@ -1400,7 +1340,7 @@
           "site_label": "子ども未来館",
           "type": 2,
           "http_status": 200,
-          "bytes": 20749,
+          "bytes": 20781,
           "error": null
         },
         {
@@ -1410,7 +1350,7 @@
           "site_label": "プロテクトミライ",
           "type": 1,
           "http_status": 200,
-          "bytes": 17570,
+          "bytes": 17580,
           "error": null
         },
         {
@@ -1420,24 +1360,83 @@
           "site_label": "プロテクトミライ",
           "type": 2,
           "http_status": 200,
-          "bytes": 20949,
+          "bytes": 20981,
+          "error": null
+        },
+        {
+          "year": 2027,
+          "month": 12,
+          "siteid": 6,
+          "site_label": "江戸川区公式",
+          "type": 1,
+          "http_status": 200,
+          "bytes": 20596,
+          "error": null
+        },
+        {
+          "year": 2027,
+          "month": 12,
+          "siteid": 6,
+          "site_label": "江戸川区公式",
+          "type": 2,
+          "http_status": 200,
+          "bytes": 24374,
+          "error": null
+        },
+        {
+          "year": 2027,
+          "month": 12,
+          "siteid": 7,
+          "site_label": "子ども未来館",
+          "type": 1,
+          "http_status": 200,
+          "bytes": 17368,
+          "error": null
+        },
+        {
+          "year": 2027,
+          "month": 12,
+          "siteid": 7,
+          "site_label": "子ども未来館",
+          "type": 2,
+          "http_status": 200,
+          "bytes": 20899,
+          "error": null
+        },
+        {
+          "year": 2027,
+          "month": 12,
+          "siteid": 8,
+          "site_label": "プロテクトミライ",
+          "type": 1,
+          "http_status": 200,
+          "bytes": 17544,
+          "error": null
+        },
+        {
+          "year": 2027,
+          "month": 12,
+          "siteid": 8,
+          "site_label": "プロテクトミライ",
+          "type": 2,
+          "http_status": 200,
+          "bytes": 21099,
           "error": null
         }
       ],
-      "candidate_urls": 218,
-      "detail_success": 217,
-      "accepted": 194,
+      "candidate_urls": 160,
+      "detail_success": 159,
+      "accepted": 201,
       "rejected": {
-        "location_unverified": 18,
-        "outside_address": 1,
+        "location_unverified": 16,
         "address_conflicts_or_incomplete": 2
       },
       "calendar_view_links": 0,
-      "list_view_links": 927,
+      "list_view_links": 742,
       "calendar_months_successful": 12,
       "calendar_months_requested": 12,
-      "day_detail_pages_requested": 188,
-      "day_detail_pages_success": 188,
+      "day_detail_pages_requested": 187,
+      "day_detail_pages_success": 187,
       "day_detail_event_links": 849,
       "day_detail_page_failures": 0,
       "day_detail_coverage_ratio": 1.0,
@@ -1466,15 +1465,11 @@
         "top_rejections": [
           [
             "location_unverified",
-            18
+            16
           ],
           [
             "address_conflicts_or_incomplete",
             2
-          ],
-          [
-            "outside_address",
-            1
           ]
         ]
       }
@@ -1536,20 +1531,20 @@
       "name": "江戸川区イベントカレンダーCSV",
       "url": "https://www.city.edogawa.tokyo.jp/shared/system/event_csv/event_info.csv",
       "http_status": 200,
-      "bytes": 444853,
+      "bytes": 297955,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
       "status": "ok",
-      "candidate_rows": 422,
-      "accepted": 22,
-      "detail_lookups": 303,
+      "candidate_rows": 277,
+      "accepted": 23,
+      "detail_lookups": 154,
       "rejected": {
-        "past_event": 238,
-        "official_html_has_same_detail_url": 119,
-        "location_unverified:location_unverified": 10,
-        "non_event_page": 8,
-        "multi_day_performance_without_explicit_sessions": 3
+        "past_event": 108,
+        "official_html_has_same_detail_url": 123,
+        "location_unverified:location_unverified": 9,
+        "non_event_page": 7,
+        "multi_day_performance_without_explicit_sessions": 2
       },
       "headers": [
         "都道府県コード",
@@ -1617,12 +1612,12 @@
         "start_time": "開始時間",
         "end_time": "終了時間"
       },
-      "suppressed_official_html_rows": 119,
+      "suppressed_official_html_rows": 123,
       "rejected_samples": {
         "past_event": [
           "1655cafe(葛西)",
-          "ウオーキングフェスタえどがわ2026",
-          "小規模保育所就職フェア"
+          "こどもの日ボードゲーム会特別版(平井)",
+          "区民カヌー体験教室"
         ],
         "location_unverified:location_unverified": [
           "えどさと里親説明会",
@@ -1636,16 +1631,16 @@
         "reason": "",
         "top_rejections": [
           [
-            "past_event",
-            238
+            "official_html_has_same_detail_url",
+            123
           ],
           [
-            "official_html_has_same_detail_url",
-            119
+            "past_event",
+            108
           ],
           [
             "location_unverified:location_unverified",
-            10
+            9
           ]
         ]
       }
@@ -1656,19 +1651,9 @@
       "status": "ok",
       "candidate_links": 0,
       "detail_success": 0,
-      "accepted": 22,
-      "rejected": {
-        "past_event": 1
-      },
+      "accepted": 24,
+      "rejected": {},
       "month_checks": [
-        {
-          "url": "https://edogawa-bunkacenter.jp/calendar/2026/12/",
-          "http_status": 200,
-          "bytes": 109201,
-          "error": null,
-          "attempts": 1,
-          "cache_hit": false
-        },
         {
           "url": "https://edogawa-bunkacenter.jp/calendar/2027/01/",
           "http_status": 200,
@@ -1756,56 +1741,66 @@
           "error": null,
           "attempts": 1,
           "cache_hit": false
+        },
+        {
+          "url": "https://edogawa-bunkacenter.jp/calendar/2027/12/",
+          "http_status": 200,
+          "bytes": 114050,
+          "error": null,
+          "attempts": 1,
+          "cache_hit": false
         }
       ],
       "calendar_months_successful": 12,
-      "rejected_samples": {
-        "past_event": [
-          "江戸川区総合文化センター 休館中特別公演 第167回江戸川落語会"
-        ]
-      },
       "previous_accepted": 22,
-      "diagnosis": {
-        "verdict": "ok",
-        "reason": "",
-        "top_rejections": [
-          [
-            "past_event",
-            1
-          ]
-        ]
-      }
-    },
-    "えどがわエコセンター": {
-      "name": "えどがわエコセンター",
-      "url": "https://edogawa-ecocenter.jp/event/all/",
-      "status": "ok",
-      "candidate_links": 2,
-      "detail_success": 0,
-      "accepted": 2,
-      "rejected": {},
-      "http_status": 200,
-      "bytes": 563203,
-      "error": null,
-      "attempts": 1,
-      "cache_hit": false,
-      "previous_accepted": 2,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
         "top_rejections": []
       }
     },
+    "えどがわエコセンター": {
+      "name": "えどがわエコセンター",
+      "url": "https://edogawa-ecocenter.jp/event/all/",
+      "status": "ok",
+      "candidate_links": 4,
+      "detail_success": 0,
+      "accepted": 3,
+      "rejected": {
+        "address_conflicts_or_incomplete": 1
+      },
+      "http_status": 200,
+      "bytes": 564274,
+      "error": null,
+      "attempts": 1,
+      "cache_hit": false,
+      "rejected_samples": {
+        "address_conflicts_or_incomplete": [
+          "船上観察会~屋形船に乗ってラムサール条約湿地を見に行こう!~"
+        ]
+      },
+      "previous_accepted": 2,
+      "diagnosis": {
+        "verdict": "ok",
+        "reason": "",
+        "top_rejections": [
+          [
+            "address_conflicts_or_incomplete",
+            1
+          ]
+        ]
+      }
+    },
     "江戸川区立図書館": {
       "name": "江戸川区立図書館",
       "url": "https://www.library.city.edogawa.tokyo.jp/toshow/event/",
       "status": "ok",
-      "candidate_links": 78,
+      "candidate_links": 79,
       "detail_success": 0,
-      "accepted": 78,
+      "accepted": 79,
       "rejected": {},
       "http_status": 200,
-      "bytes": 54978,
+      "bytes": 55612,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
@@ -1845,9 +1840,9 @@
       "truncated_candidates": 0,
       "rejected_samples": {
         "no_event_date": [
-          "年末年始休館のお知らせ",
-          "1月からの教室のお知らせ(ママとベビーの体操教室・親子体操教室)",
-          "【江戸川区】当面取り組むスポーツ施設整備事業"
+          "陸上トラック部分補修工事の実施",
+          "1月からの教室のお知らせ (やさしいヨガ・やさしいエアロ・シェイプアップ・やさしいピラティス)",
+          "edogawa長距離トライアル"
         ],
         "date_without_year": [
           "プライバシーポリシー"
@@ -1980,7 +1975,7 @@
       "api_pages": [
         {
           "http_status": 403,
-          "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.green-palace.jp/wp-json/tribe/events/v1/events?start_date=2026-12-31&end_date=2027-03-01&per_page=50&page=1"
+          "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.green-palace.jp/wp-json/tribe/events/v1/events?start_date=2027-01-01&end_date=2027-03-02&per_page=50&page=1"
         }
       ],
       "api_ok": false,
@@ -1995,18 +1990,11 @@
       "name": "しのざき文化プラザ",
       "url": "https://www.shinozaki-bunkaplaza.com/event",
       "status": "ok",
-      "candidate_links": 26,
-      "detail_success": 23,
-      "accepted": 18,
-      "rejected": {
-        "past_event": 9
-      },
+      "candidate_links": 21,
+      "detail_success": 19,
+      "accepted": 19,
+      "rejected": {},
       "month_checks": [
-        {
-          "month": "2026-12",
-          "http_status": 200,
-          "error": null
-        },
         {
           "month": "2027-01",
           "http_status": 200,
@@ -2016,25 +2004,18 @@
           "month": "2027-02",
           "http_status": 200,
           "error": null
+        },
+        {
+          "month": "2027-03",
+          "http_status": 200,
+          "error": null
         }
       ],
-      "rejected_samples": {
-        "past_event": [
-          "フードドライブ",
-          "クリスマス工作と紙芝居",
-          "第68回しのプラ亭落語会"
-        ]
-      },
       "previous_accepted": 18,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
-        "top_rejections": [
-          [
-            "past_event",
-            9
-          ]
-        ]
+        "top_rejections": []
       }
     },
     "ひらい圓藏亭": {
@@ -2044,30 +2025,16 @@
       "candidate_links": 20,
       "detail_success": 0,
       "accepted": 14,
-      "rejected": {
-        "past_event": 16
-      },
+      "rejected": {},
       "http": {
         "http_status": 200,
         "error": null
-      },
-      "rejected_samples": {
-        "past_event": [
-          "五代目円楽一門会若手落語会",
-          "五代目円楽一門会若手落語会",
-          "五代目円楽一門会若手落語会"
-        ]
       },
       "previous_accepted": 14,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
-        "top_rejections": [
-          [
-            "past_event",
-            16
-          ]
-        ]
+        "top_rejections": []
       }
     },
     "文化スポーツプラザ": {
@@ -2078,7 +2045,6 @@
       "detail_success": 0,
       "accepted": 16,
       "rejected": {
-        "past_event": 3,
         "no_event_date_or_weekly": 3
       },
       "http": {
@@ -2086,11 +2052,6 @@
         "error": null
       },
       "rejected_samples": {
-        "past_event": [
-          "書道を通した交流会",
-          "健康enjoyフラダンス教室",
-          "健康enjoyフラダンス教室"
-        ],
         "no_event_date_or_weekly": [
           "ピックルボール一般公開",
           "キカクをカタチに「ともにファクトリー」",
@@ -2102,10 +2063,6 @@
         "verdict": "ok",
         "reason": "",
         "top_rejections": [
-          [
-            "past_event",
-            3
-          ],
           [
             "no_event_date_or_weekly",
             3
@@ -2210,18 +2167,18 @@
       "name": "葛西臨海公園",
       "url": "https://www.tokyo-park.or.jp/park/kasairinkai/news/index.html",
       "http_status": 200,
-      "bytes": 114870,
+      "bytes": 115219,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
       "status": "ok",
-      "total_links": 277,
+      "total_links": 278,
       "same_site_links": 0,
-      "candidate_links": 50,
-      "detail_success": 50,
+      "candidate_links": 51,
+      "detail_success": 51,
       "accepted": 1,
       "rejected": {
-        "date_without_year": 36,
+        "date_without_year": 37,
         "no_event_date": 13
       },
       "feed_urls": [],
@@ -2240,9 +2197,9 @@
       "truncated_candidates": 0,
       "rejected_samples": {
         "date_without_year": [
+          "葛西臨海公園「水仙まつり」のお知らせ",
           "11月14日(土)開催 Art Marche in KASAI Seaside Park ~アートマルシェ イン 葛西臨海公園~",
-          "鳥類園ライトトラップ ~夜の昆虫観察会~",
-          "7月11日(土)開催 Art Marche in KASAI Seaside Park ~アートマルシェ イン 葛西臨海公園~"
+          "鳥類園ライトトラップ ~夜の昆虫観察会~"
         ],
         "no_event_date": [
           "鳥類園ガイドツアー&自然”感”察ツアーのお知らせ",
@@ -2257,7 +2214,7 @@
         "top_rejections": [
           [
             "date_without_year",
-            36
+            37
           ],
           [
             "no_event_date",
@@ -2452,7 +2409,7 @@
       "name": "タワーホール船堀",
       "url": "https://www.towerhall.jp/events/list/",
       "http_status": 200,
-      "bytes": 93652,
+      "bytes": 93587,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
@@ -2471,7 +2428,7 @@
         {
           "url": "https://www.towerhall.jp/events/feed/",
           "http_status": 200,
-          "bytes": 10570,
+          "bytes": 10561,
           "error": null,
           "attempts": 1,
           "cache_hit": false
@@ -2565,37 +2522,33 @@
       "name": "江戸川レクリエーション公園",
       "url": "https://edogawa-recreation.com/event/",
       "http_status": 200,
-      "bytes": 49799,
+      "bytes": 47364,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
       "status": "ok",
-      "total_links": 37,
+      "total_links": 31,
       "same_site_links": 0,
-      "candidate_links": 13,
-      "detail_success": 13,
+      "candidate_links": 12,
+      "detail_success": 12,
       "accepted": 1,
       "rejected": {
-        "no_event_date": 3,
-        "date_without_year": 9
+        "date_without_year": 8,
+        "no_event_date": 3
       },
       "feed_urls": [],
       "feed_candidates": 0,
-      "skipped_without_event_word": 1,
-      "skipped_samples": [
-        "クリスマス親子ヨガ"
-      ],
       "truncated_candidates": 0,
       "rejected_samples": {
+        "date_without_year": [
+          "1/31(日)「かけっこ教室」",
+          "12/26(土)「ミニ門松を作ろう!」",
+          "【※中止】12/20(日)「かけっこ教室」"
+        ],
         "no_event_date": [
           "12/26(土)ノルディックスローウォーキング",
           "12/12(土)「クリスマス飾りを作ろう!」",
           "11/28(土)ノルディックスローウォーキング"
-        ],
-        "date_without_year": [
-          "11/29(日)「パークヨガinなぎさ公園」",
-          "11/29(日)「愛犬との暮らし方教室」",
-          "12/6(日)「みんなでわくわく!クリスマス」"
         ]
       },
       "previous_accepted": 1,
@@ -2605,7 +2558,7 @@
         "top_rejections": [
           [
             "date_without_year",
-            9
+            8
           ],
           [
             "no_event_date",
@@ -2683,18 +2636,18 @@
       "name": "江戸川まいぷれ",
       "url": "https://edogawa.mypl.net/event/",
       "http_status": 200,
-      "bytes": 64337,
+      "bytes": 64896,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
       "status": "ok",
-      "total_links": 215,
+      "total_links": 218,
       "same_site_links": 0,
-      "candidate_links": 13,
-      "detail_success": 7,
-      "accepted": 6,
+      "candidate_links": 16,
+      "detail_success": 9,
+      "accepted": 12,
       "rejected": {
-        "no_event_date": 9
+        "no_event_date": 10
       },
       "feed_urls": [],
       "feed_candidates": 0,
@@ -2710,7 +2663,7 @@
         "寿司(鮨)"
       ],
       "truncated_candidates": 0,
-      "detail_failed": 6,
+      "detail_failed": 7,
       "rejected_samples": {
         "no_event_date": [
           "パソコン関連・パソコン教室",
@@ -2718,14 +2671,14 @@
           "【特別展】東京メトロ東西線とJR線 相互直通運転60年のあゆみ展 東西線を走ったパープルライン"
         ]
       },
-      "previous_accepted": 5,
+      "previous_accepted": 6,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
         "top_rejections": [
           [
             "no_event_date",
-            9
+            10
           ]
         ]
       }
@@ -3002,19 +2955,19 @@
       "name": "都立葛西南高校",
       "url": "https://www.metro.ed.jp/kasaiminami-h/news/index.html",
       "http_status": 200,
-      "bytes": 190860,
+      "bytes": 191105,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
       "status": "ok",
-      "total_links": 780,
+      "total_links": 781,
       "same_site_links": 0,
-      "candidate_links": 728,
+      "candidate_links": 729,
       "detail_success": 250,
       "accepted": 1,
       "rejected": {
-        "no_event_date": 39,
         "date_without_year": 209,
+        "no_event_date": 39,
         "outside_facility_mention:日本科学未来館": 1
       },
       "feed_urls": [],
@@ -3030,17 +2983,17 @@
         "在校生・保護者の方へ",
         "卒業生の方へ"
       ],
-      "truncated_candidates": 478,
+      "truncated_candidates": 479,
       "rejected_samples": {
+        "date_without_year": [
+          "【志願者向け】都立葛西南高等学校(全日制)インターネットを活用した出願について",
+          "12/25(金)終業式がありました",
+          "12/19(土)都立高校TIPSフォーラム2026に参加しました"
+        ],
         "no_event_date": [
           "【英語科】12月のイングリッシュ・ボード",
           "個別学校見学(9~12月)について",
           "【卒業生の方向け】大学生 探究ティーチング・アシスタント募集"
-        ],
-        "date_without_year": [
-          "12/19(土)都立高校TIPSフォーラム2026に参加しました",
-          "【3学年】球技大会がありました",
-          "【志願者向け】都立葛西南高等学校(全日制)インターネットを活用した出願について"
         ],
         "outside_facility_mention:日本科学未来館": [
           "1学年遠足"
@@ -3235,28 +3188,26 @@
       "name": "アリオ葛西",
       "url": "https://kasai.ario.jp/event/",
       "http_status": 200,
-      "bytes": 93996,
+      "bytes": 91740,
       "error": null,
       "attempts": 1,
       "cache_hit": false,
       "status": "ok",
-      "candidate_links": 7,
-      "detail_success": 7,
-      "accepted": 7,
+      "candidate_links": 8,
+      "detail_success": 8,
+      "accepted": 9,
       "rejected": {},
       "skipped_non_event": [
-        "SDGsをたのしくまなべるサイト「みらいたうん」の今月のえほんが更新されたよ!",
-        "アリオ、グランツリー武蔵小杉、プライムツリー赤池、セブンパーク天美で「夜にお得!",
+        "特製「来福朱印」をお授け 熊本県山鹿市 彦嶽宮コラボ神社ご祈祷済みの「来福朱印」",
+        "アリオ、グランツリー武蔵小杉、プライムツリー赤池、セブンパーク天美でお得な再来店",
         "冬のWoW(WoW開始告知)",
+        "新春ポイントアップキャンペーン nanacoポイント10倍",
+        "SDGsをたのしくまなべるサイト「みらいたうん」の今月のえほんが更新されたよ!",
         "セブンカード・プラス/セブンカードのクレジットご利用合計20,000円(税込)以",
         "第2・第4土曜日はおトクな請求時5%OFF!",
-        "アリオ、グランツリー武蔵小杉、プライムツリー赤池、セブンパーク天美でお得な再来店",
-        "新春ポイントアップキャンペーン nanacoポイント10倍",
-        "特製「来福朱印」をお授け 熊本県山鹿市 彦嶽宮コラボ神社ご祈祷済みの「来福朱印」",
-        "福を招く!絵馬くじチャレンジ",
-        "このイベントは終了しました 毎月8日・18日・28日 8のつく日はnanacoポ"
+        "福を招く!絵馬くじチャレンジ"
       ],
-      "previous_accepted": 6,
+      "previous_accepted": 7,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
@@ -3284,12 +3235,10 @@
     },
     "クボタスピアーズ（区内イベント）": {
       "name": "クボタスピアーズ（区内イベント）",
-      "status": "zero_valid_events",
+      "status": "ok",
       "candidate_rows": 1,
-      "accepted": 0,
-      "rejected": {
-        "past_event": 1
-      },
+      "accepted": 1,
+      "rejected": {},
       "pages": [
         {
           "url": "https://www.kubota-spears.com/schedule/index.php",
@@ -3300,29 +3249,19 @@
           "cache_hit": false
         },
         {
-          "url": "https://www.kubota-spears.com/schedule/202701.php",
+          "url": "https://www.kubota-spears.com/schedule/202702.php",
           "http_status": 404,
           "bytes": 0,
-          "error": "HTTPError: 404 Client Error: Not Found for url: https://www.kubota-spears.com/schedule/202701.php",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://www.kubota-spears.com/schedule/202702.php",
           "attempts": 1,
           "cache_hit": false
         }
       ],
-      "rejected_samples": {
-        "past_event": [
-          "葛西警察署防犯イベント"
-        ]
-      },
       "previous_accepted": 0,
       "diagnosis": {
-        "verdict": "no_upcoming_or_duplicate",
-        "reason": "候補1件は過去開催・重複・日付なし等の正常な除外のみ",
-        "top_rejections": [
-          [
-            "past_event",
-            1
-          ]
-        ]
+        "verdict": "ok",
+        "reason": "",
+        "top_rejections": []
       }
     },
     "船堀シネパル（映画）": {
@@ -3370,25 +3309,16 @@
       "status": "ok",
       "model": "gemini-3.5-flash-lite",
       "tier": "free_only",
-      "accepted": 76,
+      "accepted": 57,
       "rejected": {
-        "past_event": 264,
-        "regular_service": 2,
-        "date_too_far": 4,
-        "location_unverified:location_unverified": 1,
-        "duplicate": 1
+        "regular_service": 5,
+        "past_event": 107,
+        "date_too_far": 6
       },
-      "calls": 5,
-      "cache_hits": 68,
-      "skipped_budget": 0,
+      "calls": 30,
+      "cache_hits": 0,
+      "skipped_budget": 37,
       "documents": [
-        {
-          "source": "共育プラザ小岩 子育てひろば",
-          "url": "https://www.city.edogawa.tokyo.jp/documents/7186/kyoupurakoiwa12.pdf",
-          "accepted": 0,
-          "rejected": {},
-          "fetch": "not_found"
-        },
         {
           "source": "共育プラザ小岩 子育てひろば",
           "url": "https://www.city.edogawa.tokyo.jp/documents/7186/kyoupurakoiwa1.pdf",
@@ -3397,8 +3327,8 @@
           "fetch": "not_found"
         },
         {
-          "source": "共育プラザ一之江 子育てひろば",
-          "url": "https://www.city.edogawa.tokyo.jp/documents/7183/kyoupuraichinoe12.pdf",
+          "source": "共育プラザ小岩 子育てひろば",
+          "url": "https://www.city.edogawa.tokyo.jp/documents/7186/kyoupurakoiwa2.pdf",
           "accepted": 0,
           "rejected": {},
           "fetch": "not_found"
@@ -3411,8 +3341,8 @@
           "fetch": "not_found"
         },
         {
-          "source": "共育プラザ平井 子育てひろば",
-          "url": "https://www.city.edogawa.tokyo.jp/documents/7185/kyoupurahirai12.pdf",
+          "source": "共育プラザ一之江 子育てひろば",
+          "url": "https://www.city.edogawa.tokyo.jp/documents/7183/kyoupuraichinoe2.pdf",
           "accepted": 0,
           "rejected": {},
           "fetch": "not_found"
@@ -3425,15 +3355,8 @@
           "fetch": "not_found"
         },
         {
-          "source": "共育プラザ南篠崎 子育てひろば",
-          "url": "https://www.city.edogawa.tokyo.jp/documents/7196/kyoupuraminamisinozaki12.pdf",
-          "accepted": 0,
-          "rejected": {},
-          "fetch": "not_found"
-        },
-        {
-          "source": "共育プラザ南篠崎 子育てひろば",
-          "url": "https://www.city.edogawa.tokyo.jp/documents/7196/kyoupuraminamisinozaki12_1.pdf",
+          "source": "共育プラザ平井 子育てひろば",
+          "url": "https://www.city.edogawa.tokyo.jp/documents/7185/kyoupurahirai2.pdf",
           "accepted": 0,
           "rejected": {},
           "fetch": "not_found"
@@ -3453,8 +3376,15 @@
           "fetch": "not_found"
         },
         {
-          "source": "共育プラザ葛西 子育てひろば",
-          "url": "https://www.city.edogawa.tokyo.jp/documents/7198/kyoupurakasai12.pdf",
+          "source": "共育プラザ南篠崎 子育てひろば",
+          "url": "https://www.city.edogawa.tokyo.jp/documents/7196/kyoupuraminamisinozaki2.pdf",
+          "accepted": 0,
+          "rejected": {},
+          "fetch": "not_found"
+        },
+        {
+          "source": "共育プラザ南篠崎 子育てひろば",
+          "url": "https://www.city.edogawa.tokyo.jp/documents/7196/kyoupuraminamisinozaki2_1.pdf",
           "accepted": 0,
           "rejected": {},
           "fetch": "not_found"
@@ -3467,36 +3397,26 @@
           "fetch": "not_found"
         },
         {
-          "source": "船堀コミュニティ会館 子育てひろば",
-          "url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori12.pdf",
+          "source": "共育プラザ葛西 子育てひろば",
+          "url": "https://www.city.edogawa.tokyo.jp/documents/7198/kyoupurakasai2.pdf",
           "accepted": 0,
-          "rejected": {
-            "past_event": 11
-          },
-          "fetch": "ok",
-          "cache": "hit",
-          "extracted": 11,
-          "verdict": "stale_or_wrong_year"
+          "rejected": {},
+          "fetch": "not_found"
         },
         {
           "source": "船堀コミュニティ会館 子育てひろば",
           "url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
-          "accepted": 12,
+          "accepted": 0,
           "rejected": {},
           "fetch": "ok",
-          "cache": "hit",
-          "extracted": 12
+          "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
         },
         {
-          "source": "清新町 子育てひろば",
-          "url": "https://www.city.edogawa.tokyo.jp/documents/7200/seishincho12.pdf",
-          "accepted": 1,
-          "rejected": {
-            "past_event": 16
-          },
-          "fetch": "ok",
-          "cache": "hit",
-          "extracted": 17
+          "source": "船堀コミュニティ会館 子育てひろば",
+          "url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori2.pdf",
+          "accepted": 0,
+          "rejected": {},
+          "fetch": "not_found"
         },
         {
           "source": "清新町 子育てひろば",
@@ -3504,24 +3424,12 @@
           "accepted": 8,
           "rejected": {},
           "fetch": "ok",
-          "cache": "hit",
+          "cache": "miss",
           "extracted": 8
         },
         {
-          "source": "江戸川区立図書館 イベント情報",
-          "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202612.pdf",
-          "accepted": 0,
-          "rejected": {
-            "past_event": 37
-          },
-          "fetch": "ok",
-          "cache": "hit",
-          "extracted": 37,
-          "verdict": "stale_or_wrong_year"
-        },
-        {
-          "source": "江戸川区立図書館 イベント情報",
-          "url": "https://www.city.edogawa.tokyo.jp/documents/1328/12.pdf",
+          "source": "清新町 子育てひろば",
+          "url": "https://www.city.edogawa.tokyo.jp/documents/7200/seishincho2.pdf",
           "accepted": 0,
           "rejected": {},
           "fetch": "not_found"
@@ -3534,7 +3442,7 @@
             "regular_service": 1
           },
           "fetch": "ok",
-          "cache": "hit",
+          "cache": "miss",
           "extracted": 42
         },
         {
@@ -3547,6 +3455,27 @@
         {
           "source": "江戸川区立図書館 イベント情報",
           "url": "https://www.city.edogawa.tokyo.jp/documents/1328/01.pdf",
+          "accepted": 0,
+          "rejected": {},
+          "fetch": "not_found"
+        },
+        {
+          "source": "江戸川区立図書館 イベント情報",
+          "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202702.pdf",
+          "accepted": 0,
+          "rejected": {},
+          "fetch": "not_found"
+        },
+        {
+          "source": "江戸川区立図書館 イベント情報",
+          "url": "https://www.city.edogawa.tokyo.jp/documents/1328/2.pdf",
+          "accepted": 0,
+          "rejected": {},
+          "fetch": "not_found"
+        },
+        {
+          "source": "江戸川区立図書館 イベント情報",
+          "url": "https://www.city.edogawa.tokyo.jp/documents/1328/02.pdf",
           "accepted": 0,
           "rejected": {},
           "fetch": "not_found"
@@ -3567,7 +3496,7 @@
             "date_too_far": 4
           },
           "fetch": "ok",
-          "cache": "hit",
+          "cache": "miss",
           "extracted": 44
         },
         {
@@ -3575,30 +3504,30 @@
           "url": "https://www.city.edogawa.tokyo.jp/documents/71775/hp1112.pdf",
           "accepted": 1,
           "rejected": {
-            "past_event": 72
+            "past_event": 70
           },
           "fetch": "ok",
-          "cache": "hit",
-          "extracted": 73
+          "cache": "miss",
+          "extracted": 71
         }
       ],
       "pages": [
-        {
-          "source": "江戸川陸上競技場",
-          "title": "アクセス・周辺多目的トイレ情報",
-          "url": "https://www.edogawa-3field.jp/athletics/access/",
-          "accepted": 0,
-          "rejected": {},
-          "cache": "hit",
-          "extracted": 0
-        },
         {
           "source": "江戸川陸上競技場",
           "title": "利用案内",
           "url": "https://www.edogawa-3field.jp/athletics/guidance/",
           "accepted": 0,
           "rejected": {},
-          "cache": "hit",
+          "cache": "miss",
+          "extracted": 0
+        },
+        {
+          "source": "江戸川陸上競技場",
+          "title": "アクセス・周辺多目的トイレ情報",
+          "url": "https://www.edogawa-3field.jp/athletics/access/",
+          "accepted": 0,
+          "rejected": {},
+          "cache": "miss",
           "extracted": 0
         },
         {
@@ -3607,7 +3536,7 @@
           "url": "https://www.edogawa-3field.jp/athletics/barrier-free/",
           "accepted": 0,
           "rejected": {},
-          "cache": "hit",
+          "cache": "miss",
           "extracted": 0
         },
         {
@@ -3616,16 +3545,7 @@
           "url": "http://www.edogawa-3field.jp/athletics/access/",
           "accepted": 0,
           "rejected": {},
-          "cache": "hit",
-          "extracted": 0
-        },
-        {
-          "source": "江戸川陸上競技場",
-          "title": "バリアフリー情報",
-          "url": "http://www.edogawa-3field.jp/athletics/barrier-free/",
-          "accepted": 0,
-          "rejected": {},
-          "cache": "hit",
+          "cache": "miss",
           "extracted": 0
         },
         {
@@ -3634,7 +3554,16 @@
           "url": "http://www.edogawa-3field.jp/athletics/guidance/",
           "accepted": 0,
           "rejected": {},
-          "cache": "hit",
+          "cache": "miss",
+          "extracted": 0
+        },
+        {
+          "source": "江戸川陸上競技場",
+          "title": "バリアフリー情報",
+          "url": "http://www.edogawa-3field.jp/athletics/barrier-free/",
+          "accepted": 0,
+          "rejected": {},
+          "cache": "miss",
           "extracted": 0
         },
         {
@@ -3643,7 +3572,7 @@
           "url": "https://www.edogawa-3field.jp/athletics/privacypolicy",
           "accepted": 0,
           "rejected": {},
-          "cache": "hit",
+          "cache": "miss",
           "extracted": 0
         },
         {
@@ -3654,7 +3583,7 @@
           "rejected": {
             "past_event": 1
           },
-          "cache": "hit",
+          "cache": "miss",
           "extracted": 1
         },
         {
@@ -3665,7 +3594,7 @@
           "rejected": {
             "past_event": 1
           },
-          "cache": "hit",
+          "cache": "miss",
           "extracted": 1
         },
         {
@@ -3676,8 +3605,16 @@
           "rejected": {
             "past_event": 1
           },
-          "cache": "hit",
+          "cache": "miss",
           "extracted": 1
+        },
+        {
+          "source": "葛西臨海公園",
+          "title": "葛西臨海公園「水仙まつり」のお知らせ",
+          "url": "https://www.tokyo-park.or.jp/park/kasairinkai/news/2026/park_info_63.html",
+          "accepted": 0,
+          "rejected": {},
+          "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22.517131318s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '22s'}]}}"
         },
         {
           "source": "葛西臨海公園",
@@ -3687,7 +3624,7 @@
           "rejected": {
             "past_event": 1
           },
-          "cache": "hit",
+          "cache": "miss",
           "extracted": 1
         },
         {
@@ -3695,42 +3632,36 @@
           "title": "鳥類園ガイドツアー&自然”感”察ツアーのお知らせ",
           "url": "https://www.tokyo-park.or.jp/park/kasairinkai/news/2026/park_info_60.html",
           "accepted": 0,
-          "rejected": {},
-          "cache": "hit",
-          "extracted": 0
+          "rejected": {
+            "regular_service": 4,
+            "date_too_far": 2
+          },
+          "cache": "miss",
+          "extracted": 6
         },
         {
           "source": "葛西臨海公園",
           "title": "鳥類園ライトトラップ ~夜の昆虫観察会~",
           "url": "https://www.tokyo-park.or.jp/park/kasairinkai/news/2026/park_info_58.html",
           "accepted": 0,
-          "rejected": {
-            "past_event": 2
-          },
-          "cache": "hit",
-          "extracted": 2
+          "rejected": {},
+          "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 20.226943713s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '20s'}]}}"
         },
         {
           "source": "葛西臨海公園",
           "title": "7月11日(土)開催 Art Marche in KASAI Seaside Park ~アートマルシェ イン 葛西臨海公園~",
           "url": "https://www.tokyo-park.or.jp/park/kasairinkai/news/2026/7_11_art_marche_in_kasai_seaside_park.html",
           "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
+          "rejected": {},
+          "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 20.179897942s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '20s'}]}}"
         },
         {
           "source": "葛西臨海公園",
           "title": "シギ・チドリまつりのお知らせ",
           "url": "https://www.tokyo-park.or.jp/park/kasairinkai/news/2026/park_info_52.html",
           "accepted": 0,
-          "rejected": {
-            "past_event": 2
-          },
-          "cache": "hit",
-          "extracted": 2
+          "rejected": {},
+          "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 20.11964958s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '20s'}]}}"
         },
         {
           "source": "葛西臨海公園",
@@ -3738,140 +3669,95 @@
           "url": "https://www.tokyo-park.or.jp/park/kasairinkai/news/2026/park_info_51.html",
           "accepted": 0,
           "rejected": {},
-          "cache": "hit",
-          "extracted": 0
+          "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 20.065094662s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '20s'}]}}"
         },
         {
           "source": "葛西臨海公園",
           "title": "【同時開催】みんなの写真展&企画展 -カモ展-",
           "url": "https://www.tokyo-park.or.jp/park/kasairinkai/news/2026/photoevent.html",
           "accepted": 0,
-          "rejected": {
-            "past_event": 4
-          },
-          "cache": "hit",
-          "extracted": 4
-        },
-        {
-          "source": "葛西臨海公園",
-          "title": "葛西臨海公園 防災フェス&アウトドア ~もしもの時も、遊びの時も~ 開催のお知らせ",
-          "url": "https://www.tokyo-park.or.jp/park/kasairinkai/news/2026/park_info_50.html",
-          "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
+          "rejected": {},
+          "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 20.007151399s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '20s'}]}}"
         },
         {
           "source": "篠崎公園",
           "title": "篠崎公園ふれあいフェスティバル(令和8年12月13日開催)",
           "url": "https://www.tokyo-park.or.jp/park/shinozaki/news/2026/8_12_13.html",
           "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
+          "rejected": {},
+          "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19.953106329s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '19s'}]}}"
         },
         {
           "source": "篠崎公園",
           "title": "江戸川区花火大会での篠崎公園内の使用について",
           "url": "https://www.tokyo-park.or.jp/park/shinozaki/news/2026/park_info_9.html",
           "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
+          "rejected": {},
+          "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19.914756677s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '19s'}]}}"
         },
         {
           "source": "篠崎公園",
           "title": "篠崎公園「アジサイまつり」開催のお知らせ(令和8年6月21日)",
           "url": "https://www.tokyo-park.or.jp/park/shinozaki/news/2026/8_6_21.html",
           "accepted": 0,
-          "rejected": {
-            "past_event": 2
-          },
-          "cache": "hit",
-          "extracted": 2
+          "rejected": {},
+          "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19.85266032s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '19s'}]}}"
         },
         {
           "source": "篠崎公園",
           "title": "【篠崎公園ふれあいフェスティバル2025】3×3ストリートバスケット大会参加者の方へ",
           "url": "https://www.tokyo-park.or.jp/park/shinozaki/news/2025/2025_3_3.html",
           "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
+          "rejected": {},
+          "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19.786865772s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '19s'}]}}"
         },
         {
           "source": "篠崎公園",
           "title": "篠崎公園ふれあいフェスティバル(令和7年12月7日開催)",
           "url": "https://www.tokyo-park.or.jp/park/shinozaki/news/2025/7_12_7.html",
           "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
+          "rejected": {},
+          "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19.735333551s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '19s'}]}}"
         },
         {
           "source": "篠崎公園",
           "title": "ドングリまつり(令和7年10月19日開催)",
           "url": "https://www.tokyo-park.or.jp/park/shinozaki/news/2025/7_10_19.html",
           "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
+          "rejected": {},
+          "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19.690948571s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '19s'}]}}"
         },
         {
           "source": "篠崎公園",
           "title": "江戸川区花火大会での篠崎公園内の使用について",
           "url": "https://www.tokyo-park.or.jp/park/shinozaki/news/2025/park_info_5.html",
           "accepted": 0,
-          "rejected": {
-            "past_event": 2
-          },
-          "cache": "hit",
-          "extracted": 2
+          "rejected": {},
+          "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19.637945777s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '19s'}]}}"
         },
         {
           "source": "篠崎公園",
           "title": "【篠崎公園ふれあいフェスティバル2024】3×3ストリートバスケット大会参加者の方へ",
           "url": "https://www.tokyo-park.or.jp/park/shinozaki/news/2024/2024_3_3.html",
           "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
+          "rejected": {},
+          "status": "skipped_budget"
         },
         {
           "source": "魔法の文学館",
           "title": "第7回 企画展「栄子さんのおめかし展」11月3日(火・祝)開幕!",
           "url": "https://kikismuseum.jp/post-3326/?utm_source=rss&utm_medium=rss&utm_campaign=post-3326",
           "accepted": 0,
-          "rejected": {
-            "past_event": 2
-          },
-          "cache": "hit",
-          "extracted": 2
+          "rejected": {},
+          "status": "skipped_budget"
         },
         {
           "source": "魔法の文学館",
           "title": "魔法の文学館 こども秋まつり 2026",
           "url": "https://kikismuseum.jp/post-3311/?utm_source=rss&utm_medium=rss&utm_campaign=post-3311",
           "accepted": 0,
-          "rejected": {
-            "past_event": 12
-          },
-          "cache": "hit",
-          "extracted": 12
+          "rejected": {},
+          "status": "skipped_budget"
         },
         {
           "source": "魔法の文学館",
@@ -3879,151 +3765,111 @@
           "url": "https://kikismuseum.jp/post-3268/?utm_source=rss&utm_medium=rss&utm_campaign=post-3268",
           "accepted": 0,
           "rejected": {},
-          "cache": "hit",
-          "extracted": 0
+          "status": "skipped_budget"
         },
         {
           "source": "魔法の文学館",
           "title": "もっと知りたい!魔法の文学館 「こども向け館内ツアー」",
           "url": "https://kikismuseum.jp/post-3216/?utm_source=rss&utm_medium=rss&utm_campaign=post-3216",
           "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
+          "rejected": {},
+          "status": "skipped_budget"
         },
         {
           "source": "魔法の文学館",
           "title": "魔法の文学館 やってみよう「小学生おしごと体験デー」",
           "url": "https://kikismuseum.jp/post-3238/?utm_source=rss&utm_medium=rss&utm_campaign=post-3238",
           "accepted": 0,
-          "rejected": {
-            "past_event": 5
-          },
-          "cache": "hit",
-          "extracted": 5
+          "rejected": {},
+          "status": "skipped_budget"
         },
         {
           "source": "魔法の文学館",
           "title": "アッチに会える 「おばけのアッチ わくわくグリーティング!」",
           "url": "https://kikismuseum.jp/post-3247/?utm_source=rss&utm_medium=rss&utm_campaign=post-3247",
           "accepted": 0,
-          "rejected": {
-            "past_event": 8
-          },
-          "cache": "hit",
-          "extracted": 8
+          "rejected": {},
+          "status": "skipped_budget"
         },
         {
           "source": "魔法の文学館",
           "title": "角野栄子さん×広松由希子さん トークイベント",
           "url": "https://kikismuseum.jp/post-2706/?utm_source=rss&utm_medium=rss&utm_campaign=post-2706",
           "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
+          "rejected": {},
+          "status": "skipped_budget"
         },
         {
           "source": "魔法の文学館",
           "title": "角野栄子さんブックトークイベントのお知らせ (2025年11月開催回)",
           "url": "https://kikismuseum.jp/post-2623/?utm_source=rss&utm_medium=rss&utm_campaign=post-2623",
           "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
-        },
-        {
-          "source": "江戸川レクリエーション公園",
-          "title": "12/26(土)ノルディックスローウォーキング",
-          "url": "https://edogawa-recreation.com/event/%e3%83%8e%e3%83%ab%e3%83%87%e3%82%a3%e3%83%83%e3%82%af%e3%82%b9%e3%83%ad%e3%83%bc%e3%82%a6%e3%82%a9%e3%83%bc%e3%82%ad%e3%83%b3%e3%82%b0%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-3",
-          "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
-        },
-        {
-          "source": "江戸川レクリエーション公園",
-          "title": "11/29(日)「パークヨガinなぎさ公園」",
-          "url": "https://edogawa-recreation.com/event/10-12%ef%bc%88%e6%9c%88%e3%83%bb%e7%a5%9d%ef%bc%89%e3%80%8c%e3%83%91%e3%83%bc%e3%82%af%e3%83%a8%e3%82%acin%e3%81%aa%e3%81%8e%e3%81%95%e5%85%ac%e5%9c%92%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a-2-2",
-          "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
-        },
-        {
-          "source": "江戸川レクリエーション公園",
-          "title": "11/29(日)「愛犬との暮らし方教室」",
-          "url": "https://edogawa-recreation.com/event/12-20%e5%9c%9f%e3%80%8c%e6%84%9b%e7%8a%ac%e3%81%a8%e3%81%ae%e6%9a%ae%e3%82%89%e3%81%97%e6%96%b9%e6%95%99%e5%ae%a4%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b",
-          "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
-        },
-        {
-          "source": "江戸川レクリエーション公園",
-          "title": "12/6(日)「みんなでわくわく!クリスマス」",
-          "url": "https://edogawa-recreation.com/event/12-6%e6%97%a5%e3%80%8c%e3%81%bf%e3%82%93%e3%81%aa%e3%81%a7%e3%82%8f%e3%81%8f%e3%82%8f%e3%81%8f%ef%bc%81%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a-2-2",
-          "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
-        },
-        {
-          "source": "江戸川レクリエーション公園",
-          "title": "12/12(土)「クリスマス飾りを作ろう!」",
-          "url": "https://edogawa-recreation.com/event/12-21%e6%97%a5%e3%80%8c%e3%81%bf%e3%82%93%e3%81%aa%e3%81%a7%e3%82%8f%e3%81%8f%e3%82%8f%e3%81%8f%ef%bc%81%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a-2",
-          "accepted": 0,
-          "rejected": {
-            "past_event": 2
-          },
-          "cache": "hit",
-          "extracted": 2
-        },
-        {
-          "source": "江戸川レクリエーション公園",
-          "title": "【※中止】12/20(日)「かけっこ教室」",
-          "url": "https://edogawa-recreation.com/event/12-20%ef%bc%88%e6%97%a5%ef%bc%89%e3%80%8c%e3%81%8b%e3%81%91%e3%81%a3%e3%81%93%e6%95%99%e5%ae%a4%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b",
-          "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
-        },
-        {
-          "source": "江戸川レクリエーション公園",
-          "title": "12/26(土)「ミニ門松を作ろう!」",
-          "url": "https://edogawa-recreation.com/event/12-26%e5%9c%9f%e3%80%8c%e3%83%9f%e3%83%8b%e9%96%80%e6%9d%be%e3%82%92%e4%bd%9c%e3%82%8d%e3%81%86%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b",
-          "accepted": 0,
-          "rejected": {
-            "past_event": 2
-          },
-          "cache": "hit",
-          "extracted": 2
+          "rejected": {},
+          "status": "skipped_budget"
         },
         {
           "source": "江戸川レクリエーション公園",
           "title": "1/31(日)「かけっこ教室」",
           "url": "https://edogawa-recreation.com/event/12-20%ef%bc%88%e6%97%a5%ef%bc%89%e3%80%8c%e3%81%8b%e3%81%91%e3%81%a3%e3%81%93%e6%95%99%e5%ae%a4%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-2",
           "accepted": 0,
-          "rejected": {
-            "location_unverified:location_unverified": 1
-          },
-          "cache": "hit",
-          "extracted": 1
+          "rejected": {},
+          "status": "skipped_budget"
+        },
+        {
+          "source": "江戸川レクリエーション公園",
+          "title": "12/26(土)「ミニ門松を作ろう!」",
+          "url": "https://edogawa-recreation.com/event/12-26%e5%9c%9f%e3%80%8c%e3%83%9f%e3%83%8b%e9%96%80%e6%9d%be%e3%82%92%e4%bd%9c%e3%82%8d%e3%81%86%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b",
+          "accepted": 0,
+          "rejected": {},
+          "status": "skipped_budget"
+        },
+        {
+          "source": "江戸川レクリエーション公園",
+          "title": "12/26(土)ノルディックスローウォーキング",
+          "url": "https://edogawa-recreation.com/event/%e3%83%8e%e3%83%ab%e3%83%87%e3%82%a3%e3%83%83%e3%82%af%e3%82%b9%e3%83%ad%e3%83%bc%e3%82%a6%e3%82%a9%e3%83%bc%e3%82%ad%e3%83%b3%e3%82%b0%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-3",
+          "accepted": 0,
+          "rejected": {},
+          "status": "skipped_budget"
+        },
+        {
+          "source": "江戸川レクリエーション公園",
+          "title": "【※中止】12/20(日)「かけっこ教室」",
+          "url": "https://edogawa-recreation.com/event/12-20%ef%bc%88%e6%97%a5%ef%bc%89%e3%80%8c%e3%81%8b%e3%81%91%e3%81%a3%e3%81%93%e6%95%99%e5%ae%a4%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b",
+          "accepted": 0,
+          "rejected": {},
+          "status": "skipped_budget"
+        },
+        {
+          "source": "江戸川レクリエーション公園",
+          "title": "12/12(土)「クリスマス飾りを作ろう!」",
+          "url": "https://edogawa-recreation.com/event/12-21%e6%97%a5%e3%80%8c%e3%81%bf%e3%82%93%e3%81%aa%e3%81%a7%e3%82%8f%e3%81%8f%e3%82%8f%e3%81%8f%ef%bc%81%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a-2",
+          "accepted": 0,
+          "rejected": {},
+          "status": "skipped_budget"
+        },
+        {
+          "source": "江戸川レクリエーション公園",
+          "title": "12/16(水)「クリスマス特別企画!英語でベビー&ママヨガ」",
+          "url": "https://edogawa-recreation.com/event/12-16%e3%80%8c%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e7%89%b9%e5%88%a5%e4%bc%81%e7%94%bb%ef%bc%81%e8%8b%b1%e8%aa%9e%e3%81%a7%e3%83%99%e3%83%93%e3%83%bc%e3%83%9e%e3%83%9e%e3%83%a8%e3%82%ac",
+          "accepted": 0,
+          "rejected": {},
+          "status": "skipped_budget"
+        },
+        {
+          "source": "江戸川レクリエーション公園",
+          "title": "12/6(日)「みんなでわくわく!クリスマス」",
+          "url": "https://edogawa-recreation.com/event/12-6%e6%97%a5%e3%80%8c%e3%81%bf%e3%82%93%e3%81%aa%e3%81%a7%e3%82%8f%e3%81%8f%e3%82%8f%e3%81%8f%ef%bc%81%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a-2-2",
+          "accepted": 0,
+          "rejected": {},
+          "status": "skipped_budget"
+        },
+        {
+          "source": "江戸川レクリエーション公園",
+          "title": "11/29(日)「愛犬との暮らし方教室」",
+          "url": "https://edogawa-recreation.com/event/12-20%e5%9c%9f%e3%80%8c%e6%84%9b%e7%8a%ac%e3%81%a8%e3%81%ae%e6%9a%ae%e3%82%89%e3%81%97%e6%96%b9%e6%95%99%e5%ae%a4%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b",
+          "accepted": 0,
+          "rejected": {},
+          "status": "skipped_budget"
         },
         {
           "source": "新川さくら館",
@@ -4031,19 +3877,15 @@
           "url": "https://www.sakurakan-edogawa.jp/topics/contents_type=46#ttl",
           "accepted": 0,
           "rejected": {},
-          "cache": "hit",
-          "extracted": 0
+          "status": "skipped_budget"
         },
         {
           "source": "新川さくら館",
           "title": "年末年始休館のお知らせ",
           "url": "https://www.sakurakan-edogawa.jp/topics/detail/id=282",
           "accepted": 0,
-          "rejected": {
-            "regular_service": 1
-          },
-          "cache": "hit",
-          "extracted": 1
+          "rejected": {},
+          "status": "skipped_budget"
         },
         {
           "source": "新川さくら館",
@@ -4051,63 +3893,47 @@
           "url": "https://www.sakurakan-edogawa.jp/topics/detail/id=285",
           "accepted": 0,
           "rejected": {},
-          "cache": "hit",
-          "extracted": 0
+          "status": "skipped_budget"
         },
         {
           "source": "新川さくら館",
           "title": "(終了)第12回新川みどりとごちそう市&ミニミニ動物園",
           "url": "https://www.sakurakan-edogawa.jp/topics/detail/id=280",
           "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
+          "rejected": {},
+          "status": "skipped_budget"
         },
         {
           "source": "新川さくら館",
           "title": "新川百鬼夜行",
           "url": "https://www.sakurakan-edogawa.jp/topics/detail/id=278",
           "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
+          "rejected": {},
+          "status": "skipped_budget"
         },
         {
           "source": "新川さくら館",
           "title": "(終了)冬ざくらイルミネーション実施のお知らせ",
           "url": "https://www.sakurakan-edogawa.jp/topics/detail/id=279",
           "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
+          "rejected": {},
+          "status": "skipped_budget"
         },
         {
           "source": "新川さくら館",
           "title": "(終了)「新川百鬼夜行」限定メニュー販売中",
           "url": "https://www.sakurakan-edogawa.jp/topics/detail/id=281",
           "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
+          "rejected": {},
+          "status": "skipped_budget"
         },
         {
           "source": "新川さくら館",
           "title": "「新川百鬼夜行」開催のお知らせ!!",
           "url": "https://www.sakurakan-edogawa.jp/topics/detail/id=277",
           "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "hit",
-          "extracted": 1
+          "rejected": {},
+          "status": "skipped_budget"
         },
         {
           "source": "江戸川まいぷれ",
@@ -4115,45 +3941,31 @@
           "url": "https://edogawa.mypl.net/inquiry/event_entry",
           "accepted": 0,
           "rejected": {},
-          "cache": "hit",
-          "extracted": 0
-        },
-        {
-          "source": "葛西警察署",
-          "title": "葛西署 かさいやさしいまちづくりふぇすた(11月)",
-          "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/kasai/about_ps/festa.html",
-          "accepted": 0,
-          "rejected": {},
-          "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+          "status": "skipped_budget"
         },
         {
           "source": "小松川警察署",
           "title": "小松川署 二輪車実技教室(サタデーバイクスクール)",
           "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/komatsugawa/about_ps/Bike_School.html",
           "accepted": 0,
-          "rejected": {
-            "past_event": 1
-          },
-          "cache": "miss",
-          "extracted": 1
+          "rejected": {},
+          "status": "skipped_budget"
         },
         {
           "source": "江戸川消防署",
           "title": "イベント情報",
           "url": "https://www.tfd.metro.tokyo.lg.jp/fs/edogawa/event.html",
-          "accepted": 1,
+          "accepted": 0,
           "rejected": {},
-          "cache": "hit",
-          "extracted": 1
+          "status": "skipped_budget"
         },
         {
           "source": "葛西消防署",
           "title": "緊急情報",
           "url": "https://www.tfd.metro.tokyo.lg.jp/fs/kasai/index.html",
-          "accepted": 1,
+          "accepted": 0,
           "rejected": {},
-          "cache": "miss",
-          "extracted": 1
+          "status": "skipped_budget"
         },
         {
           "source": "小岩消防署",
@@ -4161,90 +3973,55 @@
           "url": "https://www.tfd.metro.tokyo.lg.jp/fs/koiwa/index.html",
           "accepted": 0,
           "rejected": {},
-          "cache": "miss",
-          "extracted": 0
+          "status": "skipped_budget"
         },
         {
           "source": "ライブシアターオルフェウス",
           "title": "東京の音楽レーベル | ORPHEUS RECORDS オフィシャルサイト",
           "url": "https://orpheusrecords.jp/sp/live/schedule/index.html",
           "accepted": 0,
-          "rejected": {
-            "past_event": 2
-          },
-          "cache": "hit",
-          "extracted": 2
-        },
-        {
-          "source": "BUSHBASH",
-          "title": "SCHEDULE|小岩BUSHBASH|2009年に始まった、東京/小岩にあるMUSIC SPACE",
-          "url": "https://bushbash.org/schedule/2026/12/",
-          "accepted": 0,
-          "rejected": {
-            "past_event": 13
-          },
-          "cache": "hit",
-          "extracted": 13
-        },
-        {
-          "source": "東京23FC（えどりく開催）",
-          "title": "トップチーム試合日程&結果",
-          "url": "https://tokyo23fc.jp/result/",
-          "accepted": 0,
-          "rejected": {
-            "past_event": 5
-          },
-          "cache": "miss",
-          "extracted": 5
+          "rejected": {},
+          "status": "skipped_budget"
         },
         {
           "source": "東京23FC（えどりく開催）",
           "title": "ニュース",
           "url": "https://tokyo23fc.jp/news/2026031001-2/",
           "accepted": 0,
-          "rejected": {
-            "past_event": 6
-          },
-          "cache": "hit",
-          "extracted": 6
+          "rejected": {},
+          "status": "skipped_budget"
         },
         {
           "source": "地下鉄博物館",
           "title": "地下鉄博物館（URL参照）",
           "url": "https://www.chikahaku.jp/event/",
-          "accepted": 1,
+          "accepted": 0,
           "rejected": {},
-          "cache": "hit",
-          "extracted": 1
+          "status": "skipped_budget"
         },
         {
           "source": "関口美術館",
           "title": "関口美術館 | 関口美術館は柳原義達の彫刻展示を中心に、現在活動している作家や美術館企画展も開催しています。",
           "url": "http://www.bbcc.co.jp/",
-          "accepted": 2,
+          "accepted": 0,
           "rejected": {},
-          "cache": "hit",
-          "extracted": 2
+          "status": "skipped_budget"
         },
         {
           "source": "関口美術館",
           "title": "印象派の夜明け前 バルビゾン派 Barbizon",
           "url": "https://artscape.jp/exhibitions/83203/",
-          "accepted": 1,
+          "accepted": 0,
           "rejected": {},
-          "cache": "hit",
-          "extracted": 1
+          "status": "skipped_budget"
         },
         {
           "source": "関口美術館",
           "title": "戦後日本を代表する彫刻家「柳原義達の世界・人体」",
           "url": "https://artscape.jp/exhibitions/81163/",
           "accepted": 0,
-          "rejected": {
-            "duplicate": 1
-          },
-          "cache": "hit",
-          "extracted": 1
+          "rejected": {},
+          "status": "skipped_budget"
         },
         {
           "source": "KOITTO（小岩駅周辺）",
@@ -4252,15 +4029,14 @@
           "url": "https://koitto518.com/",
           "accepted": 0,
           "rejected": {},
-          "cache": "hit",
-          "extracted": 0
+          "status": "skipped_budget"
         }
       ],
       "page_sources": [
         {
           "source": "葛西警察署",
           "pages": 10,
-          "candidates": 1,
+          "candidates": 0,
           "index_fetch": "ok"
         },
         {
@@ -4297,9 +4073,10 @@
         },
         {
           "source": "BUSHBASH",
-          "pages": 1,
-          "candidates": 1,
+          "pages": 0,
+          "candidates": 0,
           "page_errors": [
+            ":404",
             ":404"
           ]
         },
@@ -4311,16 +4088,15 @@
         {
           "source": "東京23FC（えどりく開催）",
           "pages": 2,
-          "candidates": 2
+          "candidates": 1
         },
         {
           "source": "地下鉄博物館",
           "pages": 0,
           "candidates": 0,
           "page_errors": [
-            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7f0438b69700>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
-            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2026/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7f0438b69820>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
-            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7f0448086bd0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))"
+            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7f410d52b5f0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
+            ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7f410f572f30>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))"
           ],
           "url_context": 1
         },
@@ -4341,42 +4117,37 @@
           "candidates": 1
         }
       ],
-      "stale_documents": [
-        "https://www.city.edogawa.tokyo.jp/documents/7192/funabori12.pdf",
-        "https://www.city.edogawa.tokyo.jp/documents/1328/202612.pdf"
-      ],
-      "previous_accepted": 75,
+      "previous_accepted": 76,
       "diagnosis": {
         "verdict": "ok",
         "reason": "",
         "top_rejections": [
           [
             "past_event",
-            264
+            107
           ],
           [
             "date_too_far",
-            4
+            6
           ],
           [
             "regular_service",
-            2
+            5
           ]
         ]
       }
     }
   },
   "warnings": [
-    "60日超先のイベントを88件除外しました（開始日が2027-03-01より後）。",
+    "60日超先のイベントを91件除外しました（開始日が2027-03-02より後）。",
     "住所と座標が0.8km以上ずれていたイベント2件の座標を住所から補正しました（詳細: coordinate_validation.samples）。台帳の概算座標の見直しを推奨します。",
-    "UID衝突12件を検出し、終了時刻・会場・タイトルで区別して一意化しました（詳細: quality_audit.uid_collision_details）。",
+    "UID衝突4件を検出し、終了時刻・会場・タイトルで区別して一意化しました（詳細: quality_audit.uid_collision_details）。",
     "えどがわ朝日創業塾（朝日信用金庫公開日程）: communication_failed — HTTPError: 503 Server Error: Service Unavailable for url: https://www.shinkin-sogyo.net/search_seminar/list/detail/id=1454",
     "篠崎公園: 候補33件が除外ルールで0件（最多: no_event_date x18）。列対応/フィルター/会場抽出を要確認",
     "都立江戸川高校: 候補181件が除外ルールで0件（最多: no_event_date x110）。列対応/フィルター/会場抽出を要確認",
     "都立小岩高校: 候補80件が除外ルールで0件（最多: no_event_date x44）。列対応/フィルター/会場抽出を要確認",
     "都立紅葉川高校: 候補181件が除外ルールで0件（最多: no_event_date x128）。列対応/フィルター/会場抽出を要確認",
-    "都立篠崎高校: 候補462件が除外ルールで0件（最多: date_without_year x167）。列対応/フィルター/会場抽出を要確認",
-    "前年版のPDFが掲載されたままの可能性があります（曜日・日付が今年と一致しない）: funabori12.pdf, 202612.pdf"
+    "都立篠崎高校: 候補462件が除外ルールで0件（最多: date_without_year x167）。列対応/フィルター/会場抽出を要確認"
   ],
   "limitations": [
     "取得元の全ページを網羅できたかはサイト構造・公開範囲に依存します。",
@@ -4384,31 +4155,31 @@
     "Kintone/KViewerは外部公開APIが別途設定された場合のみ取得します。"
   ],
   "places_master": {
-    "added": 0,
-    "alias_added": 0,
+    "added": 2,
+    "alias_added": 2,
     "coords_filled": 0
   },
-  "titles_with_leading_label_moved": 22,
+  "titles_with_leading_label_moved": 27,
   "quality_gate": {
     "removed": 0,
     "reasons": {},
     "samples": []
   },
   "place_links": {
-    "linked": 365,
-    "not_linked": 7,
-    "moved_to_master_coordinates": 19,
+    "linked": 366,
+    "not_linked": 9,
+    "moved_to_master_coordinates": 18,
     "multi_venue_skipped": 19
   },
   "date_window": {
-    "today": "2026-12-31",
-    "max_start_date": "2027-03-01",
+    "today": "2027-01-01",
+    "max_start_date": "2027-03-02",
     "max_lookahead_days": 60,
-    "removed_beyond_window": 88,
+    "removed_beyond_window": 91,
     "policy": "開始日が生成日+60日を超えるイベントを除外。期間イベントの終了日は変更しない。"
   },
   "coordinate_validation": {
-    "events_checked": 353,
+    "events_checked": 350,
     "addresses_queried": 70,
     "unverifiable_addresses": 2,
     "corrected": 2,
@@ -4442,32 +4213,32 @@
     ]
   },
   "geocoding": {
-    "cache_hits": 96,
-    "gsi_queries": 2,
+    "cache_hits": 95,
+    "gsi_queries": 4,
     "nominatim_queries": 0,
-    "success": 0,
+    "success": 2,
     "failed": 2,
     "outside": 0
   },
   "totals": {
-    "raw_records": 497,
-    "unique_events_before_date_window": 479,
+    "raw_records": 500,
+    "unique_events_before_date_window": 485,
     "image_backfill": {
       "attempted": 60,
       "pages_with_image": 3,
       "events_filled": 3
     },
-    "removed_beyond_60_days": 88,
-    "unique_events": 391,
+    "removed_beyond_60_days": 91,
+    "unique_events": 394,
     "deduplicated_records": 106,
-    "with_coordinates": 372,
+    "with_coordinates": 375,
     "without_coordinates": 19,
     "strict_edogawa_only": true
   },
   "quality_audit": {
-    "unique_uid_count": 391,
+    "unique_uid_count": 394,
     "duplicate_uid_count": 0,
-    "uid_collisions_resolved": 12,
+    "uid_collisions_resolved": 4,
     "uid_collision_details": [
       {
         "base_uid": "3f7a30035a2dad2d45aa010ca825cc0b@edogawa-events.local",
@@ -4493,52 +4264,6 @@
         ]
       },
       {
-        "base_uid": "ab3ed31d3535e58f8fdce8b70aaae2f3@edogawa-events.local",
-        "events": [
-          {
-            "title": "TOBU シネマズ 映画上映会『すばらしき世界』",
-            "start_date": "2027-01-11",
-            "start_time": "14:00",
-            "end_time": "16:10",
-            "venue": "東部図書館 2階視聴覚室",
-            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
-            "source": "AI資料: 江戸川区立図書館 イベント情報"
-          },
-          {
-            "title": "みんなでシネマ上映会",
-            "start_date": "2027-01-11",
-            "start_time": "14:00",
-            "end_time": "15:45",
-            "venue": "中央図書館 4階視聴覚ホール",
-            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
-            "source": "AI資料: 江戸川区立図書館 イベント情報"
-          }
-        ]
-      },
-      {
-        "base_uid": "e4e7e6901362a1b993b1c54397249a87@edogawa-events.local",
-        "events": [
-          {
-            "title": "ひろば プチ講座",
-            "start_date": "2027-01-12",
-            "start_time": "10:30",
-            "end_time": "11:00",
-            "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
-            "url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
-            "source": "AI資料: 船堀コミュニティ会館 子育てひろば"
-          },
-          {
-            "title": "保健師プチ講座",
-            "start_date": "2027-01-12",
-            "start_time": "10:30",
-            "end_time": "11:00",
-            "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
-            "url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
-            "source": "AI資料: 船堀コミュニティ会館 子育てひろば"
-          }
-        ]
-      },
-      {
         "base_uid": "cd533f9ecd5d8751acbb451d1dfbc235@edogawa-events.local",
         "events": [
           {
@@ -4560,59 +4285,13 @@
             "source": "AI資料: 江戸川区立図書館 イベント情報"
           }
         ]
-      },
-      {
-        "base_uid": "fb970b64645f49316c5515078f5d9c72@edogawa-events.local",
-        "events": [
-          {
-            "title": "おはなし会合同スペシャル1",
-            "start_date": "2027-01-23",
-            "start_time": "14:00",
-            "end_time": "14:20",
-            "venue": "小岩図書館 4階視聴覚室",
-            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
-            "source": "AI資料: 江戸川区立図書館 イベント情報"
-          },
-          {
-            "title": "プロから学ぶ! お金のきほん~はじめての資産づくりと人生設計のポイント!~",
-            "start_date": "2027-01-23",
-            "start_time": "14:00",
-            "end_time": "15:30",
-            "venue": "葛西図書館 3階視聴覚室",
-            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
-            "source": "AI資料: 江戸川区立図書館 イベント情報"
-          }
-        ]
-      },
-      {
-        "base_uid": "cd0cbbe3feef3cdfa85f23ee6cb4a1f3@edogawa-events.local",
-        "events": [
-          {
-            "title": "みんなでシネマ上映会",
-            "start_date": "2027-01-30",
-            "start_time": "14:00",
-            "end_time": "16:00",
-            "venue": "中央図書館 4階視聴覚ホール",
-            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
-            "source": "AI資料: 江戸川区立図書館 イベント情報"
-          },
-          {
-            "title": "麻生子八咫の活弁で映画を楽しもう!~ペルシャの音色、サントゥールの生演奏で~",
-            "start_date": "2027-01-30",
-            "start_time": "14:00",
-            "end_time": "15:30",
-            "venue": "葛西図書館 3階視聴覚室",
-            "url": "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
-            "source": "AI資料: 江戸川区立図書館 イベント情報"
-          }
-        ]
       }
     ],
     "missing_coordinates": 0,
     "multi_venue_without_single_point": 19,
     "invalid_date_ranges": 0,
     "outside_or_unverified_locations": 0,
-    "events_checked": 391
+    "events_checked": 394
   },
   "primary_source_health": {
     "event_csv_schema_recognized": true,
@@ -4631,16 +4310,16 @@
         "reason": "",
         "top_rejections": [
           [
-            "past_event",
-            238
+            "official_html_has_same_detail_url",
+            123
           ],
           [
-            "official_html_has_same_detail_url",
-            119
+            "past_event",
+            108
           ],
           [
             "location_unverified:location_unverified",
-            10
+            9
           ]
         ]
       },
@@ -4650,19 +4329,15 @@
         "top_rejections": [
           [
             "location_unverified",
-            18
+            16
           ],
           [
             "address_conflicts_or_incomplete",
             2
-          ],
-          [
-            "outside_address",
-            1
           ]
         ]
       }
     }
   },
-  "execution_id": "6b971941fe31abd5"
+  "execution_id": "fb9483a702134197"
 }

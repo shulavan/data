@@ -808,5 +808,17 @@
     "lon": 139.85994,
     "municipality": "江戸川区",
     "provider": "GSI"
+  },
+  "江戸川区臨海町6丁目": {
+    "lat": 35.64262,
+    "lon": 139.859528,
+    "municipality": "江戸川区",
+    "provider": "GSI"
+  },
+  "東京都江戸川区船堀2-22-22": {
+    "lat": 35.682201,
+    "lon": 139.862701,
+    "municipality": "江戸川区",
+    "provider": "GSI"
   }
 }
