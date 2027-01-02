@@ -2505,5 +2505,609 @@
     "evidence": "毎月第4土曜日 14:00~15:30"
    }
   ]
+ },
+ "01c45ecdac2da76ca6b03918144c5cff76c05a21fe4744b6463fa1f4ee7701ed": {
+  "events": [
+   {
+    "date": "2027-01-04",
+    "end_date": "2027-01-11",
+    "title": "お正月あそび",
+    "start_time": "",
+    "end_time": "",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "福笑いや雪だるま落としなど",
+    "weekday": "月",
+    "confidence": 1.0,
+    "evidence": "お正月あそび 1月4日(月)～1月11日(月)"
+   },
+   {
+    "date": "2027-01-12",
+    "end_date": "",
+    "title": "ひろば プチ講座",
+    "start_time": "10:30",
+    "end_time": "11:00",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "予約不要、冬の風邪のホームケアについて",
+    "weekday": "火",
+    "confidence": 1.0,
+    "evidence": "1月12日(火) 10:30～11:00"
+   },
+   {
+    "date": "2027-01-12",
+    "end_date": "",
+    "title": "保健師プチ講座",
+    "start_time": "10:30",
+    "end_time": "11:00",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "",
+    "weekday": "火",
+    "confidence": 1.0,
+    "evidence": "保健師 プチ講座 10:30～11:00"
+   },
+   {
+    "date": "2027-01-13",
+    "end_date": "",
+    "title": "ほっこりベビーマッサージ",
+    "start_time": "10:30",
+    "end_time": "11:00",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "要予約",
+    "weekday": "水",
+    "confidence": 1.0,
+    "evidence": "★ほっこり ベビーマッサージ 10:30～11:00"
+   },
+   {
+    "date": "2027-01-14",
+    "end_date": "",
+    "title": "産後ピラティス",
+    "start_time": "10:30",
+    "end_time": "11:00",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "要予約",
+    "weekday": "木",
+    "confidence": 1.0,
+    "evidence": "★産後 ピラティス 10:30～11:00"
+   },
+   {
+    "date": "2027-01-15",
+    "end_date": "",
+    "title": "おはなしたまてばこ",
+    "start_time": "10:30",
+    "end_time": "11:00",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "",
+    "weekday": "金",
+    "confidence": 1.0,
+    "evidence": "おはなし たまてばこ 10:30～11:00"
+   },
+   {
+    "date": "2027-01-19",
+    "end_date": "",
+    "title": "英語でおはなし会",
+    "start_time": "11:00",
+    "end_time": "11:30",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "要予約",
+    "weekday": "火",
+    "confidence": 1.0,
+    "evidence": "★英語で おはなし会 11:00～11:30"
+   },
+   {
+    "date": "2027-01-21",
+    "end_date": "",
+    "title": "心理士巡回訪問",
+    "start_time": "10:00",
+    "end_time": "12:00",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "予約不要",
+    "weekday": "木",
+    "confidence": 1.0,
+    "evidence": "心理士 巡回訪問 10:00～12:00"
+   },
+   {
+    "date": "2027-01-23",
+    "end_date": "",
+    "title": "ぱぱらんど",
+    "start_time": "10:30",
+    "end_time": "11:00",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "☆ぱぱらんど☆ 10:30～11:00"
+   },
+   {
+    "date": "2027-01-25",
+    "end_date": "",
+    "title": "ほっこりベビーマッサージ",
+    "start_time": "14:00",
+    "end_time": "14:30",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "要予約",
+    "weekday": "月",
+    "confidence": 1.0,
+    "evidence": "★ほっこり ベビーマッサージ 14:00～14:30"
+   },
+   {
+    "date": "2027-01-26",
+    "end_date": "",
+    "title": "Hi♪ベイビーズ",
+    "start_time": "09:30",
+    "end_time": "11:00",
+    "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "予約不要、対象：生後1か月頃から1歳のお誕生月までの親子",
+    "weekday": "火",
+    "confidence": 1.0,
+    "evidence": "Ｈｉ♪ ベイビーズ 9:30～11:00"
+   },
+   {
+    "date": "2027-02-19",
+    "end_date": "",
+    "title": "赤ちゃんマッサージでハッピーコミュニケーション",
+    "start_time": "10:00",
+    "end_time": "11:00",
+    "venue": "コミュニティ会館３階 集会室第５",
+    "address": "江戸川区船堀1-3-1",
+    "kind": "event",
+    "notes": "対象：3～6か月のお子さんと保護者、要予約",
+    "weekday": "金",
+    "confidence": 1.0,
+    "evidence": "２月１９日(金) １０：００～１１：００"
+   }
+  ]
+ },
+ "f11b02302feb242f0a01ce91e2fe7ebee9f6dbd6c65598bb4136ae8bfbe01bad": {
+  "events": [
+   {
+    "date": "2027-02-06",
+    "end_date": "2027-02-07",
+    "title": "水仙まつり",
+    "start_time": "10:00",
+    "end_time": "15:00",
+    "venue": "葛西臨海公園 芝生広場(スイセン畑)",
+    "address": "",
+    "kind": "event",
+    "notes": "約5万7千球のスイセンが咲き誇る。荒天中止。",
+    "weekday": "",
+    "confidence": 1.0,
+    "evidence": "令和9年 (2027 年)2 月6日(土)~2月7日(日) 10 時~ 15 時"
+   }
+  ]
+ },
+ "975be94e2ee0c116068222632ea9345eaa4bb69dc512471a680d10e880d159b3": {
+  "events": [
+   {
+    "date": "2026-08-14",
+    "end_date": "",
+    "title": "鳥類園ライトトラップ ~夜の昆虫観察会~",
+    "start_time": "18:00",
+    "end_time": "20:00",
+    "venue": "葛西臨海公園 鳥類園ウォッチングセンター",
+    "address": "",
+    "kind": "event",
+    "notes": "※雨天の予報がでておりますので、14日は中止といたします。 予約不要、参加無料",
+    "weekday": "金",
+    "confidence": 0.9,
+    "evidence": "2026年(令和8年) 8月14日(金)・23日(日) 18時00分~20時00分"
+   },
+   {
+    "date": "2026-08-23",
+    "end_date": "",
+    "title": "鳥類園ライトトラップ ~夜の昆虫観察会~",
+    "start_time": "18:00",
+    "end_time": "20:00",
+    "venue": "葛西臨海公園 鳥類園ウォッチングセンター",
+    "address": "",
+    "kind": "event",
+    "notes": "予約不要、参加無料",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "2026年(令和8年) 8月14日(金)・23日(日) 18時00分~20時00分"
+   }
+  ]
+ },
+ "927053ccf2b396c9d480e7c7b675c79c55aba7e88082708f4f48d845cba2496b": {
+  "events": [
+   {
+    "date": "2026-07-11",
+    "end_date": "",
+    "title": "Art Marche in KASAI Seaside Park ~アートマルシェ イン 葛西臨海公園~",
+    "start_time": "10:00",
+    "end_time": "16:00",
+    "venue": "葛西臨海公園中央園路",
+    "address": "",
+    "kind": "event",
+    "notes": "アーティストによる作品展示やワークショップ、物品販売、フード・ドリンク販売など",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "【日時】2026年7月11日(土)10:00~16:00"
+   }
+  ]
+ },
+ "4a75fa37fbeee5428541bc44ea2361cf3b2e13aa8b9c55710d77e3b1f9f3f38b": {
+  "events": [
+   {
+    "date": "2026-05-03",
+    "end_date": "",
+    "title": "シギ・チドリまつり スペシャルデイ",
+    "start_time": "",
+    "end_time": "",
+    "venue": "葛西臨海公園 鳥類園",
+    "address": "",
+    "kind": "event",
+    "notes": "当日受付・参加無料",
+    "weekday": "日",
+    "confidence": 0.9,
+    "evidence": "5月3日(日) & 4日(月)には"
+   },
+   {
+    "date": "2026-05-04",
+    "end_date": "",
+    "title": "シギ・チドリまつり スペシャルデイ",
+    "start_time": "",
+    "end_time": "",
+    "venue": "葛西臨海公園 鳥類園",
+    "address": "",
+    "kind": "event",
+    "notes": "当日受付・参加無料",
+    "weekday": "月",
+    "confidence": 0.9,
+    "evidence": "& 4日(月)にはコンテンツ盛り沢山"
+   }
+  ]
+ },
+ "955db7a3e851728cd108fba93099feb0244249a1b91b4fb4e2b5afaed266cbfe": {
+  "events": [
+   {
+    "date": "2027-01-10",
+    "end_date": "",
+    "title": "鳥類園ガイドツアー",
+    "start_time": "14:00",
+    "end_time": "15:00",
+    "venue": "ウォッチングセンター2階",
+    "address": "",
+    "kind": "regular_service",
+    "notes": "参加費:無料、持ち物:あれば双眼鏡や図鑑",
+    "weekday": "日",
+    "confidence": 0.9,
+    "evidence": "毎月第2日曜日 14:00~15:00"
+   },
+   {
+    "date": "2027-01-23",
+    "end_date": "",
+    "title": "自然”感”察ツアー",
+    "start_time": "14:00",
+    "end_time": "15:30",
+    "venue": "ウォッチングセンター2階",
+    "address": "",
+    "kind": "regular_service",
+    "notes": "参加費:無料、持ち物:あれば双眼鏡や図鑑",
+    "weekday": "土",
+    "confidence": 0.9,
+    "evidence": "毎月第4土曜日 14:00~15:30"
+   }
+  ]
+ },
+ "f65106b568fd1694cde399e8947d97597d26f5f5fbfd3ab2ea7cfac08ba11a0c": {
+  "events": [
+   {
+    "date": "2026-02-12",
+    "end_date": "",
+    "title": "【同時開催】みんなの写真展&企画展 -カモ展-",
+    "start_time": "",
+    "end_time": "",
+    "venue": "鳥類園1Fレクチャールーム",
+    "address": "",
+    "kind": "event",
+    "notes": "",
+    "weekday": "",
+    "confidence": 0.9,
+    "evidence": "2026/02/12 【同時開催】みんなの写真展&企画展 -カモ展-"
+   },
+   {
+    "date": "2026-02-21",
+    "end_date": "",
+    "title": "鳥類園スペシャルガイドツアー",
+    "start_time": "14:00",
+    "end_time": "",
+    "venue": "葛西臨海公園 鳥類園ウォッチングセンター 1Fレクチャールーム",
+    "address": "",
+    "kind": "event",
+    "notes": "対象: どなたでも / 申込: 当日受付・参加無料",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "【日時】2/21(土)、22(日)14:00-"
+   },
+   {
+    "date": "2026-02-22",
+    "end_date": "",
+    "title": "鳥類園スペシャルガイドツアー",
+    "start_time": "14:00",
+    "end_time": "",
+    "venue": "葛西臨海公園 鳥類園ウォッチングセンター 1Fレクチャールーム",
+    "address": "",
+    "kind": "event",
+    "notes": "対象: どなたでも / 申込: 当日受付・参加無料",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "2/21(土)、22(日)14:00- (各日1回開催)"
+   },
+   {
+    "date": "2026-02-23",
+    "end_date": "",
+    "title": "羽根チャームクラフト教室",
+    "start_time": "10:00",
+    "end_time": "",
+    "venue": "葛西臨海公園 鳥類園ウォッチングセンター 1Fレクチャールーム",
+    "address": "",
+    "kind": "event",
+    "notes": "対象: どなたでも / 申込: 当日受付・参加無料",
+    "weekday": "月",
+    "confidence": 1.0,
+    "evidence": "【日時】2/23(月・祝)10:00-、14:00-"
+   },
+   {
+    "date": "2026-02-23",
+    "end_date": "",
+    "title": "羽根チャームクラフト教室",
+    "start_time": "14:00",
+    "end_time": "",
+    "venue": "葛西臨海公園 鳥類園ウォッチングセンター 1Fレクチャールーム",
+    "address": "",
+    "kind": "event",
+    "notes": "対象: どなたでも / 申込: 当日受付・参加無料",
+    "weekday": "月",
+    "confidence": 1.0,
+    "evidence": "2/23(月・祝)10:00-、14:00- (1日2回開催)"
+   }
+  ]
+ },
+ "5c0b3b7852d8c931769514045cb40860d3dee6a3457bd86a9f9f7cfb4e9936d1": {
+  "events": [
+   {
+    "date": "2026-12-13",
+    "end_date": "",
+    "title": "篠崎公園ふれあいフェスティバル",
+    "start_time": "10:00",
+    "end_time": "15:00",
+    "venue": "篠崎公園",
+    "address": "",
+    "kind": "event",
+    "notes": "雨天延期:延期日12月20日(日)",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "開催日時:令和8年12月13日(日) 10時00分~15時00分"
+   }
+  ]
+ },
+ "cfa3df07d94da4a9451c71f74b0d3ead20179605dbce3493771384c2fd4ba615": {
+  "events": [
+   {
+    "date": "2026-08-01",
+    "end_date": "",
+    "title": "江戸川区花火大会",
+    "start_time": "",
+    "end_time": "",
+    "venue": "篠崎公園",
+    "address": "",
+    "kind": "event",
+    "notes": "令和8年8月1日(土)に江戸川区花火大会が開催されます",
+    "weekday": "土",
+    "confidence": 0.9,
+    "evidence": "令和8年8月1日(土)に江戸川区花火大会が開催されますが、"
+   }
+  ]
+ },
+ "fc5da2c051150e24425a4ba05be3cd2a0ad4def0e12d94e4b9f176f4b72ce2fd": {
+  "events": [
+   {
+    "date": "2026-06-21",
+    "end_date": "",
+    "title": "篠崎公園「アジサイまつり」",
+    "start_time": "10:00",
+    "end_time": "16:00",
+    "venue": "篠崎公園 アジサイ園",
+    "address": "",
+    "kind": "event",
+    "notes": "荒天時は2026年6月28日(日)に延期",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "【開 催 日】2026年6月21日(日)10時~16時"
+   }
+  ]
+ },
+ "a67aefe4b70dbb20e700f4a733f808e97747672a3f778f0a99a3469140ebd6d1": {
+  "events": [
+   {
+    "date": "2025-12-07",
+    "end_date": "",
+    "title": "3×3ストリートバスケット大会「篠崎カップ2025」",
+    "start_time": "10:00",
+    "end_time": "14:00",
+    "venue": "篠崎公園バスケット広場",
+    "address": "",
+    "kind": "event",
+    "notes": "小学校4年生~6年生までの男女混成。持ち物:水分補給用の飲み物、タオル、シューズ、動きやすい服装など",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "2025年12月7日(日) 10時00分~最大14時00分頃"
+   }
+  ]
+ },
+ "96e96599efd8703c810f3d0d4f20fd35b4ef5f9d6a9e2f16d3bc068dcc9810c5": {
+  "events": [
+   {
+    "date": "2025-12-07",
+    "end_date": "",
+    "title": "篠崎公園ふれあいフェスティバル",
+    "start_time": "10:00",
+    "end_time": "15:30",
+    "venue": "篠崎公園",
+    "address": "",
+    "kind": "event",
+    "notes": "相撲体験、ちゃんこ無料配布、3×3ストリートバスケット大会、プラネタリウム、寄せ植え講座など",
+    "weekday": "日",
+    "confidence": 0.95,
+    "evidence": "開催日時:令和7年12月7日(日) 10時00分~15時30分"
+   }
+  ]
+ },
+ "13fab6c92ce74c47b686fba926ef8307bf461fd1702c6377e6c9dee20871cf8f": {
+  "events": [
+   {
+    "date": "2025-10-19",
+    "end_date": "",
+    "title": "ドングリまつり",
+    "start_time": "10:00",
+    "end_time": "15:30",
+    "venue": "篠崎公園サービスセンター裏児童遊園",
+    "address": "",
+    "kind": "event",
+    "notes": "費用:100円 ※リース作り参加者は300円",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "開催期間:令和7年10月19(日) 10時~15時30分"
+   }
+  ]
+ },
+ "a3d2ba931e2e90faa499e33c018b6d752585106f1f9cfecc2941eacef5dd4f91": {
+  "events": [
+   {
+    "date": "2025-08-01",
+    "end_date": "",
+    "title": "江戸川区花火大会のための園内での場所の確保開始",
+    "start_time": "17:00",
+    "end_time": "",
+    "venue": "篠崎公園",
+    "address": "東京都江戸川区",
+    "kind": "event",
+    "notes": "8月1日17:00から場所の確保が可能。ペグ使用禁止、園路やベンチでの確保禁止。",
+    "weekday": "金",
+    "confidence": 0.9,
+    "evidence": "8月1日(金)の17:00から"
+   },
+   {
+    "date": "2025-08-02",
+    "end_date": "",
+    "title": "江戸川区花火大会",
+    "start_time": "",
+    "end_time": "",
+    "venue": "篠崎公園および江戸川河川敷",
+    "address": "東京都江戸川区",
+    "kind": "event",
+    "notes": "第一駐車場は関係者車両専用。公共交通機関の利用を推奨。",
+    "weekday": "土",
+    "confidence": 1.0,
+    "evidence": "令和7年8月2日(土)に江戸川区花火大会が開催されます"
+   }
+  ]
+ },
+ "5ab4d15883bed4af876b1220d32e79cc73071f88c3a09600910854bcfac6ab23": {
+  "events": [
+   {
+    "date": "2024-12-08",
+    "end_date": "",
+    "title": "3×3ストリートバスケット大会「篠崎カップ2024」",
+    "start_time": "10:15",
+    "end_time": "14:30",
+    "venue": "篠崎公園バスケット広場横特設会場",
+    "address": "",
+    "kind": "event",
+    "notes": "対象: 小学校4年生~6年生までの男女混成チーム",
+    "weekday": "日",
+    "confidence": 1.0,
+    "evidence": "2024年12月8日(日) 10時15分~最大14時30分頃"
+   }
+  ]
+ },
+ "aa5a7b5f23db82bd0a40f938b9458d2c943824bea125bc99891571981c6bf605": {
+  "events": [
+   {
+    "date": "2026-11-03",
+    "end_date": "",
+    "title": "第7回 企画展「栄子さんのおめかし展」",
+    "start_time": "",
+    "end_time": "",
+    "venue": "魔法の文学館",
+    "address": "東京都江戸川区",
+    "kind": "event",
+    "notes": "体験型企画展",
+    "weekday": "火",
+    "confidence": 0.95,
+    "evidence": "2026年11月3日(火・祝)から、第7回目となる 企画展「栄子さんのおめかし展」 を開催します。"
+   },
+   {
+    "date": "2026-10-24",
+    "end_date": "",
+    "title": "魔法の文学館 こども秋まつり2026",
+    "start_time": "",
+    "end_time": "",
+    "venue": "魔法の文学館",
+    "address": "東京都江戸川区",
+    "kind": "event",
+    "notes": "こどもが主役の秋まつり",
+    "weekday": "土",
+    "confidence": 0.95,
+    "evidence": "10月24日(土)から、こどもが主役の秋まつり 「魔法の文学館 こども秋まつり2026」 を開催します。"
+   }
+  ]
+ },
+ "8fd3d90685fb892c2a14a556a3a65a4c061c5f21c5929e21359abcd6775a83c0": {
+  "events": [
+   {
+    "date": "2026-01-23",
+    "end_date": "",
+    "title": "角野栄子さん×広松由希子さん トークイベント",
+    "start_time": "18:00",
+    "end_time": "19:30",
+    "venue": "魔法の文学館",
+    "address": "東京都江戸川区南葛西7-3-1 なぎさ公園内",
+    "kind": "event",
+    "notes": "定員:80名(抽選)、参加費:入館料のみ",
+    "weekday": "金",
+    "confidence": 1.0,
+    "evidence": "●開催日時:2026年1月23日(金)18:00〜19:30"
+   }
+  ]
+ },
+ "fd711d71b7e96442e7dcc9b67c643636ca339a703f186634357ad1db993d3dec": {
+  "events": [
+   {
+    "date": "2025-11-13",
+    "end_date": "",
+    "title": "角野栄子さんブックトークイベントのお知らせ (2025年11月開催回)",
+    "start_time": "13:00",
+    "end_time": "13:50",
+    "venue": "魔法の文学館",
+    "address": "",
+    "kind": "event",
+    "notes": "対象:子ども〜大人まで 定員:45名(抽選) 参加費:入館料のみ",
+    "weekday": "木",
+    "confidence": 1.0,
+    "evidence": "11月13日(木) 13:00〜13:50 に開催します!"
+   }
+  ]
  }
 }

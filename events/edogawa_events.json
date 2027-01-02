@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "app_version": "3.2.39",
-  "generated_at": "2027-01-01T10:51:17.647288+09:00",
-  "execution_id": "fb9483a702134197",
+  "generated_at": "2027-01-02T10:52:01.857229+09:00",
+  "execution_id": "e1332eab13c20254",
   "timezone": "Asia/Tokyo",
   "scope": "東京都江戸川区内のみ",
   "mode": "live",
@@ -144,33 +144,6 @@
       "description": "第7回企画展連動イベント 「JIJIのおめかしハント!」 開催!\n2026.12.24\n12月26日(土)〜2027年4月5日(月)まで、第7回企画展「栄子さんのおめかし展」と連動したイベント「JIJIのおめかしハント!」を開催します!\n展示室から“おめかしアイテム”を持って逃げ出したジジ。館内のどこかに隠れているようです。\n受付で配布するワークシートの地図を手がかりに、“おめかしJIJI”を探しながら、ある“ことば”を完成させましょう!見事正解した方には、2階ギャラリーで記念スタンプを押印。さらに、ラッキーアイテムうらないに挑戦すると素敵なプレゼントもあります。\nさて、ジジはどこに隠れているでしょう。館内を巡りながら、ぜひお楽しみください!\n【イベント概要】\n開催期間:2026年12月26日(土)〜2027年4月5日(月)\n開催時間:9:30~17:30\n対象:どなたでもご参加いただけます\n参加方法:受付でワークシートを配布します\nPost\nShare\nLine\nPin it\nnote\nThreads\n【特別企画】角野栄子さん最新刊『おばけのアッチ クッキー・ピクニック!』発売記念!サイン本を10冊限定販売!\n前の記事\nどこもかしこも!\n次の記事"
     },
     {
-      "id": "601fc593cad8c74565975e8bf1c50460@edogawa-events.local",
-      "title": "抹香亭でお正月を楽しもう!【一之江抹香亭】",
-      "category": "まいぷれ",
-      "start_date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "start_time": "10:00",
-      "end_time": "15:00",
-      "all_day": false,
-      "timezone": "Asia/Tokyo",
-      "venue": "一之江抹香亭",
-      "address": "江戸川区一之江5-13-16",
-      "latitude": 35.696585,
-      "longitude": 139.882011,
-      "map_ready": true,
-      "multi_venue": false,
-      "coordinate_quality": "edogawa_places_verified",
-      "place_id": "ep_166c4e7c",
-      "image_url": "http://img2.mypl.net/image.php?id=366737&p=bti&s=1000_1000&op=",
-      "details_url": "https://edogawa.mypl.net/event/00000482533/",
-      "source": "江戸川まいぷれ",
-      "source_urls": [
-        "https://edogawa.mypl.net/event/00000482533/"
-      ],
-      "priority": 9,
-      "description": "【一之江抹香亭】抹香亭でお正月を楽しもう!\nシェア\nmypl_edogawa\n掲載ご希望の方はこちら\n【一之江抹香亭】抹香亭でお正月を楽しもう!\n抹香亭東側の防災ひろばで、昔遊び大会を実施します!\nまた園内では、新春のひとときを楽しめる、日本舞踊や箏の演奏会・体験会を行います。\nぜひ、ご家族皆さんでお越しください!\nカテゴリ\n季節のイベント、行事\n開催日\n2027年1月10日(日) ~ 1月11日(月)\n10:00~15:00\n開催場所\n一之江抹香亭\n江戸川区一之江5-13-16\n都営新宿線「一之江駅」から都営バス「東新小岩四丁目」行き「一之江高速入口」下車徒歩3分\n公式ホームページ\nhttps://www.ichinoemakkoutei.jp/\n公式Instagram\nhttps://www.instagram.com/ichinoemakkoutei/\nお問い合わせ先\n一之江抹香亭\nTEL:03-3654-0095\nichinoemakkoutei@gmail.com\n9:00~17:00\n※12/29(火)~1/3(日)は休園いたします。"
-    },
-    {
       "id": "73b524985c0a8b5ac3dae707b4ac2baa@edogawa-events.local",
       "title": "🎵お正月遊び🎵",
       "category": "子育て・親子",
@@ -196,33 +169,6 @@
       ],
       "priority": 3,
       "description": "(1月中実施)"
-    },
-    {
-      "id": "578f27e795d541088841fa0fc0bd3388@edogawa-events.local",
-      "title": "新春 寿獅子舞",
-      "category": "商業施設",
-      "start_date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "start_time": null,
-      "end_time": null,
-      "all_day": true,
-      "timezone": "Asia/Tokyo",
-      "venue": "アリオ葛西",
-      "address": "東京都江戸川区東葛西9-3-3",
-      "latitude": 35.652742,
-      "longitude": 139.881357,
-      "map_ready": true,
-      "multi_venue": false,
-      "coordinate_quality": "edogawa_places_verified",
-      "place_id": "ep_1e06b637",
-      "image_url": "https://kasai.ario.jp/app/16/img/event/1600006286/2012_0201_205704-P1010150.JPG",
-      "details_url": "https://kasai.ario.jp/event/1600006286/",
-      "source": "アリオ葛西",
-      "source_urls": [
-        "https://kasai.ario.jp/event/1600006286/"
-      ],
-      "priority": 8,
-      "description": "日本の伝統芸能で、お正月気分を満喫! 出演/江戸里神楽 相模流『はぎわら会』 1階正面入口ウエストコートにて演舞 ~ 店内練り歩き ※午前10時は、店内練り歩きのみとなります。"
     },
     {
       "id": "29fb874038d73a94d32be6bd1091ce27@edogawa-events.local",
@@ -495,6 +441,33 @@
       ],
       "priority": 9,
       "description": "更新日:2026年11月11日\n一之江抹香亭江戸園芸植物展示「春の七草展」\n春の七草に区特産の小松菜を加えた大きな寄せ植えかごや、正月に関連する植物を展示します。\n開催日時\n2026年12月12日(土曜日)から2027年1月7日(木曜日)\n9時~17時\n【休館日】12月29日(火曜日)~1月3日(日曜日)\n申し込み\n不要\n場所\n一之江抹香亭\n住所\n江戸川区一之江5丁目13番16号\n内容\n春の七草に区特産の小松菜を加えた大きな寄せ植えかごや、正月に関連する植物を展示します。\n費用\n無料\n問合せ\n一之江抹香亭、電話:03-3654-0095\n主催\n一之江抹香亭"
+    },
+    {
+      "id": "88d5782ff9224e57576ba537a25c8593@edogawa-events.local",
+      "title": "お正月あそび",
+      "category": "子育て・親子",
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-11",
+      "start_time": null,
+      "end_time": null,
+      "all_day": true,
+      "timezone": "Asia/Tokyo",
+      "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+      "address": "江戸川区船堀1-3-1",
+      "latitude": 35.686219,
+      "longitude": 139.862137,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_4a0f6eec",
+      "image_url": null,
+      "details_url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
+      "source": "AI資料: 船堀コミュニティ会館 子育てひろば",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf"
+      ],
+      "priority": 3,
+      "description": "福笑いや雪だるま落としなど"
     },
     {
       "id": "3f373a37e51fda38dc6be6d162ee5cf9@edogawa-events.local",
@@ -2596,32 +2569,33 @@
       "description": "対象:どなたでも 人数:40名(要予約) 受付:12月11日(金)11:00から電話または1階カウンターにて"
     },
     {
-      "id": "2d470a892bd0ed6a921f5d39a5c27484@edogawa-events.local",
-      "title": "みんなでシネマ上映会「青いパパイヤの香り」",
-      "category": "区内公共・図書館",
+      "id": "51fee65fa458c6119eb8d878b03ce897@edogawa-events.local",
+      "title": "みんなでシネマ上映会「青いパパイヤの香り」【中央図書館】",
+      "category": "まいぷれ",
       "start_date": "2027-01-11",
       "end_date": "2027-01-11",
       "start_time": "14:00",
       "end_time": "15:45",
       "all_day": false,
       "timezone": "Asia/Tokyo",
-      "venue": "中央図書館",
-      "address": "東京都江戸川区中央3丁目1番3号",
+      "venue": "江戸川区立中央図書館",
+      "address": "東京都江戸川区中央3-1-3",
       "latitude": 35.710614,
       "longitude": 139.869918,
       "map_ready": true,
       "multi_venue": false,
       "coordinate_quality": "edogawa_places_verified",
       "place_id": "ep_dc7b71ab",
-      "image_url": null,
-      "details_url": "https://www.library.city.edogawa.tokyo.jp/toshow/event/event_10497.php",
-      "source": "江戸川区立図書館",
+      "image_url": "http://img2.mypl.net/image.php?id=367125&p=bti&s=1000_1000&op=",
+      "details_url": "https://edogawa.mypl.net/event/00000482941/",
+      "source": "江戸川まいぷれ",
       "source_urls": [
+        "https://edogawa.mypl.net/event/00000482941/",
         "https://www.city.edogawa.tokyo.jp/documents/1328/202701.pdf",
         "https://www.library.city.edogawa.tokyo.jp/toshow/event/event_10497.php"
       ],
       "priority": 3,
-      "description": "館名 中央 カテゴリ 一般 映画会 日時 2027年01月11日 (月) 14:00~15:45 タイトル みんなでシネマ上映会「青いパパイヤの香り」"
+      "description": "【中央図書館】みんなでシネマ上映会「青いパパイヤの香り」\nシェア\nmypl_edogawa\n掲載ご希望の方はこちら\n【中央図書館】みんなでシネマ上映会「青いパパイヤの香り」\n「青いパパイヤの香り」\n1993年 フランス・ベトナム合作 104分 字幕上映\n監督:トラン・アン・ユン\n出演:ルー・マン・サン、グエン・アン・ホアほか\n対象:小学生以上\n人数:50名\n受付:当日、直接会場にお越しください。\n定員に達しましたら、入場を制限する場合がございます。\nカテゴリ\n映画、映像\n開催日\n2027年1月11日(月)\n14時00分~15時45分\n開催場所\n江戸川区立中央図書館\n東京都江戸川区中央3-1-3\n4階 視聴覚ホール\n・徒歩の場合\nJR総武線 「新小岩」徒歩20分\n・バスの場合\nJR総武線 「新小岩」駅から\n都営バス〔新小21・新小22〕「江戸川高校前」又は「江戸川区役所前」下車徒歩5分\nJR総武線 「小岩」駅から\n都営バス〔錦27〕・京成タウンバス〔小74〕「江戸川文化センター」下車すぐ\nイベントの公式URL(PC)\nhttps://www.library.city.edogawa.tokyo.jp/toshow/introduction/html/edg_chuo.php\nお問い合わせ先\n江戸川区 中央図書館\nTEL:03-3656-6211"
     },
     {
       "id": "56081b890d57e62261ca88006100952e@edogawa-events.local",
@@ -2785,6 +2759,60 @@
       ],
       "priority": 3,
       "description": "1月は心理士の加藤が担当します。子育ての悩みがありましたらご相談ください。"
+    },
+    {
+      "id": "05863b3d279108179b12662b6bf21e65@edogawa-events.local",
+      "title": "ひろば プチ講座",
+      "category": "子育て・親子",
+      "start_date": "2027-01-12",
+      "end_date": "2027-01-12",
+      "start_time": "10:30",
+      "end_time": "11:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+      "address": "江戸川区船堀1-3-1",
+      "latitude": 35.686219,
+      "longitude": 139.862137,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_4a0f6eec",
+      "image_url": null,
+      "details_url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
+      "source": "AI資料: 船堀コミュニティ会館 子育てひろば",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf"
+      ],
+      "priority": 3,
+      "description": "予約不要、冬の風邪のホームケアについて"
+    },
+    {
+      "id": "aee78c573ed6d98c2054a081800ec714@edogawa-events.local",
+      "title": "保健師プチ講座",
+      "category": "子育て・親子",
+      "start_date": "2027-01-12",
+      "end_date": "2027-01-12",
+      "start_time": "10:30",
+      "end_time": "11:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+      "address": "江戸川区船堀1-3-1",
+      "latitude": 35.686219,
+      "longitude": 139.862137,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_4a0f6eec",
+      "image_url": null,
+      "details_url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
+      "source": "AI資料: 船堀コミュニティ会館 子育てひろば",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf"
+      ],
+      "priority": 3,
+      "description": ""
     },
     {
       "id": "9514df9aaa3a6458ed5418355365400c@edogawa-events.local",
@@ -2976,6 +3004,33 @@
       ],
       "priority": 3,
       "description": "館名 中央 カテゴリ こども おはなし会 日時 2027年01月13日 (水) 10:30~11:00 タイトル ひよこおはなし会"
+    },
+    {
+      "id": "dfa9b5f392680614aa93f5b4542899e7@edogawa-events.local",
+      "title": "ほっこりベビーマッサージ",
+      "category": "子育て・親子",
+      "start_date": "2027-01-13",
+      "end_date": "2027-01-13",
+      "start_time": "10:30",
+      "end_time": "11:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+      "address": "江戸川区船堀1-3-1",
+      "latitude": 35.686219,
+      "longitude": 139.862137,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_4a0f6eec",
+      "image_url": null,
+      "details_url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
+      "source": "AI資料: 船堀コミュニティ会館 子育てひろば",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf"
+      ],
+      "priority": 3,
+      "description": "要予約"
     },
     {
       "id": "b2b6cf5fa1cf6bdff1abb1aaaee9afd6@edogawa-events.local",
@@ -3359,6 +3414,33 @@
       "description": "対象:生後2か月~8ヶ月 定員:先着12組 ひろば受付又はお電話にてお申し込みください。"
     },
     {
+      "id": "2a43b27d65f0c656d9cb2633645f62c7@edogawa-events.local",
+      "title": "産後ピラティス",
+      "category": "子育て・親子",
+      "start_date": "2027-01-14",
+      "end_date": "2027-01-14",
+      "start_time": "10:30",
+      "end_time": "11:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+      "address": "江戸川区船堀1-3-1",
+      "latitude": 35.686219,
+      "longitude": 139.862137,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_4a0f6eec",
+      "image_url": null,
+      "details_url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
+      "source": "AI資料: 船堀コミュニティ会館 子育てひろば",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf"
+      ],
+      "priority": 3,
+      "description": "要予約"
+    },
+    {
       "id": "7b585f2a8ceb3406dc945a80798721e7@edogawa-events.local",
       "title": "ミラクルマルシェ(葛西区民館)",
       "category": "商店街・地域",
@@ -3520,6 +3602,33 @@
       ],
       "priority": 9,
       "description": "更新日:2026年11月15日\n短期ペアレントトレーニング講座「お子さんと保護者のための勉強&座談会」\nお子さんの日々の困りごとにどう対応すればいいかお悩みではありませんか?子どもに対しての指示の出し方、関わり方やほめ方など子どもと上手に関わるヒントやコツが楽しく学べる全3回の連続講座です(各回のみの参加も可)。\n開催日時\n2026年12月8日(火曜日)10時00分から12時00分\n2027年1月15日(金曜日)10時10分から12時00分\n2027年2月19日(金曜日)10時00分から12時00分\n【1回目】子どもの発達と行動がわかる3ステップ\n【2回目】子どもの困りごとに寄り添う関わり実践講座\n【3回目】子育て曲折浮沈ストーリー-地域の力とつながろう-\n申し込み\n必要\n申し込み期間\n2026年11月16日(月曜日)\n10時から申し込み開始\n申し込み方法\n【1回でも対面で参加される方】江戸川区発達相談・支援センターに電話(03-5875-5321)で\n【動画視聴のみご希望の方】江戸川区発達相談・支援センターホームページの申込フォームから\n(注)各回「対面参加」または「動画視聴」を自由に選択できます。3回連続でのご参加はもちろん、気になる回だけの単発参加も大歓迎です。\n場所\n江戸川区発達相談・支援センター\n住所\n江戸川区平井4丁目1番29号\nホームページ\n江戸川区発達相談・支援センター\n対象\n区内在住の未就学児~学齢期のお子さんをお持ちの保護者又は関心がある方\n定員\n30人(申込順)\n費用\n無料\n問合せ\n江戸川区発達相談・支援センター 電話:03-5875-5321\n主催\n江戸川区発達相談・支援センター"
+    },
+    {
+      "id": "7e3b50932eb596415144b9f49a0929a6@edogawa-events.local",
+      "title": "おはなしたまてばこ",
+      "category": "子育て・親子",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "start_time": "10:30",
+      "end_time": "11:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+      "address": "江戸川区船堀1-3-1",
+      "latitude": 35.686219,
+      "longitude": 139.862137,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_4a0f6eec",
+      "image_url": null,
+      "details_url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
+      "source": "AI資料: 船堀コミュニティ会館 子育てひろば",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf"
+      ],
+      "priority": 3,
+      "description": ""
     },
     {
       "id": "25193d0d41a86070e838c9a88b4bc35f@edogawa-events.local",
@@ -4857,6 +4966,33 @@
       "description": "更新日:2026年12月23日\nBlue Sky Market~ミラクル×都立白鷺特別支援学校が船堀駅前で販売会をします~\nBlueSkyMarketは江戸川区と江戸川区就労支援ネットワークミラクル、都立白鷺特別支援学校による障害理解啓発事業です。障害のある方の手作り雑貨などの自主生産品の販売会を開催します。ぜひお気軽にお立ち寄りください。お待ちしております!(悪天候の場合は中止となります)\n開催日時\n2027年1月19日(火曜日)11時00分から14時00分\n申し込み\n不要\n場所\n船堀駅北口駅前広場\n内容\n白鷺特別支援学校(クッキー・パウンドケーキ・皮製品・陶器製品・ガラス製品など)\n江戸川区立福祉作業所(えどおり製品・エコポット関連製品など)\nすみれ福祉作業所(紅茶など)\n江戸川区立希望の家(クラフトせんべい・和菓子・麦茶・さをり製品など)\n東京ソテリアエンプロイメント(マフィン・ラスク・グラノーラ・コーヒー飲み比べセットなど)\nボッチャ体験(参加無料)\n費用\n無料\n問合せ\n江戸川区就労支援ネットワークミラクル(未来×くる)\n(江戸川区立障害者就労支援センター)\n担当:橋本\n電話:03-5622-6050\n主催\n江戸川区"
     },
     {
+      "id": "38dd7e8af76d175c8416f8095411fe9a@edogawa-events.local",
+      "title": "英語でおはなし会",
+      "category": "子育て・親子",
+      "start_date": "2027-01-19",
+      "end_date": "2027-01-19",
+      "start_time": "11:00",
+      "end_time": "11:30",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+      "address": "江戸川区船堀1-3-1",
+      "latitude": 35.686219,
+      "longitude": 139.862137,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_4a0f6eec",
+      "image_url": null,
+      "details_url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
+      "source": "AI資料: 船堀コミュニティ会館 子育てひろば",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf"
+      ],
+      "priority": 3,
+      "description": "要予約"
+    },
+    {
       "id": "88cf73b35cf8f054ebcfe1468601facd@edogawa-events.local",
       "title": "あるある!「じぶん」ラボ-予定が変わる時の対処・工夫-",
       "category": "区公式",
@@ -5345,6 +5481,33 @@
       "description": "更新日:2026年12月15日\n高次脳機能障害専門相談\n頭部のけがや脳卒中などにより「新しいことが覚えられない」「感情がコントロールできない」といった症状の相談に応じます。\n開催日時\n2027年1月21日(木曜日)9時30分から11時30分\n申し込み\n必要\n申し込み方法\n1月14日(木曜日)までに電話で\n地域活動支援センターはるえ野 電話:03-5664-6070\n場所\n地域活動支援センターはるえ野\n住所\n江戸川区春江町2丁目41番8号\n対象\n症状が思い当たる方やその家族\n費用\n無料\n問合せ\n地域活動支援センターはるえ野 電話:03-5664-6070\n月曜日・木曜日:10時45分~19時\n火曜日・金曜日・日曜日:10時45分~17時(祝日、年末年始を除く)\n協力\n高次脳機能障害者支援事業:江戸川区委託事業(江戸川保健所保健予防課精神保健係)\n関連リンク\n地域活動支援センターはるえ野"
     },
     {
+      "id": "7e07238f1bdb63faf23f821ac80c780b@edogawa-events.local",
+      "title": "心理士巡回訪問",
+      "category": "子育て・親子",
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "start_time": "10:00",
+      "end_time": "12:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+      "address": "江戸川区船堀1-3-1",
+      "latitude": 35.686219,
+      "longitude": 139.862137,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_4a0f6eec",
+      "image_url": null,
+      "details_url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
+      "source": "AI資料: 船堀コミュニティ会館 子育てひろば",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf"
+      ],
+      "priority": 3,
+      "description": "予約不要"
+    },
+    {
       "id": "ccd4b920c4a7d39d1fe19f95578ae3dd@edogawa-events.local",
       "title": "小学校特別支援学級連合展覧会",
       "category": "区公式",
@@ -5806,6 +5969,33 @@
       ],
       "priority": 3,
       "description": "館名 松江 カテゴリ こども おはなし会 日時 2027年01月23日 (土) 10:30~11:00 タイトル おはなし会"
+    },
+    {
+      "id": "d1e61589933034574f0dd580913ff427@edogawa-events.local",
+      "title": "ぱぱらんど",
+      "category": "子育て・親子",
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "start_time": "10:30",
+      "end_time": "11:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+      "address": "江戸川区船堀1-3-1",
+      "latitude": 35.686219,
+      "longitude": 139.862137,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_4a0f6eec",
+      "image_url": null,
+      "details_url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
+      "source": "AI資料: 船堀コミュニティ会館 子育てひろば",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf"
+      ],
+      "priority": 3,
+      "description": ""
     },
     {
       "id": "db0baac2e3de526deba613ecec840f33@edogawa-events.local",
@@ -6439,6 +6629,33 @@
       "description": "しのプラコンサート | イベント情報 | 江戸川区 篠崎駅直結 複合施設 図書館 カフェ「しのざき文化プラザ」 HOME イベント情報 しのプラコンサート その他 2027年1月25日 しのプラコンサート 日時:1月25日(月)12:30~13:30 会場:篠崎文化プラザ 3階ラウンジ 出演:芝沼美湖(ソプラノ)、深野理恵(ピアノ) 1月しのプラコンサート.pdf 記事をSNSで共有 一覧へ戻る 次の記事へ 前のページ 次のページ 一覧へ戻る"
     },
     {
+      "id": "9c5eeeefdc6f0b3e63afbfb3fd904c3f@edogawa-events.local",
+      "title": "ほっこりベビーマッサージ",
+      "category": "子育て・親子",
+      "start_date": "2027-01-25",
+      "end_date": "2027-01-25",
+      "start_time": "14:00",
+      "end_time": "14:30",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+      "address": "江戸川区船堀1-3-1",
+      "latitude": 35.686219,
+      "longitude": 139.862137,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_4a0f6eec",
+      "image_url": null,
+      "details_url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
+      "source": "AI資料: 船堀コミュニティ会館 子育てひろば",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf"
+      ],
+      "priority": 3,
+      "description": "要予約"
+    },
+    {
       "id": "9ad39487bb8dfcbf9b3bae820d8621cc@edogawa-events.local",
       "title": "Bettyさんのおはなし会",
       "category": "子育て・親子",
@@ -6464,6 +6681,33 @@
       ],
       "priority": 3,
       "description": "予約なしで参加できます"
+    },
+    {
+      "id": "1b400985e329d3ef90c94fb924cfeded@edogawa-events.local",
+      "title": "Hi♪ベイビーズ",
+      "category": "子育て・親子",
+      "start_date": "2027-01-26",
+      "end_date": "2027-01-26",
+      "start_time": "09:30",
+      "end_time": "11:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+      "address": "江戸川区船堀1-3-1",
+      "latitude": 35.686219,
+      "longitude": 139.862137,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_4a0f6eec",
+      "image_url": null,
+      "details_url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
+      "source": "AI資料: 船堀コミュニティ会館 子育てひろば",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf"
+      ],
+      "priority": 3,
+      "description": "予約不要、対象:生後1か月頃から1歳のお誕生月までの親子"
     },
     {
       "id": "af056566ca07a84ab89fdd8a8f0f4149@edogawa-events.local",
@@ -8286,6 +8530,33 @@
       "description": "更新日:2026年7月29日\n初級パラスポーツ指導員養成講習会\n江戸川区では、パラスポーツの普及啓発及びパラスポーツを支える人材を創出するため、障害に関する知識を身につけ、障害の程度や適性に応じた基礎的指導やサポートができる人材を養成する「初級パラスポーツ指導員養成講習会」を年に1度、開催しています。パラスポーツに興味・関心があり、江戸川区のパラスポーツを支える意欲がある方のご参加をお待ちしています。\n開催日時\n2027年2月6日(土曜日)9時15分から18時30分\n2027年2月21日(日曜日)9時15分から16時40分\n2027年2月27日(土曜日)9時15分から19時00分\n申し込み\n必要\n申し込み期間\n2026年11月2日(月曜日)から2026年12月15日(火曜日)\n申し込み方法\n申込フォーム\n申し込む\n場所\nスポーツセンター\n住所\n江戸川区西葛西4丁目2番20号\n内容\n本講習会では、各障害の特性や基礎知識、障害者がスポーツ活動を行う意義などの内容に加え、公認パラスポーツ指導員として必要なコミュニケーションスキルや安全管理等、実践的な内容についても学ぶことができます。資格取得後には、「えどがわパラスポアンバサダー」として登録し、地域でパラスポーツに触れられる機会を積極的に創出します。\nホームページ\n初級パラスポーツ指導員養成講習会\n対象\n令和8年4月1日現在、18歳以上で、全日程に参加でき、資格取得後に江戸川区が実施するパラスポーツ事業に協力可能な方で、以下のいずれかに該当する方を対象とします。\n江戸川区在住・在勤・在学の方\n江戸川区スポーツ推進委員、江戸川区地域スポーツ推進員、江戸川区リズム運動指導員、江戸川区スポーツ協会及び加盟団体所属の方、江戸川区立スポーツ施設職員、江戸川区立福祉施設職員\n(注)定員に満たない場合は区外の方も受講可能です。区外の方も申込期間内にお申込みください。\n定員\n50名(応募者多数の場合は抽選)\n費用\n無料\n(注)受講に要する費用は無料ですが、「初級パラスポーツ指導員」の資格申請料および登録料等として、別途9,300円が必要です。\n問合せ\nスポーツ振興課パラスポーツ係 電話:03-5662-1523\n主催\n江戸川区\n後援\n公益財団法人日本パラスポーツ協会\n協力\n公益社団法人東京都障害者スポーツ協会"
     },
     {
+      "id": "d4e007c3a99c1cbe8946b6d0adb03b71@edogawa-events.local",
+      "title": "水仙まつり",
+      "category": "区内公園",
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-06",
+      "start_time": "10:00",
+      "end_time": "15:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "葛西臨海公園 芝生広場(スイセン畑)",
+      "address": "東京都江戸川区葛西臨海公園(東京都江戸川区臨海町6-2-1)",
+      "latitude": 35.641941,
+      "longitude": 139.859916,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_9d7580f2",
+      "image_url": null,
+      "details_url": "https://www.tokyo-park.or.jp/park/kasairinkai/news/2026/park_info_63.html",
+      "source": "AI告知文: 葛西臨海公園",
+      "source_urls": [
+        "https://www.tokyo-park.or.jp/park/kasairinkai/news/2026/park_info_63.html"
+      ],
+      "priority": 2,
+      "description": "約5万7千球のスイセンが咲き誇る。荒天中止。"
+    },
+    {
       "id": "732d93f104d4f809b5a74d95931197a2@edogawa-events.local",
       "title": "船上観察会~屋形船に乗ってラムサール条約湿地を見に行こう!~",
       "category": "区公式",
@@ -8392,6 +8663,33 @@
       ],
       "priority": 4,
       "description": "NTT ジャパンラグビー リーグワン(キックオフ 14:30)。会場: スピアーズえどりくフィールド(江戸川区陸上競技場)"
+    },
+    {
+      "id": "911a91269becba4ed9fae30cc3daff34@edogawa-events.local",
+      "title": "水仙まつり",
+      "category": "区内公園",
+      "start_date": "2027-02-07",
+      "end_date": "2027-02-07",
+      "start_time": "10:00",
+      "end_time": "15:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "葛西臨海公園 芝生広場(スイセン畑)",
+      "address": "東京都江戸川区葛西臨海公園(東京都江戸川区臨海町6-2-1)",
+      "latitude": 35.641941,
+      "longitude": 139.859916,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_9d7580f2",
+      "image_url": null,
+      "details_url": "https://www.tokyo-park.or.jp/park/kasairinkai/news/2026/park_info_63.html",
+      "source": "AI告知文: 葛西臨海公園",
+      "source_urls": [
+        "https://www.tokyo-park.or.jp/park/kasairinkai/news/2026/park_info_63.html"
+      ],
+      "priority": 2,
+      "description": "約5万7千球のスイセンが咲き誇る。荒天中止。"
     },
     {
       "id": "c5f09626aeaf86dd2b9f975e2b0d08d9@edogawa-events.local",
@@ -9418,6 +9716,33 @@
       ],
       "priority": 1,
       "description": "更新日:2026年10月20日\nファミリーサポート会員を募集します\n本事業は、子育ての手助けが必要な方(依頼会員)と子育ての手助けができる方(協力会員)がそれぞれファミリー・サポートの会の会員となり、地域の中で助け合いながら子育てをする会員制の相互援助活動事業です。\nお子さんの預かりや送迎を行うボランティア(協力会員)を募集します。\n開催日時\n2027年2月19日(金曜日)10時00分から16時00分\n申し込み\n必要\n申し込み期間\n2026年10月20日(火曜日)から2027年2月18日(木曜日)\n申し込み方法\n申込フォームまたは電話で\nファミリー・サポート・センター 電話:03-5662-0364\n申し込む\n場所\nはあとポート児童相談所 3階\n住所\n江戸川区中央三丁目4番18号\nホームページ\n協力会員になるには(お手伝いをしたい方)\n費用\n無料\n問合せ\nファミリー・サポート・センター 電話:03-5662-0364\n主催\n江戸川区"
+    },
+    {
+      "id": "2b7588ceaa5ac847716c4f5e794a4d3e@edogawa-events.local",
+      "title": "赤ちゃんマッサージでハッピーコミュニケーション",
+      "category": "子育て・親子",
+      "start_date": "2027-02-19",
+      "end_date": "2027-02-19",
+      "start_time": "10:00",
+      "end_time": "11:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "コミュニティ会館3階 集会室第5",
+      "address": "江戸川区船堀1-3-1",
+      "latitude": 35.686219,
+      "longitude": 139.862137,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_4a0f6eec",
+      "image_url": null,
+      "details_url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
+      "source": "AI資料: 船堀コミュニティ会館 子育てひろば",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf"
+      ],
+      "priority": 3,
+      "description": "対象:3~6か月のお子さんと保護者、要予約"
     },
     {
       "id": "71a8e5a476d8323fb6f85cd279a222a3@edogawa-events.local",
@@ -10714,18 +11039,99 @@
       ],
       "priority": 1,
       "description": "更新日:2026年4月27日\nBlue Sky Market~ミラクル×都立白鷺特別支援学校が船堀駅前で販売会をします~\nBlueSkyMarketは江戸川区と江戸川区就労支援ネットワークミラクル、都立白鷺特別支援学校による障害理解啓発事業です。障害のある方の手作り雑貨などの自主生産品の販売会を開催します。ぜひお気軽にお立ち寄りください。お待ちしております!(悪天候の場合は中止となります)\n開催日時\n2027年3月2日(火曜日)11時00分から14時00分\n申し込み\n不要\n場所\n船堀駅北口駅前広場\n内容\n白鷺特別支援学校(クッキー・パウンドケーキ・皮製品・陶器製品・ガラス製品など)\nAILE江戸川(アクセサリー・布製品)\nすみれ福祉作業所(はちみつ紅茶・アッサム紅茶など)\n第二悠遊舎えどがわ(着物を使った和雑貨など)\n江戸川区立障害者就労支援センター(季節の草花・野菜・しいたけ・きくらげなど)\n費用\n無料\n問合せ\n江戸川区就労支援ネットワークミラクル(未来×くる)\n(江戸川区立障害者就労支援センター)\n担当:橋本\n電話:03-5622-6050\n主催\n江戸川区"
+    },
+    {
+      "id": "9b6b175ebcb054bd326c4607bc945b0b@edogawa-events.local",
+      "title": "スピアーズえどりくフィールド",
+      "category": "スポーツ",
+      "start_date": "2027-03-03",
+      "end_date": "2027-03-03",
+      "start_time": "09:00",
+      "end_time": "21:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "スピアーズえどりくフィールド(陸上競技場)",
+      "address": "東京都江戸川区清新町2丁目1番1号",
+      "latitude": 35.655076,
+      "longitude": 139.85257,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_be78a6b1",
+      "image_url": "https://www.edogawa-3field.jp/athletics/wp-content/uploads/sites/3/2020/03/1.jpg",
+      "details_url": "https://www.edogawa-3field.jp/athletics/",
+      "source": "江戸川陸上競技場",
+      "source_urls": [
+        "https://www.edogawa-3field.jp/athletics/"
+      ],
+      "priority": 4,
+      "description": "CIMG3504\n陸上 さわ体\nIMG_0565\n陸上 競技風景\n陸上 江戸マラ\n年末年始休館のお知らせ\n2026年12月24日\n-\n令和8年 12月28日(月)~令和9年 1月4日(月)は、年末年始休館となります。 1月5日(火)より、通常通り開館いたします。\n陸上トラック部分補修工事の実施\n2026年12月19日\n-\n陸上競技トラックの部分補修工事を実施いたします。 【日 程】 ・2月22日(月)~3月11日(木)9:00~21:00 【工事箇所】 ・100m、110mHのスタートライン一帯 ・ブレイクライン2~8コース ...\n続きを読む\n陸上トラック部分補修工事の実施\n→\nアスレチックミーティング陸上指導教室のお知らせ\n2026年12月6日\n-\nホームページ「教室・イベント申込」もしくはポスターの2次元コードよりお申込みください。\n1月からの教室のお知らせ (やさしいヨガ・やさしいエアロ・シェイプアップ・やさしいピラティス)\n2026年12月3日\n-\n【やさしいヨガ教室】 対象:20歳以上 日程:1月23日・30日 2月13日・27日 3月6日・20日 (全6回 土曜日開催) 開始時間:10時~(1時間) 定員:25人(申込順) 費用:1回800円 ...\n続きを読む\n1月からの教室のお知らせ (やさしいヨガ・やさしいエアロ・シェイプアップ・やさしいピラティス)\n→\n1月からの教室のお知らせ(ママとベビーの体操教室・親子体操教室)\n2026年12月3日\n-\nママとベビーの体操教室 対象: 首が据わったころ~1歳半(歩けない)お子さんとお母さん 日程: 1月13日・27日 2月17日・24日 3月17日・24日 (全6回 水曜日開催) 開始時間: ...\n続きを読む\n1月からの教室のお知らせ(ママとベビーの体操教室・親子体操教室)\n→\n【江戸川区】当面取り組むスポーツ施設整備事業\n2026年12月2日\n-\n江戸川区より「当面取り組むスポーツ施設整備事業」が公表されております。 江戸川区HP:当面取り組むスポーツ施設整備事業 江戸川区ホームページ\n【江戸川区】警報発表時における施設開館(閉館)の考え方\n2026年10月10日\n-\n江戸川区より「大雨、暴風警報発表時における施設開館(閉館)の考え方」が公表されております。 スピアーズえどりくフィールドは「スポーツ施設」に該当します。 被害が想定される際は、ご自身の身を守る ...\n続きを読む\n【江戸川区】警報発表時における施設開館(閉館)の考え方\n→\n令和8年年末走り納め記録会の実施(12/16更新)\n2026年12月16日\n-\n年末走り納め記録会を実施致します。 申込みは当日直接陸上陸上競技場でお申込みください。 先着順となりますのでご承知ください。 ※お問合せを多く頂いており、今回に限り3000mを1レース追加致します。 「10:30~300 ...\n続きを読む\n令和8年年末走り納め記録会の実施(12/16更新)\n→\nedogawa長距離トライアル\n2026年12月8日\n-\n※この度昨今の物価高騰に伴いまして、令和8年4月1日から施設使用料を改定させていただくことになりました。 改定後料金 ・一般800円 ・小中高500円 ※令和8年4月より実施スケジュールが変更となりますので、ご確認くださ ...\n続きを読む\nedogawa長距離トライアル\n→\n2026年12月24日\nNEW!\n年末年始休館のお知らせ\n2026年12月19日\n陸上トラック部分補修工事の実施\n2026年12月16日\n令和8年年末走り納め記録会の実施(12/16更新)\n2026年12月8日\nedogawa長距離トライアル\n2026年12月6日\nアスレチックミーティング陸上指導教室のお知らせ"
+    },
+    {
+      "id": "493f57c866562910f891ca99a0e6078b@edogawa-events.local",
+      "title": "個別のリハビリ・運動相談 東部健康サポートセンター(予約制)",
+      "category": "区公式",
+      "start_date": "2027-03-03",
+      "end_date": "2027-03-03",
+      "start_time": "13:30",
+      "end_time": "15:30",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "東部健康サポートセンター",
+      "address": "江戸川区瑞江2丁目5番7号(東部フレンドホール3階)",
+      "latitude": 35.69397,
+      "longitude": 139.897604,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_8238d3ef",
+      "image_url": "https://www.city.edogawa.tokyo.jp/images/68919/minnadekintore.jpg",
+      "details_url": "https://www.city.edogawa.tokyo.jp/event/08undosodan3.html",
+      "source": "江戸川区公式イベントカレンダー",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/event/08undosodan3.html"
+      ],
+      "priority": 9,
+      "description": "更新日:2026年7月24日\n個別のリハビリ・運動相談 東部健康サポートセンター(予約制)\n健診で運動習慣の見直しが必要とされた方、運動不足での体力低下やフレイルが気になるなど体力に不安がある方に、理学療法士(PT)、作業療法士(OT)が運動の相談に応じます。\n開催日時\n2026年5月14日(木曜日)13時30分から15時30分\n2026年8月5日(水曜日)13時30分から15時30分\n2026年11月4日(水曜日)13時30分から15時30分\n2026年12月2日(水曜日)13時30分から15時30分\n2027年2月3日(水曜日)13時30分から15時30分\n2027年3月3日(水曜日)13時30分から15時30分\n相談時間(予約制)・13時30分・14時30分・15時30分\n申し込み\n必要\n申込開始日時:相談日の前月16日9時より(4月分申込みのみ4月2日9時から)\n(注)16日が土曜日・日曜日・祝日の場合は以降の平日9時より\n詳しくは以下の「個別のリハビリ・運動相談」ページをご覧ください\n申し込み方法\n会場へ電話でお申し込みください\n場所\n東部健康サポートセンター\n住所\n江戸川区瑞江2丁目5番7号(東部フレンドホール3階)\nホームページ\n個別のリハビリ・運動相談\n対象\n江戸川区民\n定員\n各日3名(申込順)\n費用\n無料\n持ち物\n動きやすい服装でお越しください\n問合せ\n東部健康サポートセンター\n電話:03-3678-6441\n主催\n江戸川区\n関連資料\nみんなで筋トレ(今からはじめる!からだメンテナンス)\n運動を習慣に"
+    },
+    {
+      "id": "a5600aca41eb956408ba4cbce54f8836@edogawa-events.local",
+      "title": "リズム運動体験教室(コミュニティプラザ一之江)",
+      "category": "区公式",
+      "start_date": "2027-03-03",
+      "end_date": "2027-03-03",
+      "start_time": "19:00",
+      "end_time": "20:00",
+      "all_day": false,
+      "timezone": "Asia/Tokyo",
+      "venue": "コミュニティプラザ一之江 集会室1・2",
+      "address": "江戸川区一之江7丁目35番22号",
+      "latitude": 35.686098,
+      "longitude": 139.88178,
+      "map_ready": true,
+      "multi_venue": false,
+      "coordinate_quality": "edogawa_places_verified",
+      "place_id": "ep_339d2633",
+      "image_url": "https://www.city.edogawa.tokyo.jp/images/73240/komipura.jpg",
+      "details_url": "https://www.city.edogawa.tokyo.jp/event/r8taiken5.html",
+      "source": "江戸川区公式イベントカレンダー",
+      "source_urls": [
+        "https://www.city.edogawa.tokyo.jp/event/r8taiken5.html"
+      ],
+      "priority": 9,
+      "description": "更新日:2026年9月1日\nリズム運動体験教室(コミュニティプラザ一之江)\n日々の生活の中で、健康に不安を感じることはありませんか。\n体験教室ではリズム運動はもちろん、準備運動で行うストレッチや脳トレも好評をいただいています。運動不足の解消にもなる「リズム運動」をこの機会にぜひ始めてみませんか。\nリズム運動とは、マンボやジルバといった社交ダンスのステップを基本とした江戸川区オリジナルの軽運動で、45年にわたって区内の高齢者に親しまれています。\n現在、区内200カ所で、7,000人以上の方が参加されています。\n開催日時\n2026年10月7日(水曜日)\n2026年11月4日(水曜日)\n2026年12月2日(水曜日)\n2027年1月13日(水曜日)\n2027年2月3日(水曜日)\n2027年3月3日(水曜日)\n時間:19時~20時\n申し込み\n必要\n申し込み方法\n参加希望日の前日までに、電話または申請フォームでお申し込みください。\n福祉推進課生きがい係 電話:03-5662-0039\n申し込む\n場所\nコミュニティプラザ一之江 集会室1・2\n住所\n江戸川区一之江7丁目35番22号\nホームページ\nリズム運動体験教室\n対象\n区内在住のおおむね60歳以上で、リズム運動未経験の方\n定員\n30人(申込順)\n費用\n無料\n持ち物\n当日は運動ができる服装で、ヒールのない上履き及びお飲み物を持参しご参加ください。\n問合せ\n福祉推進課生きがい係 電話:03-5662-0039\n主催\n江戸川区\n関連リンク\nリズム運動の概要"
     }
   ],
   "map_summary": {
-    "total_events": 394,
-    "events_with_coordinates": 375,
+    "total_events": 409,
+    "events_with_coordinates": 390,
     "events_without_coordinates": 19
   },
   "source_status": {
     "app_version": "3.2.39",
     "mode": "live",
     "coverage_complete": false,
-    "generated_at": "2027-01-01T10:51:17.647288+09:00",
+    "generated_at": "2027-01-02T10:52:01.857229+09:00",
     "timezone": "Asia/Tokyo",
     "months_requested": 12,
     "scope": "江戸川区内の開催場所を確認できたイベントのみ",
@@ -12158,9 +12564,9 @@
         "list_view_links": 742,
         "calendar_months_successful": 12,
         "calendar_months_requested": 12,
-        "day_detail_pages_requested": 187,
-        "day_detail_pages_success": 187,
-        "day_detail_event_links": 849,
+        "day_detail_pages_requested": 186,
+        "day_detail_pages_success": 186,
+        "day_detail_event_links": 841,
         "day_detail_page_failures": 0,
         "day_detail_coverage_ratio": 1.0,
         "site_coverage": {
@@ -12181,7 +12587,7 @@
           }
         },
         "detail_failed": 1,
-        "previous_accepted": 194,
+        "previous_accepted": 201,
         "diagnosis": {
           "verdict": "ok",
           "reason": "",
@@ -12348,7 +12754,7 @@
             "えどさと里親説明会"
           ]
         },
-        "previous_accepted": 22,
+        "previous_accepted": 23,
         "diagnosis": {
           "verdict": "ok",
           "reason": "",
@@ -12475,7 +12881,7 @@
           }
         ],
         "calendar_months_successful": 12,
-        "previous_accepted": 22,
+        "previous_accepted": 24,
         "diagnosis": {
           "verdict": "ok",
           "reason": "",
@@ -12502,7 +12908,7 @@
             "船上観察会~屋形船に乗ってラムサール条約湿地を見に行こう!~"
           ]
         },
-        "previous_accepted": 2,
+        "previous_accepted": 3,
         "diagnosis": {
           "verdict": "ok",
           "reason": "",
@@ -12528,7 +12934,7 @@
         "attempts": 1,
         "cache_hit": false,
         "tls_fallback": "TLS1.0+/seclevel0/legacy",
-        "previous_accepted": 78,
+        "previous_accepted": 79,
         "diagnosis": {
           "verdict": "ok",
           "reason": "",
@@ -12564,7 +12970,7 @@
         "rejected_samples": {
           "no_event_date": [
             "陸上トラック部分補修工事の実施",
-            "1月からの教室のお知らせ (やさしいヨガ・やさしいエアロ・シェイプアップ・やさしいピラティス)",
+            "アスレチックミーティング陸上指導教室のお知らせ",
             "edogawa長距離トライアル"
           ],
           "date_without_year": [
@@ -12698,7 +13104,7 @@
         "api_pages": [
           {
             "http_status": 403,
-            "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.green-palace.jp/wp-json/tribe/events/v1/events?start_date=2027-01-01&end_date=2027-03-02&per_page=50&page=1"
+            "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.green-palace.jp/wp-json/tribe/events/v1/events?start_date=2027-01-02&end_date=2027-03-03&per_page=50&page=1"
           }
         ],
         "api_ok": false,
@@ -12734,7 +13140,7 @@
             "error": null
           }
         ],
-        "previous_accepted": 18,
+        "previous_accepted": 19,
         "diagnosis": {
           "verdict": "ok",
           "reason": "",
@@ -13359,18 +13765,18 @@
         "name": "江戸川まいぷれ",
         "url": "https://edogawa.mypl.net/event/",
         "http_status": 200,
-        "bytes": 64896,
+        "bytes": 66247,
         "error": null,
         "attempts": 1,
         "cache_hit": false,
         "status": "ok",
-        "total_links": 218,
+        "total_links": 223,
         "same_site_links": 0,
-        "candidate_links": 16,
-        "detail_success": 9,
+        "candidate_links": 18,
+        "detail_success": 10,
         "accepted": 12,
         "rejected": {
-          "no_event_date": 10
+          "no_event_date": 11
         },
         "feed_urls": [],
         "feed_candidates": 0,
@@ -13386,7 +13792,7 @@
           "寿司(鮨)"
         ],
         "truncated_candidates": 0,
-        "detail_failed": 7,
+        "detail_failed": 8,
         "rejected_samples": {
           "no_event_date": [
             "パソコン関連・パソコン教室",
@@ -13394,14 +13800,14 @@
             "【特別展】東京メトロ東西線とJR線 相互直通運転60年のあゆみ展 東西線を走ったパープルライン"
           ]
         },
-        "previous_accepted": 6,
+        "previous_accepted": 12,
         "diagnosis": {
           "verdict": "ok",
           "reason": "",
           "top_rejections": [
             [
               "no_event_date",
-              10
+              11
             ]
           ]
         }
@@ -13678,14 +14084,14 @@
         "name": "都立葛西南高校",
         "url": "https://www.metro.ed.jp/kasaiminami-h/news/index.html",
         "http_status": 200,
-        "bytes": 191105,
+        "bytes": 191350,
         "error": null,
         "attempts": 1,
         "cache_hit": false,
         "status": "ok",
-        "total_links": 781,
+        "total_links": 782,
         "same_site_links": 0,
-        "candidate_links": 729,
+        "candidate_links": 730,
         "detail_success": 250,
         "accepted": 1,
         "rejected": {
@@ -13706,12 +14112,12 @@
           "在校生・保護者の方へ",
           "卒業生の方へ"
         ],
-        "truncated_candidates": 479,
+        "truncated_candidates": 480,
         "rejected_samples": {
           "date_without_year": [
+            "12/25(金)表彰式がありました",
             "【志願者向け】都立葛西南高等学校(全日制)インターネットを活用した出願について",
-            "12/25(金)終業式がありました",
-            "12/19(土)都立高校TIPSフォーラム2026に参加しました"
+            "12/25(金)終業式がありました"
           ],
           "no_event_date": [
             "【英語科】12月のイングリッシュ・ボード",
@@ -13911,26 +14317,25 @@
         "name": "アリオ葛西",
         "url": "https://kasai.ario.jp/event/",
         "http_status": 200,
-        "bytes": 91740,
+        "bytes": 92909,
         "error": null,
         "attempts": 1,
         "cache_hit": false,
         "status": "ok",
-        "candidate_links": 8,
-        "detail_success": 8,
-        "accepted": 9,
+        "candidate_links": 7,
+        "detail_success": 7,
+        "accepted": 8,
         "rejected": {},
         "skipped_non_event": [
-          "特製「来福朱印」をお授け 熊本県山鹿市 彦嶽宮コラボ神社ご祈祷済みの「来福朱印」",
+          "福を招く!絵馬くじチャレンジ",
           "アリオ、グランツリー武蔵小杉、プライムツリー赤池、セブンパーク天美でお得な再来店",
           "冬のWoW(WoW開始告知)",
           "新春ポイントアップキャンペーン nanacoポイント10倍",
           "SDGsをたのしくまなべるサイト「みらいたうん」の今月のえほんが更新されたよ!",
           "セブンカード・プラス/セブンカードのクレジットご利用合計20,000円(税込)以",
-          "第2・第4土曜日はおトクな請求時5%OFF!",
-          "福を招く!絵馬くじチャレンジ"
+          "第2・第4土曜日はおトクな請求時5%OFF!"
         ],
-        "previous_accepted": 7,
+        "previous_accepted": 9,
         "diagnosis": {
           "verdict": "ok",
           "reason": "",
@@ -13980,7 +14385,7 @@
             "cache_hit": false
           }
         ],
-        "previous_accepted": 0,
+        "previous_accepted": 1,
         "diagnosis": {
           "verdict": "ok",
           "reason": "",
@@ -13991,7 +14396,7 @@
         "name": "船堀シネパル（映画）",
         "url": "https://www.towerhall.jp/movie/",
         "http_status": 200,
-        "bytes": 79509,
+        "bytes": 78659,
         "error": null,
         "attempts": 1,
         "cache_hit": false,
@@ -14032,15 +14437,15 @@
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
         "tier": "free_only",
-        "accepted": 57,
+        "accepted": 70,
         "rejected": {
-          "regular_service": 5,
-          "past_event": 107,
+          "regular_service": 7,
+          "past_event": 130,
           "date_too_far": 6
         },
         "calls": 30,
-        "cache_hits": 0,
-        "skipped_budget": 37,
+        "cache_hits": 16,
+        "skipped_budget": 21,
         "documents": [
           {
             "source": "共育プラザ小岩 子育てひろば",
@@ -14129,10 +14534,11 @@
           {
             "source": "船堀コミュニティ会館 子育てひろば",
             "url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
-            "accepted": 0,
+            "accepted": 12,
             "rejected": {},
             "fetch": "ok",
-            "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+            "cache": "miss",
+            "extracted": 12
           },
           {
             "source": "船堀コミュニティ会館 子育てひろば",
@@ -14147,7 +14553,7 @@
             "accepted": 8,
             "rejected": {},
             "fetch": "ok",
-            "cache": "miss",
+            "cache": "hit",
             "extracted": 8
           },
           {
@@ -14165,7 +14571,7 @@
               "regular_service": 1
             },
             "fetch": "ok",
-            "cache": "miss",
+            "cache": "hit",
             "extracted": 42
           },
           {
@@ -14219,7 +14625,7 @@
               "date_too_far": 4
             },
             "fetch": "ok",
-            "cache": "miss",
+            "cache": "hit",
             "extracted": 44
           },
           {
@@ -14230,7 +14636,7 @@
               "past_event": 70
             },
             "fetch": "ok",
-            "cache": "miss",
+            "cache": "hit",
             "extracted": 71
           }
         ],
@@ -14241,7 +14647,7 @@
             "url": "https://www.edogawa-3field.jp/athletics/guidance/",
             "accepted": 0,
             "rejected": {},
-            "cache": "miss",
+            "cache": "hit",
             "extracted": 0
           },
           {
@@ -14250,7 +14656,7 @@
             "url": "https://www.edogawa-3field.jp/athletics/access/",
             "accepted": 0,
             "rejected": {},
-            "cache": "miss",
+            "cache": "hit",
             "extracted": 0
           },
           {
@@ -14259,16 +14665,7 @@
             "url": "https://www.edogawa-3field.jp/athletics/barrier-free/",
             "accepted": 0,
             "rejected": {},
-            "cache": "miss",
-            "extracted": 0
-          },
-          {
-            "source": "江戸川陸上競技場",
-            "title": "アクセス・周辺多目的トイレ情報",
-            "url": "http://www.edogawa-3field.jp/athletics/access/",
-            "accepted": 0,
-            "rejected": {},
-            "cache": "miss",
+            "cache": "hit",
             "extracted": 0
           },
           {
@@ -14277,7 +14674,7 @@
             "url": "http://www.edogawa-3field.jp/athletics/guidance/",
             "accepted": 0,
             "rejected": {},
-            "cache": "miss",
+            "cache": "hit",
             "extracted": 0
           },
           {
@@ -14286,7 +14683,16 @@
             "url": "http://www.edogawa-3field.jp/athletics/barrier-free/",
             "accepted": 0,
             "rejected": {},
-            "cache": "miss",
+            "cache": "hit",
+            "extracted": 0
+          },
+          {
+            "source": "江戸川陸上競技場",
+            "title": "アクセス・周辺多目的トイレ情報",
+            "url": "http://www.edogawa-3field.jp/athletics/access/",
+            "accepted": 0,
+            "rejected": {},
+            "cache": "hit",
             "extracted": 0
           },
           {
@@ -14295,7 +14701,7 @@
             "url": "https://www.edogawa-3field.jp/athletics/privacypolicy",
             "accepted": 0,
             "rejected": {},
-            "cache": "miss",
+            "cache": "hit",
             "extracted": 0
           },
           {
@@ -14306,7 +14712,7 @@
             "rejected": {
               "past_event": 1
             },
-            "cache": "miss",
+            "cache": "hit",
             "extracted": 1
           },
           {
@@ -14317,7 +14723,7 @@
             "rejected": {
               "past_event": 1
             },
-            "cache": "miss",
+            "cache": "hit",
             "extracted": 1
           },
           {
@@ -14328,16 +14734,17 @@
             "rejected": {
               "past_event": 1
             },
-            "cache": "miss",
+            "cache": "hit",
             "extracted": 1
           },
           {
             "source": "葛西臨海公園",
             "title": "葛西臨海公園「水仙まつり」のお知らせ",
             "url": "https://www.tokyo-park.or.jp/park/kasairinkai/news/2026/park_info_63.html",
-            "accepted": 0,
+            "accepted": 1,
             "rejected": {},
-            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22.517131318s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '22s'}]}}"
+            "cache": "miss",
+            "extracted": 1
           },
           {
             "source": "葛西臨海公園",
@@ -14347,7 +14754,7 @@
             "rejected": {
               "past_event": 1
             },
-            "cache": "miss",
+            "cache": "hit",
             "extracted": 1
           },
           {
@@ -14359,7 +14766,7 @@
               "regular_service": 4,
               "date_too_far": 2
             },
-            "cache": "miss",
+            "cache": "hit",
             "extracted": 6
           },
           {
@@ -14367,112 +14774,154 @@
             "title": "鳥類園ライトトラップ ~夜の昆虫観察会~",
             "url": "https://www.tokyo-park.or.jp/park/kasairinkai/news/2026/park_info_58.html",
             "accepted": 0,
-            "rejected": {},
-            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 20.226943713s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '20s'}]}}"
+            "rejected": {
+              "past_event": 2
+            },
+            "cache": "miss",
+            "extracted": 2
           },
           {
             "source": "葛西臨海公園",
             "title": "7月11日(土)開催 Art Marche in KASAI Seaside Park ~アートマルシェ イン 葛西臨海公園~",
             "url": "https://www.tokyo-park.or.jp/park/kasairinkai/news/2026/7_11_art_marche_in_kasai_seaside_park.html",
             "accepted": 0,
-            "rejected": {},
-            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 20.179897942s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '20s'}]}}"
+            "rejected": {
+              "past_event": 1
+            },
+            "cache": "miss",
+            "extracted": 1
           },
           {
             "source": "葛西臨海公園",
             "title": "シギ・チドリまつりのお知らせ",
             "url": "https://www.tokyo-park.or.jp/park/kasairinkai/news/2026/park_info_52.html",
             "accepted": 0,
-            "rejected": {},
-            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 20.11964958s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '20s'}]}}"
+            "rejected": {
+              "past_event": 2
+            },
+            "cache": "miss",
+            "extracted": 2
           },
           {
             "source": "葛西臨海公園",
             "title": "鳥類園ガイドツアー&自然”感”察ツアーのお知らせ",
             "url": "https://www.tokyo-park.or.jp/park/kasairinkai/news/2026/park_info_51.html",
             "accepted": 0,
-            "rejected": {},
-            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 20.065094662s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '20s'}]}}"
+            "rejected": {
+              "regular_service": 2
+            },
+            "cache": "miss",
+            "extracted": 2
           },
           {
             "source": "葛西臨海公園",
             "title": "【同時開催】みんなの写真展&企画展 -カモ展-",
             "url": "https://www.tokyo-park.or.jp/park/kasairinkai/news/2026/photoevent.html",
             "accepted": 0,
-            "rejected": {},
-            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 20.007151399s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '20s'}]}}"
+            "rejected": {
+              "past_event": 5
+            },
+            "cache": "miss",
+            "extracted": 5
           },
           {
             "source": "篠崎公園",
             "title": "篠崎公園ふれあいフェスティバル(令和8年12月13日開催)",
             "url": "https://www.tokyo-park.or.jp/park/shinozaki/news/2026/8_12_13.html",
             "accepted": 0,
-            "rejected": {},
-            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19.953106329s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '19s'}]}}"
+            "rejected": {
+              "past_event": 1
+            },
+            "cache": "miss",
+            "extracted": 1
           },
           {
             "source": "篠崎公園",
             "title": "江戸川区花火大会での篠崎公園内の使用について",
             "url": "https://www.tokyo-park.or.jp/park/shinozaki/news/2026/park_info_9.html",
             "accepted": 0,
-            "rejected": {},
-            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19.914756677s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '19s'}]}}"
+            "rejected": {
+              "past_event": 1
+            },
+            "cache": "miss",
+            "extracted": 1
           },
           {
             "source": "篠崎公園",
             "title": "篠崎公園「アジサイまつり」開催のお知らせ(令和8年6月21日)",
             "url": "https://www.tokyo-park.or.jp/park/shinozaki/news/2026/8_6_21.html",
             "accepted": 0,
-            "rejected": {},
-            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19.85266032s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '19s'}]}}"
+            "rejected": {
+              "past_event": 1
+            },
+            "cache": "miss",
+            "extracted": 1
           },
           {
             "source": "篠崎公園",
             "title": "【篠崎公園ふれあいフェスティバル2025】3×3ストリートバスケット大会参加者の方へ",
             "url": "https://www.tokyo-park.or.jp/park/shinozaki/news/2025/2025_3_3.html",
             "accepted": 0,
-            "rejected": {},
-            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19.786865772s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '19s'}]}}"
+            "rejected": {
+              "past_event": 1
+            },
+            "cache": "miss",
+            "extracted": 1
           },
           {
             "source": "篠崎公園",
             "title": "篠崎公園ふれあいフェスティバル(令和7年12月7日開催)",
             "url": "https://www.tokyo-park.or.jp/park/shinozaki/news/2025/7_12_7.html",
             "accepted": 0,
-            "rejected": {},
-            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19.735333551s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '19s'}]}}"
+            "rejected": {
+              "past_event": 1
+            },
+            "cache": "miss",
+            "extracted": 1
           },
           {
             "source": "篠崎公園",
             "title": "ドングリまつり(令和7年10月19日開催)",
             "url": "https://www.tokyo-park.or.jp/park/shinozaki/news/2025/7_10_19.html",
             "accepted": 0,
-            "rejected": {},
-            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19.690948571s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '19s'}]}}"
+            "rejected": {
+              "past_event": 1
+            },
+            "cache": "miss",
+            "extracted": 1
           },
           {
             "source": "篠崎公園",
             "title": "江戸川区花火大会での篠崎公園内の使用について",
             "url": "https://www.tokyo-park.or.jp/park/shinozaki/news/2025/park_info_5.html",
             "accepted": 0,
-            "rejected": {},
-            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 19.637945777s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '19s'}]}}"
+            "rejected": {
+              "past_event": 2
+            },
+            "cache": "miss",
+            "extracted": 2
           },
           {
             "source": "篠崎公園",
             "title": "【篠崎公園ふれあいフェスティバル2024】3×3ストリートバスケット大会参加者の方へ",
             "url": "https://www.tokyo-park.or.jp/park/shinozaki/news/2024/2024_3_3.html",
             "accepted": 0,
-            "rejected": {},
-            "status": "skipped_budget"
+            "rejected": {
+              "past_event": 1
+            },
+            "cache": "miss",
+            "extracted": 1
           },
           {
             "source": "魔法の文学館",
             "title": "第7回 企画展「栄子さんのおめかし展」11月3日(火・祝)開幕!",
             "url": "https://kikismuseum.jp/post-3326/?utm_source=rss&utm_medium=rss&utm_campaign=post-3326",
             "accepted": 0,
-            "rejected": {},
-            "status": "skipped_budget"
+            "rejected": {
+              "past_event": 2
+            },
+            "cache": "miss",
+            "extracted": 2
           },
           {
             "source": "魔法の文学館",
@@ -14480,7 +14929,7 @@
             "url": "https://kikismuseum.jp/post-3311/?utm_source=rss&utm_medium=rss&utm_campaign=post-3311",
             "accepted": 0,
             "rejected": {},
-            "status": "skipped_budget"
+            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 42.225146329s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '42s'}]}}"
           },
           {
             "source": "魔法の文学館",
@@ -14488,7 +14937,7 @@
             "url": "https://kikismuseum.jp/post-3268/?utm_source=rss&utm_medium=rss&utm_campaign=post-3268",
             "accepted": 0,
             "rejected": {},
-            "status": "skipped_budget"
+            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 42.134452745s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '42s'}]}}"
           },
           {
             "source": "魔法の文学館",
@@ -14496,7 +14945,7 @@
             "url": "https://kikismuseum.jp/post-3216/?utm_source=rss&utm_medium=rss&utm_campaign=post-3216",
             "accepted": 0,
             "rejected": {},
-            "status": "skipped_budget"
+            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 42.06282956s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '42s'}]}}"
           },
           {
             "source": "魔法の文学館",
@@ -14504,7 +14953,7 @@
             "url": "https://kikismuseum.jp/post-3238/?utm_source=rss&utm_medium=rss&utm_campaign=post-3238",
             "accepted": 0,
             "rejected": {},
-            "status": "skipped_budget"
+            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 41.987955365s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '41s'}]}}"
           },
           {
             "source": "魔法の文学館",
@@ -14512,23 +14961,29 @@
             "url": "https://kikismuseum.jp/post-3247/?utm_source=rss&utm_medium=rss&utm_campaign=post-3247",
             "accepted": 0,
             "rejected": {},
-            "status": "skipped_budget"
+            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 41.879359486s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '41s'}]}}"
           },
           {
             "source": "魔法の文学館",
             "title": "角野栄子さん×広松由希子さん トークイベント",
             "url": "https://kikismuseum.jp/post-2706/?utm_source=rss&utm_medium=rss&utm_campaign=post-2706",
             "accepted": 0,
-            "rejected": {},
-            "status": "skipped_budget"
+            "rejected": {
+              "past_event": 1
+            },
+            "cache": "miss",
+            "extracted": 1
           },
           {
             "source": "魔法の文学館",
             "title": "角野栄子さんブックトークイベントのお知らせ (2025年11月開催回)",
             "url": "https://kikismuseum.jp/post-2623/?utm_source=rss&utm_medium=rss&utm_campaign=post-2623",
             "accepted": 0,
-            "rejected": {},
-            "status": "skipped_budget"
+            "rejected": {
+              "past_event": 1
+            },
+            "cache": "miss",
+            "extracted": 1
           },
           {
             "source": "江戸川レクリエーション公園",
@@ -14536,7 +14991,7 @@
             "url": "https://edogawa-recreation.com/event/12-20%ef%bc%88%e6%97%a5%ef%bc%89%e3%80%8c%e3%81%8b%e3%81%91%e3%81%a3%e3%81%93%e6%95%99%e5%ae%a4%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-2",
             "accepted": 0,
             "rejected": {},
-            "status": "skipped_budget"
+            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 39.98355757s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '39s'}]}}"
           },
           {
             "source": "江戸川レクリエーション公園",
@@ -14544,7 +14999,7 @@
             "url": "https://edogawa-recreation.com/event/12-26%e5%9c%9f%e3%80%8c%e3%83%9f%e3%83%8b%e9%96%80%e6%9d%be%e3%82%92%e4%bd%9c%e3%82%8d%e3%81%86%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b",
             "accepted": 0,
             "rejected": {},
-            "status": "skipped_budget"
+            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 39.908198685s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '39s'}]}}"
           },
           {
             "source": "江戸川レクリエーション公園",
@@ -14552,7 +15007,7 @@
             "url": "https://edogawa-recreation.com/event/%e3%83%8e%e3%83%ab%e3%83%87%e3%82%a3%e3%83%83%e3%82%af%e3%82%b9%e3%83%ad%e3%83%bc%e3%82%a6%e3%82%a9%e3%83%bc%e3%82%ad%e3%83%b3%e3%82%b0%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-3",
             "accepted": 0,
             "rejected": {},
-            "status": "skipped_budget"
+            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 39.827594675s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '39s'}]}}"
           },
           {
             "source": "江戸川レクリエーション公園",
@@ -14560,7 +15015,7 @@
             "url": "https://edogawa-recreation.com/event/12-20%ef%bc%88%e6%97%a5%ef%bc%89%e3%80%8c%e3%81%8b%e3%81%91%e3%81%a3%e3%81%93%e6%95%99%e5%ae%a4%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b",
             "accepted": 0,
             "rejected": {},
-            "status": "skipped_budget"
+            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 39.718094078s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '39s'}]}}"
           },
           {
             "source": "江戸川レクリエーション公園",
@@ -14568,7 +15023,7 @@
             "url": "https://edogawa-recreation.com/event/12-21%e6%97%a5%e3%80%8c%e3%81%bf%e3%82%93%e3%81%aa%e3%81%a7%e3%82%8f%e3%81%8f%e3%82%8f%e3%81%8f%ef%bc%81%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a-2",
             "accepted": 0,
             "rejected": {},
-            "status": "skipped_budget"
+            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 39.640638363s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '39s'}]}}"
           },
           {
             "source": "江戸川レクリエーション公園",
@@ -14576,7 +15031,7 @@
             "url": "https://edogawa-recreation.com/event/12-16%e3%80%8c%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e7%89%b9%e5%88%a5%e4%bc%81%e7%94%bb%ef%bc%81%e8%8b%b1%e8%aa%9e%e3%81%a7%e3%83%99%e3%83%93%e3%83%bc%e3%83%9e%e3%83%9e%e3%83%a8%e3%82%ac",
             "accepted": 0,
             "rejected": {},
-            "status": "skipped_budget"
+            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 39.564522743s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '39s'}]}}"
           },
           {
             "source": "江戸川レクリエーション公園",
@@ -14584,7 +15039,7 @@
             "url": "https://edogawa-recreation.com/event/12-6%e6%97%a5%e3%80%8c%e3%81%bf%e3%82%93%e3%81%aa%e3%81%a7%e3%82%8f%e3%81%8f%e3%82%8f%e3%81%8f%ef%bc%81%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a-2-2",
             "accepted": 0,
             "rejected": {},
-            "status": "skipped_budget"
+            "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 39.48478528s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '39s'}]}}"
           },
           {
             "source": "江戸川レクリエーション公園",
@@ -14818,8 +15273,8 @@
             "pages": 0,
             "candidates": 0,
             "page_errors": [
-              ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7f410d52b5f0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
-              ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7f410f572f30>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))"
+              ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7f107aa136e0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))",
+              ":ConnectTimeout: HTTPSConnectionPool(host='www.chikahaku.jp', port=443): Max retries exceeded with url: /event/2027/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chikahaku.jp', port=443) at 0x7f107aa121e0>, 'Connection to www.chikahaku.jp timed out. (connect timeout=18)'))"
             ],
             "url_context": 1
           },
@@ -14840,31 +15295,31 @@
             "candidates": 1
           }
         ],
-        "previous_accepted": 76,
+        "previous_accepted": 57,
         "diagnosis": {
           "verdict": "ok",
           "reason": "",
           "top_rejections": [
             [
               "past_event",
-              107
+              130
+            ],
+            [
+              "regular_service",
+              7
             ],
             [
               "date_too_far",
               6
-            ],
-            [
-              "regular_service",
-              5
             ]
           ]
         }
       }
     },
     "warnings": [
-      "60日超先のイベントを91件除外しました（開始日が2027-03-02より後）。",
+      "60日超先のイベントを88件除外しました（開始日が2027-03-03より後）。",
       "住所と座標が0.8km以上ずれていたイベント2件の座標を住所から補正しました（詳細: coordinate_validation.samples）。台帳の概算座標の見直しを推奨します。",
-      "UID衝突4件を検出し、終了時刻・会場・タイトルで区別して一意化しました（詳細: quality_audit.uid_collision_details）。",
+      "UID衝突6件を検出し、終了時刻・会場・タイトルで区別して一意化しました（詳細: quality_audit.uid_collision_details）。",
       "えどがわ朝日創業塾（朝日信用金庫公開日程）: communication_failed — HTTPError: 503 Server Error: Service Unavailable for url: https://www.shinkin-sogyo.net/search_seminar/list/detail/id=1454",
       "篠崎公園: 候補33件が除外ルールで0件（最多: no_event_date x18）。列対応/フィルター/会場抽出を要確認",
       "都立江戸川高校: 候補181件が除外ルールで0件（最多: no_event_date x110）。列対応/フィルター/会場抽出を要確認",
@@ -14889,21 +15344,21 @@
       "samples": []
     },
     "place_links": {
-      "linked": 366,
+      "linked": 381,
       "not_linked": 9,
-      "moved_to_master_coordinates": 18,
+      "moved_to_master_coordinates": 19,
       "multi_venue_skipped": 19
     },
     "date_window": {
-      "today": "2027-01-01",
-      "max_start_date": "2027-03-02",
+      "today": "2027-01-02",
+      "max_start_date": "2027-03-03",
       "max_lookahead_days": 60,
-      "removed_beyond_window": 91,
+      "removed_beyond_window": 88,
       "policy": "開始日が生成日+60日を超えるイベントを除外。期間イベントの終了日は変更しない。"
     },
     "coordinate_validation": {
-      "events_checked": 350,
-      "addresses_queried": 70,
+      "events_checked": 365,
+      "addresses_queried": 71,
       "unverifiable_addresses": 2,
       "corrected": 2,
       "samples": [
@@ -14936,32 +15391,32 @@
       ]
     },
     "geocoding": {
-      "cache_hits": 95,
-      "gsi_queries": 4,
+      "cache_hits": 98,
+      "gsi_queries": 3,
       "nominatim_queries": 0,
-      "success": 2,
+      "success": 1,
       "failed": 2,
       "outside": 0
     },
     "totals": {
-      "raw_records": 500,
-      "unique_events_before_date_window": 485,
+      "raw_records": 512,
+      "unique_events_before_date_window": 497,
       "image_backfill": {
         "attempted": 60,
         "pages_with_image": 3,
         "events_filled": 3
       },
-      "removed_beyond_60_days": 91,
-      "unique_events": 394,
-      "deduplicated_records": 106,
-      "with_coordinates": 375,
+      "removed_beyond_60_days": 88,
+      "unique_events": 409,
+      "deduplicated_records": 103,
+      "with_coordinates": 390,
       "without_coordinates": 19,
       "strict_edogawa_only": true
     },
     "quality_audit": {
-      "unique_uid_count": 394,
+      "unique_uid_count": 409,
       "duplicate_uid_count": 0,
-      "uid_collisions_resolved": 4,
+      "uid_collisions_resolved": 6,
       "uid_collision_details": [
         {
           "base_uid": "3f7a30035a2dad2d45aa010ca825cc0b@edogawa-events.local",
@@ -14983,6 +15438,29 @@
               "venue": "船堀シネパル(タワーホール船堀)",
               "url": "https://www.towerhall.jp/movie/",
               "source": "船堀シネパル（映画）"
+            }
+          ]
+        },
+        {
+          "base_uid": "e4e7e6901362a1b993b1c54397249a87@edogawa-events.local",
+          "events": [
+            {
+              "title": "ひろば プチ講座",
+              "start_date": "2027-01-12",
+              "start_time": "10:30",
+              "end_time": "11:00",
+              "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+              "url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
+              "source": "AI資料: 船堀コミュニティ会館 子育てひろば"
+            },
+            {
+              "title": "保健師プチ講座",
+              "start_date": "2027-01-12",
+              "start_time": "10:30",
+              "end_time": "11:00",
+              "venue": "船堀コミュニティ会館1階 船堀子育てひろば",
+              "url": "https://www.city.edogawa.tokyo.jp/documents/7192/funabori1.pdf",
+              "source": "AI資料: 船堀コミュニティ会館 子育てひろば"
             }
           ]
         },
@@ -15014,7 +15492,7 @@
       "multi_venue_without_single_point": 19,
       "invalid_date_ranges": 0,
       "outside_or_unverified_locations": 0,
-      "events_checked": 394
+      "events_checked": 409
     },
     "primary_source_health": {
       "event_csv_schema_recognized": true,
@@ -15062,6 +15540,6 @@
         }
       }
     },
-    "execution_id": "fb9483a702134197"
+    "execution_id": "e1332eab13c20254"
   }
 }
